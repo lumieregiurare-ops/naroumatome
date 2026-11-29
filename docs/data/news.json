@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-29T17:30:18.334Z",
+  "updatedAt": "2026-11-29T18:00:17.860Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 138,
+  "total": 146,
   "todayCount": 0,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 77
+      "count": 80
     },
     {
       "id": "comic",
@@ -27,22 +27,22 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 6
+      "count": 5
     },
     {
       "id": "game",
       "label": "ゲーム",
-      "count": 4
+      "count": 6
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 16
+      "count": 17
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 35
+      "count": 39
     }
   ],
   "works": [
@@ -50,19 +50,19 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 32
+      "count": 35
     },
     {
       "id": "mushoku",
       "title": "無職転生 ～異世界行ったら本気だす～",
       "short": "無職転生",
-      "count": 6
+      "count": 7
     },
     {
       "id": "rezero",
       "title": "Re:ゼロから始める異世界生活",
       "short": "リゼロ",
-      "count": 5
+      "count": 4
     },
     {
       "id": "honzuki",
@@ -74,13 +74,13 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 32
+      "count": 33
     },
     {
       "id": "kagejitsu",
       "title": "陰の実力者になりたくて！",
       "short": "陰の実力者",
-      "count": 19
+      "count": 18
     },
     {
       "id": "tate",
@@ -254,7 +254,7 @@
       "id": "tensei-kizoku",
       "title": "転生貴族、鑑定スキルで成り上がる",
       "short": "転生貴族",
-      "count": 1
+      "count": 2
     },
     {
       "id": "kuro-no-shokanshi",
@@ -296,15 +296,19 @@
   "sources": [
     {
       "name": "AppMedia",
-      "count": 28
+      "count": 31
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 16
+      "count": 14
     },
     {
       "name": "電撃オンライン",
-      "count": 8
+      "count": 9
+    },
+    {
+      "name": "GameWith",
+      "count": 6
     },
     {
       "name": "アニメ！アニメ！",
@@ -315,7 +319,7 @@
       "count": 6
     },
     {
-      "name": "GameWith",
+      "name": "ニコニコニュース",
       "count": 5
     },
     {
@@ -323,23 +327,15 @@
       "count": 5
     },
     {
-      "name": "ニコニコニュース",
-      "count": 4
+      "name": "ABEMA TIMES",
+      "count": 5
     },
     {
       "name": "PR TIMES",
       "count": 4
     },
     {
-      "name": "ABEMA TIMES",
-      "count": 4
-    },
-    {
       "name": "PASH! PLUS",
-      "count": 3
-    },
-    {
-      "name": "Mantan Web",
       "count": 3
     },
     {
@@ -359,6 +355,10 @@
       "count": 2
     },
     {
+      "name": "山陽新聞",
+      "count": 2
+    },
+    {
       "name": "ABEMA",
       "count": 2
     },
@@ -367,7 +367,7 @@
       "count": 2
     },
     {
-      "name": "電撃ホビーウェブ",
+      "name": "Mantan Web",
       "count": 2
     },
     {
@@ -415,6 +415,10 @@
       "count": 1
     },
     {
+      "name": "TBSテレビ",
+      "count": 1
+    },
+    {
       "name": "ＳＴＶ札幌テレビ 放送",
       "count": 1
     },
@@ -451,6 +455,10 @@
       "count": 1
     },
     {
+      "name": "秋葉原ＰＬＵＳ",
+      "count": 1
+    },
+    {
       "name": "Gamer",
       "count": 1
     },
@@ -471,7 +479,11 @@
       "count": 1
     },
     {
-      "name": "PR EDGE",
+      "name": "オタク総研",
+      "count": 1
+    },
+    {
+      "name": "電撃ホビーウェブ",
       "count": 1
     },
     {
@@ -480,6 +492,10 @@
     },
     {
       "name": "https://mediadogs.jp/",
+      "count": 1
+    },
+    {
+      "name": "https://comic-report.com/",
       "count": 1
     },
     {
@@ -566,9 +582,9 @@
           "isPR": false
         },
         {
-          "title": "劇場版「陰の実力者になりたくて！」予告公開、釘宮理恵が新キャラ役で出演（動画あり / コメントあり）",
-          "url": "https://natalie.mu/comic/news/700129",
-          "source": "ナタリー",
+          "title": "陰の実力者になりたくて！：劇場版「残響編」 2027年5月公開 謎の美少年・ミノル役に釘宮理恵",
+          "url": "https://mantan-web.jp/article/20261128dog00m200025000a.html",
+          "source": "Mantan Web",
           "publishedAt": "2026-11-28T09:00:00.000Z",
           "isPR": false
         }
@@ -695,56 +711,6 @@
       ]
     },
     {
-      "id": "a12263913f69",
-      "title": "「壬氏さま激おこ案件」「馬閃終了のお知らせw」…「薬屋のひとりごと」馬閃のやらかし大賞にSNS大爆笑!! 不憫すぎる里樹妃には「なんでこんな辛いの」「本当にかわいそう」の声も【第57話ネタバレあり反応まとめ】",
-      "summary": "TVアニメ『薬屋のひとりごと』第57話「積み重なる問題」が2026年11月27日（金）に放送。里樹妃の複雑な過去や事情が明かされ、重い空気が流れた一方、ラストに馬閃が最大規模の失態を犯し、SNSは爆笑の嵐となった。",
-      "url": "https://animeanime.jp/article/2026/11/28/105165.html",
-      "image": "https://animeanime.jp/imgs/rss/961217.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-11-28T07:15:40.000Z",
-      "sourceCount": 4,
-      "articleCount": 5,
-      "categories": [
-        "anime",
-        "web"
-      ],
-      "keywords": [
-        "薬屋",
-        "壬氏",
-        "問題"
-      ],
-      "articles": [
-        {
-          "title": "薬屋のひとりごと＞第57話「積み重なる問題」 壬氏の奥方選び！？ 危険性を秘めた薬に謎の仙女の影 (MANTANWEB)",
-          "url": "https://news.yahoo.co.jp/articles/f1ddacd3b7574fa569429273be26f7c5168b7773/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-11-27T03:04:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アニメ『薬屋のひとりごと』3期9話“積み重なる問題”。盗賊騒ぎのあとも問題は山積み。さらに白蛇のごとき謎の仙女の影がふたたびちらつく",
-          "url": "https://dengekionline.com/article/202611/95238",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-11-26T22:20:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "薬屋のひとりごと：第57話「積み重なる問題」 壬氏の奥方選び！？ 危険性を秘めた薬に謎の仙女の影",
-          "url": "https://mantan-web.jp/article/20261126dog00m200066000a.html",
-          "source": "Mantan Web",
-          "publishedAt": "2026-11-26T21:08:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『薬屋のひとりごと』壬氏の“奥方選び”が判明…里樹妃も候補に 第57話あらすじ＆場面カット公開（オリコン）",
-          "url": "https://news.yahoo.co.jp/articles/b53c1b553997f563b80d853b92ec08ff8ec033bb",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-11-26T17:40:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "d91bb37e249e",
       "title": "『陰の実力者になりたくて！Phantom Echoes』発売日が2027年5月14日に決定！各ストアで予約受付開始、デラックス版の特典も発表",
       "summary": "",
@@ -831,12 +797,12 @@
       ]
     },
     {
-      "id": "65ceac535adb",
-      "title": "『異世界喰滅のサメ』TVアニメ化決定！！ティザーPVとビジュアルが解禁！召喚されたのは、最強最悪のサメでした。",
+      "id": "d2af146a49f3",
+      "title": "「【画像】『異世界喰滅のサメ』TVアニメ化決定！特報映像＆ビジュアル公開！原作者、スタッフ、さらにサメ映像関係者からの応援コメントも到着」の画像2/2 | SPICE - エンタメ特化型情報メディア スパイス",
       "summary": "",
-      "url": "https://predge.jp/pr/366776/",
-      "image": "https://img.youtube.com/vi/juZQyMKROvI/sddefault.jpg",
-      "leadSource": "PR EDGE",
+      "url": "https://spice.eplus.jp/articles/350727/images/1444093",
+      "image": "https://prcdn.freetls.fastly.net/release_image/49835/1061/49835-1061-24b2b45e49b59b32c814c85bffa4664f-1909x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "leadSource": "エンタメ特化型情報メディア スパイス",
       "publishedAt": "2026-11-27T08:10:01.000Z",
       "sourceCount": 3,
       "articleCount": 4,
@@ -850,11 +816,11 @@
       ],
       "articles": [
         {
-          "title": "「【画像】『異世界喰滅のサメ』TVアニメ化決定！特報映像＆ビジュアル公開！原作者、スタッフ、さらにサメ映像関係者からの応援コメントも到着」の画像2/2 | SPICE - エンタメ特化型情報メディア スパイス",
-          "url": "https://spice.eplus.jp/articles/350727/images/1444093",
-          "source": "エンタメ特化型情報メディア スパイス",
-          "publishedAt": "2026-11-27T02:16:55.000Z",
-          "isPR": false
+          "title": "『異世界喰滅のサメ』TVアニメ化決定！！ティザーPVとビジュアルが解禁！召喚されたのは、最強最悪のサメでした。",
+          "url": "https://prtimes.jp/main/html/rd/p/000001061.000049835.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-11-27T08:10:01.000Z",
+          "isPR": true
         },
         {
           "title": "『異世界喰滅のサメ』TVアニメ化決定！特報映像＆ビジュアル公開！原作者、スタッフ、さらにサメ映像関係者からの応援コメントも到着の画像1/2",
@@ -903,6 +869,42 @@
           "url": "https://barks.jp/news/1107396",
           "source": "BARKS",
           "publishedAt": "2026-11-29T03:42:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "a12263913f69",
+      "title": "「壬氏さま激おこ案件」「馬閃終了のお知らせw」…「薬屋のひとりごと」馬閃のやらかし大賞にSNS大爆笑!! 不憫すぎる里樹妃には「なんでこんな辛いの」「本当にかわいそう」の声も【第57話ネタバレあり反応まとめ】",
+      "summary": "TVアニメ『薬屋のひとりごと』第57話「積み重なる問題」が2026年11月27日（金）に放送。里樹妃の複雑な過去や事情が明かされ、重い空気が流れた一方、ラストに馬閃が最大規模の失態を犯し、SNSは爆笑の嵐となった。",
+      "url": "https://animeanime.jp/article/2026/11/28/105165.html",
+      "image": "https://animeanime.jp/imgs/rss/961217.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-11-28T07:15:40.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "keywords": [
+        "薬屋",
+        "壬氏",
+        "問題"
+      ],
+      "articles": [
+        {
+          "title": "薬屋のひとりごと＞第57話「積み重なる問題」 壬氏の奥方選び！？ 危険性を秘めた薬に謎の仙女の影 (MANTANWEB)",
+          "url": "https://news.yahoo.co.jp/articles/f1ddacd3b7574fa569429273be26f7c5168b7773/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-11-27T03:04:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "アニメ『薬屋のひとりごと』3期9話“積み重なる問題”。盗賊騒ぎのあとも問題は山積み。さらに白蛇のごとき謎の仙女の影がふたたびちらつく",
+          "url": "https://dengekionline.com/article/202611/95238",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-26T22:20:00.000Z",
           "isPR": false
         }
       ]
@@ -1028,12 +1030,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T17:00:18.226Z",
-    "previousCount": 142,
-    "newCount": 17
+    "previousAt": "2026-11-29T17:30:18.334Z",
+    "previousCount": 138,
+    "newCount": 13
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T18:00:18.334Z",
+  "nextUpdateAt": "2026-11-29T18:30:17.860Z",
   "items": [
     {
       "id": "f9cd9235e03d",
@@ -1564,6 +1566,26 @@
       "isNew": false
     },
     {
+      "id": "01371568aec8",
+      "title": "転生貴族、鑑定スキルで成り上がる 第３期 [字] ＃ 【アガルアニメ】",
+      "url": "https://www.tbs.co.jp/tv/20261206_C854.html",
+      "host": "tbs.co.jp",
+      "source": "TBSテレビ",
+      "summary": "",
+      "publishedAt": "2026-11-28T19:56:24.000Z",
+      "image": "https://www.tbs.co.jp/ro/img/ogp.png",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensei-kizoku"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "24e086fbe441",
       "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』 ｜ 家計を応援キャンペーン",
       "url": "https://www.stv.jp/tv/topics/mkighr0000002lq1.html",
@@ -1582,6 +1604,47 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "879aaa7d7876",
+      "title": "『薬屋のひとりごと』“くすりのまち”富山と大型タイアップ 猫猫たちのラッピング市電が走る",
+      "url": "https://www.sanyonews.jp/article/2024546?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-11-28T19:02:41.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/f/c/0/e/fc0ebf27b76429f5bf31dd116ef0dfbd_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "16065eb5181d",
+      "title": "【モンスト】無職転生コラボのガチャシミュレーター",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587602",
+      "host": "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-28T17:55:21.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587602.png?date=1794471138",
+      "categories": [
+        "game",
+        "goods"
+      ],
+      "works": [
+        "mushoku"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "eb0d00bfef2c",
@@ -1760,7 +1823,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2e43cbee2e84",
@@ -1838,7 +1901,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4d91269ad5b0",
@@ -1881,6 +1944,26 @@
       "isNew": false
     },
     {
+      "id": "44b088e3f4a0",
+      "title": "陰の実力者になりたくて！：劇場版「残響編」 2027年5月公開 謎の美少年・ミノル役に釘宮理恵",
+      "url": "https://mantan-web.jp/article/20261128dog00m200025000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-11-28T09:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/28/20261128dog00m200025000a/001.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kagejitsu"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "3e278402ea68",
       "title": "「異世界喰滅のサメ」TVアニメ化、メインスタッフ発表 「温泉シャーク」監督らサメ映画関係者から応援コメント到着",
       "url": "https://anime.eiga.com/news/127971/",
@@ -1896,7 +1979,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9db9ddc661e4",
@@ -1999,26 +2082,6 @@
       "isNew": false
     },
     {
-      "id": "44b088e3f4a0",
-      "title": "陰の実力者になりたくて！：劇場版「残響編」 2027年5月公開 謎の美少年・ミノル役に釘宮理恵",
-      "url": "https://mantan-web.jp/article/20261128dog00m200025000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
-      "summary": "",
-      "publishedAt": "2026-11-28T09:00:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/28/20261128dog00m200025000a/001.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kagejitsu"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "8a11f7de6d92",
       "title": "REIRIE、新曲「ヨーロレヨーエン」がTVアニメ『おデブ悪女に転生したら、なぜかラスボス王子様に執着されています』OPテーマに決定！",
       "url": "http://www.excite.co.jp/news/article/Lisani_0000323110/",
@@ -2076,6 +2139,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "97bd2fc3c06c",
+      "title": "TVアニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』第9話「休めない夏休み」あらすじ・先行カットが公開！",
+      "url": "https://www.akiba-plus.com/?p",
+      "host": "akiba-plus.com",
+      "source": "秋葉原ＰＬＵＳ",
+      "summary": "",
+      "publishedAt": "2026-11-28T05:41:30.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "62c69dc524a9",
@@ -2155,27 +2236,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "43dffd60cb41",
-      "title": "「陰の実力者になりたくて！」「ゴブリンスレイヤー」「バスタード・ソードマン」最新巻が人気！Amazon Kindle本マンガ「売れ筋ランキング」コミック単行本上位20！（2026年11月27日版）",
-      "url": "https://hobby.dengeki.com/news/3249009/",
-      "host": "hobby.dengeki.com",
-      "source": "電撃ホビーウェブ",
-      "summary": "",
-      "publishedAt": "2026-11-28T03:30:00.000Z",
-      "image": "https://hobby.dengeki.com/ss/hobby/2026/11/tc_aNzJ-7nzjqboizUsasGsBPvnTbxAvvrW_Ci2VgoHAHOVqo_ZqybtHFHtsKSlRUKZ3.jpg",
-      "categories": [
-        "comic",
-        "web"
-      ],
-      "works": [
-        "kagejitsu"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "9b09b79fab07",
@@ -2298,6 +2358,26 @@
       "isNew": false
     },
     {
+      "id": "83aab6c2696e",
+      "title": "『薬屋のひとりごと（サンデーGX）』最新刊23巻・特装版は箔押し仕様を含む13枚のポストカードが付属の豪華セット！",
+      "url": "https://dengekionline.com/article/202611/94920",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-11-27T21:40:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/94920/ogp_DBVz.jpg?x=1280",
+      "categories": [
+        "book"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "fd28dc6a87f0",
       "title": "盾の勇者の成り上がり Season 4 #1〜12【無料ビデオ2週間】",
       "url": "https://abema.tv/channels/anime-live/slots/9rHshjDpSXQzYX",
@@ -2336,6 +2416,24 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "f9ca5a6c9075",
+      "title": "『世界最高の暗殺者、異世界貴族に転生する』第2期、来年1月放送 PV解禁で新キャラ役は上坂すみれ・外崎友亮",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxONlBjV0dLSTEzTkNXcHN0RHBPOTNaZlJ1eEprSGFyRFIxdUlvaS1lZFVIQVR1MVlLc2dJRkNXbHVFMGZTbjZQWjVEZmtmeXYxQUpFWk9QaW44MGowcU4tSGZjaWYtd1FfMGtFUHQ5N3FMam0tdGxDckF0b09OSkVLd3RzbzhVMGR2MGF1ek9ycW04WDhNRFhQQUdKNHNZVVBseGhjWU9ISVoyeXo0RHhoSmFUMC1ZcmdWS2dmNXA2OWNwWVYxVHFsUmxlN3A1b3A3Z081WTViMTkwaGZvZWdKdzVLd0tyWk9CUC1uRFNBSHExQzFVNzI1SDlRcXZldlBuRGp0dFpnc2MwNnRhc0JLNzJ5SUNlQS1sZ1l6elVLazM4aEdFVUY4a1NuMWJDcjczNHVSU3ZEbks2WmY2ZXFZZ01HRzZuZDQtYTkxSkVaQzQ4ZjZnMUd4eg?oc=5",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-11-27T17:37:29.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -2357,6 +2455,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "de44fb35eecf",
+      "title": "アニメ「薬屋のひとりごと」里樹妃（リーシュヒ）の声優・キャラ情報まとめ｜猫猫との関係は？ | アニメニュース | アニメフリークス",
+      "url": "https://times.abema.tv/articles/-/10102557",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-11-27T16:37:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/5/3/1200w/img_53c0aaa66c795b98b7bc1c34021efdc7167111.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "924f1273e94d",
@@ -2418,6 +2536,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4db84007a579",
+      "title": "【まおりゅう】ヘスティア[炉の女神]の評価とスキル【転スラ】",
+      "url": "https://appmedia.jp/ten-sura-m/79223501",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-27T15:09:12.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2025/08/133015_dnb38.webp",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "3f8bb5f68bef",
@@ -2517,23 +2655,22 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "a433acb43de8",
-      "title": "アニメ『Re:ゼロから始める異世界生活 4th season』はどこで見れる？サブスク・配信サービスを全調査 | VODB! by チバテレ",
-      "url": "https://www.chiba-tv.com/vod-db/rezero-s4-anime/",
+      "id": "f7ac8bfe4b43",
+      "title": "アニメ『追放された転生重騎士はゲーム知識で無双する』はどこで見れる？サブスク・配信サービスを全調査 | VODB! by チバテレ",
+      "url": "https://www.chiba-tv.com/vod-db/tsuihou-jukishi-anime/",
       "host": "chiba-tv.com",
       "source": "千葉テレビ放送",
       "summary": "",
-      "publishedAt": "2026-11-27T14:51:56.000Z",
-      "image": "https://www.chiba-tv.com/vod-db/wp-content/uploads/2026/06/eyecatch_rezero-4th-anime.png",
+      "publishedAt": "2026-11-27T14:51:53.000Z",
+      "image": "https://www.chiba-tv.com/vod-db/wp-content/uploads/2026/06/eyecatch_tsuihou-jukishi-anime.png",
       "categories": [
-        "anime"
+        "anime",
+        "game"
       ],
-      "works": [
-        "rezero"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -2718,26 +2855,6 @@
       "isNew": false
     },
     {
-      "id": "fecbb089b1e4",
-      "title": "『無職転生』スマホゲームに“サンタ姿”エリスが実装！クリスマスに「聖夜の看板娘」新登場（オタク総研）",
-      "url": "https://news.yahoo.co.jp/articles/ea26e41ba7375638d7c90378dbc1f60bcabd02c3",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-11-27T10:20:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00192000-otakulab-000-1-view.jpg?exp=10800",
-      "categories": [
-        "game"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "ca271832325b",
       "title": "「薬屋のひとりごと」猫猫＆壬氏に、劇場版のキャラ・沐清、若晴、水蛇らもグッズに！秋葉原「TOPPA!!! BASE AKIBA」でコラボ実施 (アニメ！アニメ！)",
       "url": "https://news.yahoo.co.jp/articles/448ddff4debf2e0fc664a85e90f53c5fa6573604/images/000",
@@ -2752,6 +2869,26 @@
       ],
       "works": [
         "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "fecbb089b1e4",
+      "title": "『無職転生』スマホゲームに“サンタ姿”エリスが実装！クリスマスに「聖夜の看板娘」新登場",
+      "url": "https://0115765.com/archives/215561",
+      "host": "0115765.com",
+      "source": "オタク総研",
+      "summary": "",
+      "publishedAt": "2026-11-27T09:42:16.000Z",
+      "image": "https://0115765.com/wp-content/uploads/2026/11/20261127-hc1jb0my-1024x576.jpg",
+      "categories": [
+        "game"
+      ],
+      "works": [
+        "mushoku"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -2802,17 +2939,17 @@
     {
       "id": "65ceac535adb",
       "title": "『異世界喰滅のサメ』TVアニメ化決定！！ティザーPVとビジュアルが解禁！召喚されたのは、最強最悪のサメでした。",
-      "url": "https://predge.jp/pr/366776/",
-      "host": "predge.jp",
-      "source": "PR EDGE",
+      "url": "https://prtimes.jp/main/html/rd/p/000001061.000049835.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
       "summary": "",
       "publishedAt": "2026-11-27T08:10:01.000Z",
-      "image": "https://img.youtube.com/vi/juZQyMKROvI/sddefault.jpg",
+      "image": "https://prcdn.freetls.fastly.net/release_image/49835/1061/49835-1061-24b2b45e49b59b32c814c85bffa4664f-1909x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
         "anime"
       ],
       "works": [],
-      "isPR": false,
+      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -2996,6 +3133,46 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f04ef878b3c3",
+      "title": "【まおりゅう】黒裁ディアブロ[黒裁ノ悪魔]の評価とスキル【転スラ】",
+      "url": "https://appmedia.jp/ten-sura-m/79883249",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/03/115547_4uvxi.webp",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "180739db449d",
+      "title": "【まおりゅう】神智リムル[神智ノ魔王]の評価とスキル【転スラ】",
+      "url": "https://appmedia.jp/ten-sura-m/80544403",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/152117_efbtx.webp",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "2ee87371d164",
@@ -3215,7 +3392,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b71dd90c97eb",
@@ -3327,7 +3504,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cd39c45ba46c",
@@ -3369,6 +3546,24 @@
       "isNew": false
     },
     {
+      "id": "2325aff2b907",
+      "title": "漫画『どう見ても悪役令嬢なので婚約解消してください』無料rawで読める？ネタバレと感想もご紹介！ - https://comic-report.com/",
+      "url": "https://comic-report.com/doumitemo/",
+      "host": "comic-report.com",
+      "source": "https://comic-report.com/",
+      "summary": "",
+      "publishedAt": "2026-11-27T03:10:53.000Z",
+      "image": "https://comic-report.com/wp-content/uploads/2026/11/『どう見ても悪役令嬢なので婚約解消してください』無料rawで読める？ネタバレと感想もご紹介！.png",
+      "categories": [
+        "comic"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "88caeea6707c",
       "title": "2026年秋アニメED主題歌、どの曲が好き？ 3位「生徒会にも穴はある！」ナナヲアカリ、2位「魔法少女育成計画restart」Daisy×Daisy、1位は…「薬屋のひとりごと」Eve",
       "url": "https://news.yahoo.co.jp/articles/e18873caeec961ce0f7a32e56114762e2786691f",
@@ -3386,7 +3581,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aaf8cf8902f4",
@@ -3406,7 +3601,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e2b1dd795783",
@@ -3446,7 +3641,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d2af146a49f3",
@@ -3464,7 +3659,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b1030b8d0b3",
@@ -3485,24 +3680,6 @@
       "isNew": false
     },
     {
-      "id": "551a4eea9f19",
-      "title": "敵国潜入のはずが観光旅行!? 最強少年、行く先々で騒動を解決！ 『最強少年はチートな(元)貴族だった11 転生冒険者の異世界スローライフ』発行 いずみノベルズ11月の新刊",
-      "url": "https://prtimes.jp/main/html/rd/p/000007872.000005875.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-11-27T02:00:02.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/5875/7872/5875-7872-1c18cc8dd2fe9c34afdf1bbe389d438d-1094x1606.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "categories": [
-        "book"
-      ],
-      "works": [],
-      "isPR": true,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "e0bdffc4356f",
       "title": "【特報映像】TVアニメ「異世界喰滅のサメ」ティザーPV",
       "url": "https://entametalk.com/gallery/212686",
@@ -3518,7 +3695,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d36cfc9a71c6",
@@ -3555,7 +3732,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c8e66ab320a",
@@ -3616,6 +3793,24 @@
       "isNew": false
     },
     {
+      "id": "4173bfa3e20d",
+      "title": "TVアニメ「おデブ悪女に転生したら、なぜかラスボス王子様に執着されています」",
+      "url": "https://news.nicovideo.jp/watch/nw20037364",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-11-26T23:15:20.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "1ba3eb7d1533",
       "title": "【99円】マンガ『オーバーロード』『蜘蛛ですが、なにか？』などの人気作が“1冊99円”となるKindleセール開催中！",
       "url": "https://news.nicovideo.jp/watch/nw20037190?from",
@@ -3633,7 +3828,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4f0eea5dcfb7",
@@ -3653,7 +3848,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d6b4bfc5df0",
@@ -3689,46 +3884,6 @@
       ],
       "works": [
         "tate"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d703e6786435",
-      "title": "薬屋のひとりごと：第57話「積み重なる問題」 壬氏の奥方選び！？ 危険性を秘めた薬に謎の仙女の影",
-      "url": "https://mantan-web.jp/article/20261126dog00m200066000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
-      "summary": "",
-      "publishedAt": "2026-11-26T21:08:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/26/20261126dog00m200066000a/001.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ccd3c9bf48a0",
-      "title": "『薬屋のひとりごと』壬氏の“奥方選び”が判明…里樹妃も候補に 第57話あらすじ＆場面カット公開（オリコン）",
-      "url": "https://news.yahoo.co.jp/articles/b53c1b553997f563b80d853b92ec08ff8ec033bb",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-11-26T17:40:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000536-oric-000-11-view.jpg?exp=10800",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
       ],
       "isPR": false,
       "viaGoogle": false,
