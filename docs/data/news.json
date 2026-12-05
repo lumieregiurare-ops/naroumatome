@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-05T12:00:19.970Z",
+  "updatedAt": "2026-12-05T12:30:20.523Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 139,
-  "todayCount": 58,
+  "total": 141,
+  "todayCount": 61,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 102
+      "count": 104
     },
     {
       "id": "comic",
@@ -42,7 +42,7 @@
     {
       "id": "other",
       "label": "そのほか",
-      "count": 12
+      "count": 13
     }
   ],
   "works": [
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 38
+      "count": 39
     },
     {
       "id": "kagejitsu",
@@ -296,11 +296,15 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 18
+      "count": 19
     },
     {
       "name": "ラノベニュースオンライン",
       "count": 10
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 8
     },
     {
       "name": "山陽新聞",
@@ -315,15 +319,11 @@
       "count": 7
     },
     {
-      "name": "ニコニコニュース",
-      "count": 7
+      "name": "電撃オンライン",
+      "count": 6
     },
     {
       "name": "アニメ！アニメ！",
-      "count": 5
-    },
-    {
-      "name": "電撃オンライン",
       "count": 5
     },
     {
@@ -347,10 +347,6 @@
       "count": 3
     },
     {
-      "name": "ABEMA",
-      "count": 3
-    },
-    {
       "name": "WEBザテレビジョン",
       "count": 3
     },
@@ -359,11 +355,11 @@
       "count": 3
     },
     {
-      "name": "アニメハック",
+      "name": "日刊スポーツ",
       "count": 2
     },
     {
-      "name": "日刊スポーツ",
+      "name": "シネマトゥデイ",
       "count": 2
     },
     {
@@ -372,6 +368,10 @@
     },
     {
       "name": "コラボカフェ",
+      "count": 2
+    },
+    {
+      "name": "ABEMA",
       "count": 2
     },
     {
@@ -388,10 +388,6 @@
     },
     {
       "name": "横浜市",
-      "count": 1
-    },
-    {
-      "name": "シネマトゥデイ",
       "count": 1
     },
     {
@@ -475,6 +471,10 @@
       "count": 1
     },
     {
+      "name": "アニメハック",
+      "count": 1
+    },
+    {
       "name": "リアルサウンド",
       "count": 1
     },
@@ -516,8 +516,8 @@
       "image": "https://animeanime.jp/imgs/rss/963944.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-05T11:02:36.000Z",
-      "sourceCount": 13,
-      "articleCount": 17,
+      "sourceCount": 12,
+      "articleCount": 15,
       "categories": [
         "anime",
         "goods"
@@ -533,6 +533,13 @@
           "url": "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid",
           "source": "横浜市",
           "publishedAt": "2026-12-05T11:02:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』ゴールドカーペットイベント＆舞台あいさつ開催！：フォトギャラリー",
+          "url": "https://www.cinematoday.jp/gallery/E0029519",
+          "source": "シネマトゥデイ",
+          "publishedAt": "2026-12-05T07:56:47.000Z",
           "isPR": false
         },
         {
@@ -575,13 +582,6 @@
           "url": "https://news.yahoo.co.jp/articles/5cac5c2f8f90562cacd56323640cb6b757dbf18a?page",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-05T03:00:02.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：海に沈む猫猫 叫ぶ壬氏 最終予告公開 「名探偵コナン」青山剛昌の応援イラストも",
-          "url": "https://mantan-web.jp/article/20261204dog00m200084000a.html",
-          "source": "Mantan Web",
-          "publishedAt": "2026-12-05T03:00:00.000Z",
           "isPR": false
         }
       ]
@@ -668,10 +668,10 @@
       "id": "80294cb7c996",
       "title": "「悪役令嬢の追放後！教会改革ごはんで悠々シスター暮らし」27年にTVアニメ化決定 長谷川育美、阿座上洋平が出演",
       "summary": "",
-      "url": "https://anime.eiga.com/news/128021/",
-      "image": "https://media.eiga.com/images/anime/news/128021/photo/0bcd19f843d5723f/640.jpg",
-      "leadSource": "アニメハック",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "url": "https://news.nicovideo.jp/watch/nw20091698?news_ref",
+      "image": "https://assets.ln-news.com/images/medias/ac40d74a73534677a6d61f862b3907e2.jpg",
+      "leadSource": "ニコニコニュース",
+      "publishedAt": "2026-12-05T11:00:15.000Z",
       "sourceCount": 5,
       "articleCount": 5,
       "categories": [
@@ -709,6 +709,55 @@
           "url": "https://mediadogs.jp/2026/12/04/akuyaku-reijo-tsuihougo-anime-2027/",
           "source": "https://mediadogs.jp/",
           "publishedAt": "2026-12-03T23:12:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "318777523378",
+      "title": "アニメ『アラフォー賢者の異世界生活日記』1月4日放送開始。OPはクレイジーケンバンドに決定！",
+      "summary": "",
+      "url": "https://dengekionline.com/article/202612/96270",
+      "image": "https://cimg.kgl-systems.io/camion/files/96270/ogp_FyTB.jpg?x=1280",
+      "leadSource": "電撃オンライン",
+      "publishedAt": "2026-12-05T11:55:00.000Z",
+      "sourceCount": 4,
+      "articleCount": 5,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "アラフォー",
+        "賢者",
+        "世界"
+      ],
+      "articles": [
+        {
+          "title": "TVアニメ「アラフォー賢者の異世界生活日記」メインPV [画像・動画ギャラリー 16/17]",
+          "url": "https://natalie.mu/comic/gallery/news/701219/media/145437",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-04T09:04:32.000Z",
+          "isPR": false
+        },
+        {
+          "title": "クレイジーケンバンドの新曲「世界は俺を休ませない」が1月アニメ『アラフォー賢者の異世界生活日記』OP主題歌に決定",
+          "url": "https://spice.eplus.jp/articles/350965",
+          "source": "エンタメ特化型情報メディア スパイス",
+          "publishedAt": "2026-12-04T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "クレイジーケンバンド、新曲「世界は俺を休ませない」がTVアニメ『アラフォー賢者の異世界生活日記』主題歌に決定！ - POPSCENE",
+          "url": "https://popscene.jp/news/062443",
+          "source": "POPSCENE - ポップシーン",
+          "publishedAt": "2026-12-04T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "クレイジーケンバンド、アラフォー賢者の異世界生活アニメに曲提供「世界は俺を休ませない」（コメントあり）",
+          "url": "https://natalie.mu/music/news/701165",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-04T09:00:00.000Z",
           "isPR": false
         }
       ]
@@ -852,48 +901,6 @@
           "url": "https://news.yahoo.co.jp/articles/acf4db1b390709f9c786a9693147c25636c8d82a?source",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-05T07:31:23.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "4f7f81f3c36e",
-      "title": "TVアニメ「アラフォー賢者の異世界生活日記」メインPV [画像・動画ギャラリー 16/17]",
-      "summary": "",
-      "url": "https://natalie.mu/comic/gallery/news/701219/media/145437",
-      "image": "https://popscene.jp/img/CKB20250715.jpeg",
-      "leadSource": "ナタリー",
-      "publishedAt": "2026-12-04T09:04:32.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "アラフォー",
-        "賢者",
-        "世界"
-      ],
-      "articles": [
-        {
-          "title": "クレイジーケンバンドの新曲「世界は俺を休ませない」が1月アニメ『アラフォー賢者の異世界生活日記』OP主題歌に決定",
-          "url": "https://spice.eplus.jp/articles/350965",
-          "source": "エンタメ特化型情報メディア スパイス",
-          "publishedAt": "2026-12-04T09:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "クレイジーケンバンド、新曲「世界は俺を休ませない」がTVアニメ『アラフォー賢者の異世界生活日記』主題歌に決定！ - POPSCENE",
-          "url": "https://popscene.jp/news/062443",
-          "source": "POPSCENE - ポップシーン",
-          "publishedAt": "2026-12-04T09:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "クレイジーケンバンド、アラフォー賢者の異世界生活アニメに曲提供「世界は俺を休ませない」（コメントあり）",
-          "url": "https://natalie.mu/music/news/701165",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-04T09:00:00.000Z",
           "isPR": false
         }
       ]
@@ -1087,13 +1094,51 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-05T11:30:25.985Z",
-    "previousCount": 141,
-    "newCount": 1
+    "previousAt": "2026-12-05T12:00:19.970Z",
+    "previousCount": 139,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-05T12:30:19.970Z",
+  "nextUpdateAt": "2026-12-05T13:00:20.523Z",
   "items": [
+    {
+      "id": "68fd5aa6e1c0",
+      "title": "『薬屋のひとりごと』第3期OPのフル尺新映像！飛蝗の大群、謎の仙女、そして西都へ…重要シーンが続々登場（オタク総研）",
+      "url": "https://news.yahoo.co.jp/articles/162394738e79d8583be37f5b903f462e95a3b533",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-05T12:22:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00212200-otakulab-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "318777523378",
+      "title": "アニメ『アラフォー賢者の異世界生活日記』1月4日放送開始。OPはクレイジーケンバンドに決定！",
+      "url": "https://dengekionline.com/article/202612/96270",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-05T11:55:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/96270/ogp_FyTB.jpg?x=1280",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "ab1d0a299045",
       "title": "ありあけ 『劇場版 薬屋のひとりごと 亡妃の秘宝』とコラボレーション「薬屋のひとりごとハーバー」12/4(金) から数量限定販売！",
@@ -1118,12 +1163,12 @@
     {
       "id": "80294cb7c996",
       "title": "「悪役令嬢の追放後！教会改革ごはんで悠々シスター暮らし」27年にTVアニメ化決定 長谷川育美、阿座上洋平が出演",
-      "url": "https://anime.eiga.com/news/128021/",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
+      "url": "https://news.nicovideo.jp/watch/nw20091698?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "image": "https://media.eiga.com/images/anime/news/128021/photo/0bcd19f843d5723f/640.jpg",
+      "publishedAt": "2026-12-05T11:00:15.000Z",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -1172,7 +1217,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0f37b66f127f",
@@ -1411,6 +1456,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "830b07c4d793",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』ゴールドカーペットイベント＆舞台あいさつ開催！：フォトギャラリー",
+      "url": "https://www.cinematoday.jp/gallery/E0029519",
+      "host": "cinematoday.jp",
+      "source": "シネマトゥデイ",
+      "summary": "",
+      "publishedAt": "2026-12-05T07:56:47.000Z",
+      "image": "https://img.cinematoday.jp/a/gb4kIpz9wWmX/_size_r1200x630/_v_1796459652/main.jpg",
+      "categories": [
+        "goods",
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "5d240fc94ac1",
@@ -1874,26 +1940,6 @@
       "isNew": false
     },
     {
-      "id": "5b3f2206d596",
-      "title": "『薬屋のひとりごと』猫猫＆壬氏が織りなす幻想世界 六本木ヒルズ展望台で初の“舞”イベント",
-      "url": "https://www.sanyonews.jp/article/1938679?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-05T01:48:20.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/1/8/6/d/186de6bed03b1bb06f72b3fe36057ad9_1.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "60583bd8e01c",
       "title": "ノクターンノベルズ発の異世界ハーレムファンタジー！コミカライズ最新刊『捨て石勇者、魔王の下でリスタート4』発売！かつての仲間が最強の敵となって立ちはだかる！？",
       "url": "https://news.infoseek.co.jp/article/prtimes_000001064_000049835/",
@@ -1907,6 +1953,26 @@
         "book"
       ],
       "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "e7df6b0980df",
+      "title": "アニメーターの桂憲一郎さん死去 59歳 『マクロス7』『ナイツ&マジック』『転スラ』などに参加",
+      "url": "https://www.sanyonews.jp/article/1999801?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-05T01:37:49.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/8/5/6/0/85601ade2ad552eb52eaca18ac62df8f_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1971,6 +2037,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "2a54fb5a48e7",
+      "title": "『薬屋のひとりごと』猫猫＆壬氏の激動を“5分で総復習” シリーズ屈指の名場面と2人の関係性の変化を凝縮",
+      "url": "https://www.sanyonews.jp/article/2024545?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-05T00:28:51.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/8/5/8/8/85884a3e9b2890c1d35f73e74055e23a_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "61fd4ecf72f4",
@@ -2043,26 +2129,6 @@
         "anime"
       ],
       "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1615e9d935d0",
-      "title": "薬屋のひとりごと 第3期 #49〜60",
-      "url": "https://abema.tv/channels/abema-anime-3/slots/FJXJx5cLj3P3H9",
-      "host": "abema.tv",
-      "source": "ABEMA",
-      "summary": "",
-      "publishedAt": "2026-12-04T22:24:51.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -2699,26 +2765,6 @@
         "tate"
       ],
       "isPR": true,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e7df6b0980df",
-      "title": "アニメーターの桂憲一郎さん死去 59歳 『マクロス7』『ナイツ&マジック』『転スラ』などに参加",
-      "url": "https://www.sanyonews.jp/photo/detail?article_id",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-04T01:08:33.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
