@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-06T17:00:19.187Z",
+  "updatedAt": "2026-12-06T17:30:26.704Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 128,
+  "total": 130,
   "todayCount": 0,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 86
+      "count": 88
     },
     {
       "id": "comic",
@@ -37,7 +37,7 @@
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 12
+      "count": 13
     },
     {
       "id": "other",
@@ -50,7 +50,7 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 12
+      "count": 13
     },
     {
       "id": "mushoku",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 39
+      "count": 41
     },
     {
       "id": "kagejitsu",
@@ -296,11 +296,11 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 16
+      "count": 18
     },
     {
       "name": "山陽新聞",
-      "count": 15
+      "count": 16
     },
     {
       "name": "ラノベニュースオンライン",
@@ -319,16 +319,16 @@
       "count": 6
     },
     {
-      "name": "WEBザテレビジョン",
-      "count": 5
-    },
-    {
       "name": "アニメ！アニメ！",
       "count": 5
     },
     {
       "name": "電撃オンライン",
       "count": 5
+    },
+    {
+      "name": "WEBザテレビジョン",
+      "count": 4
     },
     {
       "name": "ABEMA TIMES",
@@ -343,6 +343,10 @@
       "count": 3
     },
     {
+      "name": "TVer",
+      "count": 3
+    },
+    {
       "name": "ニコニコニュース",
       "count": 3
     },
@@ -353,10 +357,6 @@
     {
       "name": "PR TIMES",
       "count": 3
-    },
-    {
-      "name": "ABEMA",
-      "count": 2
     },
     {
       "name": "アニメハック",
@@ -379,16 +379,16 @@
       "count": 2
     },
     {
-      "name": "TVer",
-      "count": 2
-    },
-    {
       "name": "エンタメ特化型情報メディア スパイス",
       "count": 2
     },
     {
       "name": "キャラグー",
       "count": 2
+    },
+    {
+      "name": "ABEMA",
+      "count": 1
     },
     {
       "name": "AppBank",
@@ -998,12 +998,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T16:30:18.287Z",
-    "previousCount": 129,
-    "newCount": 10
+    "previousAt": "2026-12-06T17:00:19.187Z",
+    "previousCount": 128,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T17:30:19.187Z",
+  "nextUpdateAt": "2026-12-06T18:00:26.704Z",
   "items": [
     {
       "id": "048856b88e3c",
@@ -1057,26 +1057,6 @@
         "book"
       ],
       "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "bbaf4206b5ba",
-      "title": "＜薬屋のひとりごと＞OPテーマ、ヨルシカ「雲を抜け風下へ私だけ」 物語の展開に合わせた演出のスペシャルMVが公開",
-      "url": "https://thetv.jp/news/detail/1464277/19421757/",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-06T12:05:58.000Z",
-      "image": "https://thetv.jp/i/nw/1464277/19421757.jpg?w=1284",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1138,7 +1118,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c5afe5022b67",
@@ -1220,7 +1200,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b12af6e544a3",
@@ -1339,7 +1319,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7ee74f9eb63b",
@@ -1359,7 +1339,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "acce11e34092",
@@ -1379,7 +1359,7 @@
       "isPR": false,
       "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c487b5778291",
@@ -1419,7 +1399,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ebdbac27a63d",
@@ -1479,7 +1459,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f3e69035d730",
@@ -1658,7 +1638,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "21869127c01d",
@@ -1717,6 +1697,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "46ca8bb793fa",
+      "title": "『転スラ』魔王レオン動く！グランベルの軍勢も攻め入る 第89話あらすじ＆場面カット解禁",
+      "url": "https://www.sanyonews.jp/article/1962182?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-05T20:17:14.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/2/2/b/9/22b9c923dbfb3d78eddefbc250b30004_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "400a335ed4df",
@@ -1790,24 +1790,6 @@
       "works": [
         "tensura"
       ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "86c279374abe",
-      "title": "異世界・ファンタジーアニメ5チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
-      "url": "https://abema.tv/now-on-air/isekai-anime-5",
-      "host": "abema.tv",
-      "source": "ABEMA",
-      "summary": "",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1926,6 +1908,26 @@
       "isNew": false
     },
     {
+      "id": "f271aedd7d8f",
+      "title": "伊瀬茉莉也が“薬屋のひとりごと”シリーズに初参加「プレッシャーを感じていましたが…」共演声優の支えに感謝",
+      "url": "https://news.yahoo.co.jp/articles/427873060ac49b6d500ec15ba636d1c4c14ce80d",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:48:16.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-90205990-ann-000-3-view.jpg?exp=10800",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "017233b0a882",
       "title": "【まおりゅう】英傑杯最強キャラランキング｜最新Tier表【転スラ】",
       "url": "https://appmedia.jp/ten-sura-m/78901625",
@@ -1944,6 +1946,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "c6176b911c62",
+      "title": "見上愛＞ファンだった「薬屋のひとりごと」声優挑戦 プレッシャーで「内臓が出そうでした」（MANTANWEB）",
+      "url": "https://news.yahoo.co.jp/articles/f0321814072b3df92d24e081af7e6241078773ea",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:33:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000046-mantan-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "23b68611e916",
@@ -2001,7 +2023,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "66d5ba0f2ad2",
@@ -2043,6 +2065,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "85713fbd935c",
+      "title": "【アニメ薬屋のひとりごとコラボSP】主人公役の悠木碧登場&アフレコ裏側",
+      "url": "https://tver.jp/episodes/epz5abb2mp",
+      "host": "tver.jp",
+      "source": "TVer",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:19:08.000Z",
+      "image": "",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "296892cca838",
@@ -2675,7 +2718,7 @@
       "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
       "publishedAt": "2026-12-04T09:00:00.000Z",
-      "image": "",
+      "image": "https://spice.eplus.jp/images/zA6aue8KSraTE08X3nF8REc3SbEHHGPsBE9XegmqazkUcanuAAqMJt1UhSchhxCp",
       "categories": [
         "anime"
       ],
@@ -2951,7 +2994,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "01252e77f759",
@@ -3347,7 +3390,7 @@
       "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "image": "",
+      "image": "https://spice.eplus.jp/images/vKj5Pf0NrQsMviIlfiftbtWNvVNCUKe5KT8PEBYK3orHUJVCVvRCBDZNDkUGyvCH",
       "categories": [
         "anime",
         "comic"
