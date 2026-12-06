@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:00:19.806Z",
+  "updatedAt": "2026-12-06T14:30:21.010Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
@@ -12,12 +12,12 @@
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 85
+      "count": 83
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 11
+      "count": 13
     },
     {
       "id": "book",
@@ -37,12 +37,12 @@
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 13
+      "count": 16
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 13
+      "count": 12
     }
   ],
   "works": [
@@ -50,7 +50,7 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 12
+      "count": 13
     },
     {
       "id": "mushoku",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 40
+      "count": 38
     },
     {
       "id": "kagejitsu",
@@ -296,11 +296,11 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 16
+      "count": 17
     },
     {
       "name": "山陽新聞",
-      "count": 11
+      "count": 9
     },
     {
       "name": "ラノベニュースオンライン",
@@ -331,6 +331,10 @@
       "count": 5
     },
     {
+      "name": "Infoseek",
+      "count": 4
+    },
+    {
       "name": "ABEMA TIMES",
       "count": 3
     },
@@ -347,16 +351,8 @@
       "count": 3
     },
     {
-      "name": "ニコニコニュース",
-      "count": 3
-    },
-    {
-      "name": "Infoseek",
-      "count": 3
-    },
-    {
-      "name": "PR TIMES",
-      "count": 3
+      "name": "ABEMA",
+      "count": 2
     },
     {
       "name": "アニメハック",
@@ -371,15 +367,19 @@
       "count": 2
     },
     {
-      "name": "ABEMA",
-      "count": 2
-    },
-    {
       "name": "ライブドアニュース",
       "count": 2
     },
     {
       "name": "Koubo",
+      "count": 2
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 2
+    },
+    {
+      "name": "PR TIMES",
       "count": 2
     },
     {
@@ -399,7 +399,19 @@
       "count": 1
     },
     {
+      "name": "MOVIE WALKER PRESS",
+      "count": 1
+    },
+    {
       "name": "チネチッタ",
+      "count": 1
+    },
+    {
+      "name": "Dellows News",
+      "count": 1
+    },
+    {
+      "name": "TBS NEWS DIG",
       "count": 1
     },
     {
@@ -408,10 +420,6 @@
     },
     {
       "name": "アニメイトタイムズ",
-      "count": 1
-    },
-    {
-      "name": "Dellows News",
       "count": 1
     },
     {
@@ -443,6 +451,10 @@
       "count": 1
     },
     {
+      "name": "イザ！",
+      "count": 1
+    },
+    {
       "name": "GameWith",
       "count": 1
     },
@@ -460,10 +472,6 @@
     },
     {
       "name": "Gamerch",
-      "count": 1
-    },
-    {
-      "name": "愛媛新聞",
       "count": 1
     }
   ],
@@ -605,7 +613,7 @@
       "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-04T11:02:11.000Z",
       "sourceCount": 5,
-      "articleCount": 6,
+      "articleCount": 7,
       "categories": [
         "anime",
         "comic"
@@ -631,6 +639,13 @@
           "isPR": false
         },
         {
+          "title": "アクションファンタジー『闘神転生記』2027年アニメ化決定！超特報ビジュアル＆PVが一挙解禁",
+          "url": "https://news.infoseek.co.jp/article/abematimes_10294461/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "isPR": false
+        },
+        {
           "title": "『闘神転生記』2027年にアニメ化 映像公開で音楽は梶浦由記",
           "url": "https://news.infoseek.co.jp/article/oricon_2497183/",
           "source": "Infoseek",
@@ -649,6 +664,70 @@
           "url": "https://mantan-web.jp/article/20261203dog00m200105000a.html",
           "source": "Mantan Web",
           "publishedAt": "2026-12-04T00:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "6c21d10c71b2",
+      "title": "「劇場版 薬屋のひとりごと」米津玄師の主題歌が鮮やかに彩る♪ 最終予告映像が公開",
+      "summary": "『劇場版 薬屋のひとりごと 亡妃の秘宝』の主題歌として米津玄師が書き下ろした新曲「春が灯り」(読み：はるがともり）が、2026年12月14日にデジタルリリースされることが決定した。これに伴い、同曲が物語を鮮やかに彩る最終予告映像が公開された。",
+      "url": "https://animeanime.jp/article/2026/12/06/105405.html",
+      "image": "https://animeanime.jp/imgs/rss/964338.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-06T13:40:00.000Z",
+      "sourceCount": 4,
+      "articleCount": 7,
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "keywords": [
+        "薬屋",
+        "劇場版",
+        "亡妃"
+      ],
+      "articles": [
+        {
+          "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース",
+          "url": "https://www.billboard-japan.com/d_news/detail/168130",
+          "source": "Billboard JAPAN",
+          "publishedAt": "2026-12-06T13:40:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "見上愛「うずくファン心が…」『劇場版 薬屋のひとりごと 亡妃の秘宝』イベントで悠木碧＆大塚剛央らとのアフレコを振り返りニヤリ",
+          "url": "https://press.moviewalker.jp/news/article/1454456/",
+          "source": "MOVIE WALKER PRESS",
+          "publishedAt": "2026-12-06T11:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "薬屋のひとりごとファンの見上愛、劇場版声優を務め「うわ本物だ！ってうずくファン心と…」複雑な胸中を明かす",
+          "url": "https://news.yahoo.co.jp/articles/2a762dd5570f65f3842c63c6650ab325db08ee07",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-05T09:24:16.000Z",
+          "isPR": false
+        },
+        {
+          "title": "見上愛＞ファンだった「薬屋のひとりごと」声優挑戦 プレッシャーで「内臓が出そうでした」（MANTANWEB）",
+          "url": "https://news.yahoo.co.jp/articles/f0321814072b3df92d24e081af7e6241078773ea",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-05T08:33:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「劇場版 薬屋のひとりごと」が「ROUND1」とコラボ♪ 限定ノベルティも見逃せない！12月11日より開催",
+          "url": "https://animeanime.jp/article/2026/12/05/105362.html",
+          "source": "アニメ！アニメ！",
+          "publishedAt": "2026-12-05T01:00:10.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「一番くじ『劇場版 薬屋のひとりごと 亡妃の秘宝』」本日より順次発売！（HOBBY Watch）",
+          "url": "https://news.yahoo.co.jp/articles/8f8ab8fda3102b5310fb465bbb24bd792712f47f",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-04T15:00:00.000Z",
           "isPR": false
         }
       ]
@@ -681,10 +760,10 @@
           "isPR": false
         },
         {
-          "title": "『薬屋のひとりごと』第3期、猫猫＆壬氏に新たな試練、『鑑定スキル』など話題作続々 J:COM STREAM秋アニメ発表",
-          "url": "https://www.sanyonews.jp/article/1999895?kw",
+          "title": "茨城県『薬屋のひとりごと』 コラボスタンプラリー第2弾開催 猫猫や壬氏の描き下ろしカードがもらえる",
+          "url": "https://www.sanyonews.jp/article/1998480?kw",
           "source": "山陽新聞",
-          "publishedAt": "2026-12-06T04:26:25.000Z",
+          "publishedAt": "2026-12-06T05:51:43.000Z",
           "isPR": false
         },
         {
@@ -749,49 +828,6 @@
           "url": "https://www.keikyu.co.jp/company/news/2026/20261204HP_26115MK.html",
           "source": "京急電鉄",
           "publishedAt": "2026-12-04T01:01:01.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "6c21d10c71b2",
-      "title": "「劇場版 薬屋のひとりごと」米津玄師の主題歌が鮮やかに彩る♪ 最終予告映像が公開",
-      "summary": "『劇場版 薬屋のひとりごと 亡妃の秘宝』の主題歌として米津玄師が書き下ろした新曲「春が灯り」(読み：はるがともり）が、2026年12月14日にデジタルリリースされることが決定した。これに伴い、同曲が物語を鮮やかに彩る最終予告映像が公開された。",
-      "url": "https://animeanime.jp/article/2026/12/06/105405.html",
-      "image": "https://animeanime.jp/imgs/rss/964338.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-06T13:40:00.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
-      "categories": [
-        "anime",
-        "goods"
-      ],
-      "keywords": [
-        "薬屋",
-        "劇場版",
-        "米津玄師"
-      ],
-      "articles": [
-        {
-          "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース",
-          "url": "https://www.billboard-japan.com/d_news/detail/168130",
-          "source": "Billboard JAPAN",
-          "publishedAt": "2026-12-06T13:40:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『薬屋のひとりごと』初の劇場版、12・11公開 「亡妃の秘宝」新予告映像解禁で新キャストに伊瀬茉莉也",
-          "url": "https://www.sanyonews.jp/article/1948702?kw",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-05T23:03:45.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「劇場版 薬屋のひとりごと」が「ROUND1」とコラボ♪ 限定ノベルティも見逃せない！12月11日より開催",
-          "url": "https://animeanime.jp/article/2026/12/05/105362.html",
-          "source": "アニメ！アニメ！",
-          "publishedAt": "2026-12-05T01:00:10.000Z",
           "isPR": false
         }
       ]
@@ -895,10 +931,36 @@
       ],
       "articles": [
         {
-          "title": "本好きの下剋上 貴族院の自称図書委員編がTVアニメ化 制作はWIT STUDIO",
-          "url": "https://news.dellows.jp/589827/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-05T21:37:11.000Z",
+          "title": "『本好きの下剋上』続編「貴族院の自称図書委員」編アニメ化決定 制作はWIT STUDIO",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVDhzSldPRExVVnJoNkg0bkxyUDVpdjdTMU1hX25uUlFHY0VCTFZEelR6bXN0RDZ5NktJNHJacGJUSW9Vd2dCWWl2S1RzVTYxTHg1WEVZUkU0THlnd1NfTnFEVkowS0JGV0NSMEUzV2plUFdlV3RDMWhvMDloNHR4MGk3NEg2TFJpWl9kRjhWM1dYd1RJWFljUWV5SVJHeHZOdUNEXzMxTERfYTF0ZW1MMzdLWkhtR29qai1oaVBWYVVza00yQ0lWTTBLWHJvQkpxekpndC13LWtNdi1md19reHlQWW4wdHFqeHl4cEVLUWxoLWlFZTNqdGZ3WmpkUXB4WUFZVnRWeHNYYjJRN25xVTR4dzZIdHJlcTc1bjVDZjA3YjlORUJfcTN2QS1NOEZ5ZXRYYThwaW9vWklqQlZOMmV4cERqSWhSSEZYc0hwX0FJRHFFclhZVw?oc=5",
+          "source": "山陽新聞",
+          "publishedAt": "2026-12-06T02:46:16.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "ebf4152bc552",
+      "title": "連載50周年【王家の紋章】〝異世界転生マンガのパイオニア〟は姉妹共同制作 〝結末はすでに頭の中に〟〝締め切りで前へ進む〟",
+      "summary": "",
+      "url": "https://newsdig.tbs.co.jp/articles/gallery/2902618",
+      "image": "https://newsdig.ismcdn.jp/mwimgs/d/7/1200w/img_d78e9f6f28145d8bdcddea8eb04df38b732510.jpg",
+      "leadSource": "TBS NEWS DIG",
+      "publishedAt": "2026-12-06T04:54:58.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "comic"
+      ],
+      "keywords": [
+        "連載"
+      ],
+      "articles": [
+        {
+          "title": "『異世界、一日千円で生き抜きます』のコミカライズ連載が開始",
+          "url": "https://ln-news.com/articles/127347",
+          "source": "ラノベニュースオンライン",
+          "publishedAt": "2026-12-05T08:30:00.000Z",
           "isPR": false
         }
       ]
@@ -957,42 +1019,15 @@
           "isPR": true
         }
       ]
-    },
-    {
-      "id": "18c442dd9a7f",
-      "title": "『転スラ』そのキャラ出るの！第4期の第2クールPV解禁 OPはDaoko、EDは田所あずさ",
-      "summary": "",
-      "url": "https://www.sanyonews.jp/article/1940746?rct",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/b/6/7/2b67db9eed80b704cb517b99fda49c2c_1.jpg",
-      "leadSource": "山陽新聞",
-      "publishedAt": "2026-12-05T15:48:49.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "転スラ",
-        "クール"
-      ],
-      "articles": [
-        {
-          "title": "転スラ4期は何話まで？全5クールの放送スケジュールと残り3クール",
-          "url": "https://anisaki.hatenadiary.com/entry/tensura-season4-episodes_5",
-          "source": "はてなブログ",
-          "publishedAt": "2026-12-04T20:42:19.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T13:30:17.831Z",
-    "previousCount": 128,
-    "newCount": 4
+    "previousAt": "2026-12-06T14:00:19.806Z",
+    "previousCount": 127,
+    "newCount": 7
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T14:30:19.806Z",
+  "nextUpdateAt": "2026-12-06T15:00:21.010Z",
   "items": [
     {
       "id": "9007890e80c9",
@@ -1012,7 +1047,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d2d4571ed18c",
@@ -1052,6 +1087,45 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "048856b88e3c",
+      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
+      "url": "https://abema.tv/now-on-air/isekai-anime-4",
+      "host": "abema.tv",
+      "source": "ABEMA",
+      "summary": "",
+      "publishedAt": "2026-12-06T11:58:56.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "3c4d168cc142",
+      "title": "見上愛「うずくファン心が…」『劇場版 薬屋のひとりごと 亡妃の秘宝』イベントで悠木碧＆大塚剛央らとのアフレコを振り返りニヤリ",
+      "url": "https://press.moviewalker.jp/news/article/1454456/",
+      "host": "press.moviewalker.jp",
+      "source": "MOVIE WALKER PRESS",
+      "summary": "",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "image": "https://press.moviewalker.jp/api/resizeimage/news/article/1454456/19439355?w=1200",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "d2bf1dda7c74",
@@ -1217,6 +1291,24 @@
       "isNew": false
     },
     {
+      "id": "53cc0867771b",
+      "title": "株式会社growth代表の松本ゆうや氏、AI漫画の異世界公認会計士第1シリーズを公開",
+      "url": "https://news.dellows.jp/359980/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-06T07:37:37.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/09/359980_1.jpg",
+      "categories": [
+        "comic"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "82f689e6b93d",
       "title": "「本好きの下剋上」 第四部13巻 12.10発売! 書店特典も",
       "url": "https://collabo-cafe.com/events/collabo/booklove-part4-comics13-release/?amp",
@@ -1258,36 +1350,16 @@
       "isNew": false
     },
     {
-      "id": "616e4171c3f6",
-      "title": "『薬屋のひとりごと』ハロウィン企画ビジュアル＆ミニボイスドラマ公開 3日連続解禁で第1弾は猫猫＆趙迂",
-      "url": "https://www.sanyonews.jp/article/2012864?kw",
+      "id": "ddb59833e0e7",
+      "title": "茨城県『薬屋のひとりごと』 コラボスタンプラリー第2弾開催 猫猫や壬氏の描き下ろしカードがもらえる",
+      "url": "https://www.sanyonews.jp/article/1998480?kw",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-06T05:01:29.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/2/6/9/22691045f5f76de9d50170d05e001015_1.jpg",
+      "publishedAt": "2026-12-06T05:51:43.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/9/8/f/5/98f5109159182bf6dc969f180c7b225c_1.jpg",
       "categories": [
-        "other"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7ee74f9eb63b",
-      "title": "『薬屋のひとりごと』第3期、新PV公開で追加キャストに上田麗奈、OPはヨルシカ 放送日ほか劇場版新情報も一挙解禁",
-      "url": "https://www.sanyonews.jp/article/1972759?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-06T04:52:30.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/5/5/9/6559e85d4f730d9874c6bb25d429bf1f_1.jpg",
-      "categories": [
-        "anime"
+        "goods"
       ],
       "works": [
         "kusuriya"
@@ -1298,22 +1370,20 @@
       "isNew": true
     },
     {
-      "id": "acce11e34092",
-      "title": "劇場版『薬屋のひとりごと』新PV解禁 追加キャストに飛田展男、渡辺久美子、野島裕史",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRGNReERsR1B1WmQ1NUFLZ05HLVlXSy1OR3draWVMLVZCSzh5dGNvUkxPN1NTVnh5dnc4aVRQcnNsaUpmbS0wZnNpX3lGeDBDbHVYdFJleWFVbnJGcWNrZGxDOWpXNU1RSFB0NDRxR3BrVFNDZlBFbXJmOTY0UVdtYzJsUFJJaUM5V011SXgtTXpmbldhbVJfZjJzaHA4bWJtdndGNkFMVXlXd0RqcjJOR3VOTWRjclJ1Nl83eVJsblZ2VWx2ajFESzFwMnlwWWlma0RWc2tYbi11NDB3VTZhZUpkMWRGOHA1Z1NHeUQ2UEpMQXUtQl9pcFdSRUlWN0pUTXZMLWZrN3NfTi0zSkxOUEtGc1F2bk1EMHBONElvQkNRTWdYbEctQ0dEcDF3Uk5xUHdVZFVQTWg2TzhrRkRNbkNadEpWd1JRUHhGUnloYWZ0SFBJTVM3Uw?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
+      "id": "ebf4152bc552",
+      "title": "連載50周年【王家の紋章】〝異世界転生マンガのパイオニア〟は姉妹共同制作 〝結末はすでに頭の中に〟〝締め切りで前へ進む〟",
+      "url": "https://newsdig.tbs.co.jp/articles/gallery/2902618",
+      "host": "newsdig.tbs.co.jp",
+      "source": "TBS NEWS DIG",
       "summary": "",
-      "publishedAt": "2026-12-06T04:47:06.000Z",
-      "image": "",
+      "publishedAt": "2026-12-06T04:54:58.000Z",
+      "image": "https://newsdig.ismcdn.jp/mwimgs/d/7/1200w/img_d78e9f6f28145d8bdcddea8eb04df38b732510.jpg",
       "categories": [
-        "anime"
+        "comic"
       ],
-      "works": [
-        "kusuriya"
-      ],
+      "works": [],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": true
     },
@@ -1328,26 +1398,6 @@
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015093-toushin-000-1-view.jpg?exp=10800",
       "categories": [
         "other"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "889706901cac",
-      "title": "『薬屋のひとりごと』第3期、猫猫＆壬氏に新たな試練、『鑑定スキル』など話題作続々 J:COM STREAM秋アニメ発表",
-      "url": "https://www.sanyonews.jp/article/1999895?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-06T04:26:25.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/b/3/5/d/b35d03295f64611f7b0ef153fed0ec05_1.jpg",
-      "categories": [
-        "anime"
       ],
       "works": [
         "kusuriya"
@@ -1398,24 +1448,24 @@
       "isNew": false
     },
     {
-      "id": "7564efbaceb1",
-      "title": "『薬屋のひとりごと』ノンクレジットED映像公開 Eve「AIYOU」にのせ猫猫の記憶を辿る",
-      "url": "https://www.sanyonews.jp/article/1998838?kw",
+      "id": "39bf293e490e",
+      "title": "『本好きの下剋上』続編「貴族院の自称図書委員」編アニメ化決定 制作はWIT STUDIO",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVDhzSldPRExVVnJoNkg0bkxyUDVpdjdTMU1hX25uUlFHY0VCTFZEelR6bXN0RDZ5NktJNHJacGJUSW9Vd2dCWWl2S1RzVTYxTHg1WEVZUkU0THlnd1NfTnFEVkowS0JGV0NSMEUzV2plUFdlV3RDMWhvMDloNHR4MGk3NEg2TFJpWl9kRjhWM1dYd1RJWFljUWV5SVJHeHZOdUNEXzMxTERfYTF0ZW1MMzdLWkhtR29qai1oaVBWYVVza00yQ0lWTTBLWHJvQkpxekpndC13LWtNdi1md19reHlQWW4wdHFqeHl4cEVLUWxoLWlFZTNqdGZ3WmpkUXB4WUFZVnRWeHNYYjJRN25xVTR4dzZIdHJlcTc1bjVDZjA3YjlORUJfcTN2QS1NOEZ5ZXRYYThwaW9vWklqQlZOMmV4cERqSWhSSEZYc0hwX0FJRHFFclhZVw?oc=5",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-06T02:37:42.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/9/3/4/7934f2055233f31b4542d7db00029f6b_1.jpg",
+      "publishedAt": "2026-12-06T02:46:16.000Z",
+      "image": "",
       "categories": [
         "anime"
       ],
       "works": [
-        "kusuriya"
+        "honzuki"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "f3e69035d730",
@@ -1577,14 +1627,14 @@
       "isNew": false
     },
     {
-      "id": "59297b5b2213",
-      "title": "『薬屋のひとりごと』初の劇場版、12・11公開 「亡妃の秘宝」新予告映像解禁で新キャストに伊瀬茉莉也",
-      "url": "https://www.sanyonews.jp/article/1948702?kw",
+      "id": "acce11e34092",
+      "title": "劇場版『薬屋のひとりごと』新PV解禁 追加キャストに飛田展男、渡辺久美子、野島裕史",
+      "url": "https://www.sanyonews.jp/article/2003381?rct",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
       "publishedAt": "2026-12-05T23:03:45.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/e/2/7/ce279f4c372828b2a814d8dee05e1664_1.jpg",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/4/f/0/34f03ea0cd340d8f9867ab4d1f882517_1.jpg",
       "categories": [
         "anime"
       ],
@@ -1635,19 +1685,19 @@
       "isNew": false
     },
     {
-      "id": "f527d8654b10",
-      "title": "本好きの下剋上 貴族院の自称図書委員編がTVアニメ化 制作はWIT STUDIO",
-      "url": "https://news.dellows.jp/589827/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "46ca8bb793fa",
+      "title": "『転スラ』魔王レオン動く！グランベルの軍勢も攻め入る 第89話あらすじ＆場面カット解禁",
+      "url": "https://www.sanyonews.jp/article/1962182?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-05T21:37:11.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/10/589827_1.jpg",
+      "publishedAt": "2026-12-05T20:17:14.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/2/2/b/9/22b9c923dbfb3d78eddefbc250b30004_1.jpg",
       "categories": [
         "anime"
       ],
       "works": [
-        "honzuki"
+        "tensura"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -1717,24 +1767,6 @@
       "id": "86c279374abe",
       "title": "異世界・ファンタジーアニメ5チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
       "url": "https://abema.tv/now-on-air/isekai-anime-5",
-      "host": "abema.tv",
-      "source": "ABEMA",
-      "summary": "",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "048856b88e3c",
-      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
-      "url": "https://abema.tv/now-on-air/isekai-anime-4",
       "host": "abema.tv",
       "source": "ABEMA",
       "summary": "",
@@ -2182,13 +2214,13 @@
     },
     {
       "id": "c7990e38851e",
-      "title": "青年はこの世界に堕ちた意味を知る…激動のクライマックス！！『異世界で過ごす悪役ロールプレイ ～勇者より悪役が好きでもい",
-      "url": "https://news.nicovideo.jp/watch/nw20090383?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "title": "青年はこの世界に堕ちた意味を知る…激動のクライマックス！！『異世界で過ごす悪役ロールプレイ ～勇者より悪役が好きでもいいじゃないか～2』発売！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000001065_000049835/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-05T01:45:24.000Z",
-      "image": "",
+      "publishedAt": "2026-12-05T01:45:22.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "categories": [
         "other"
       ],
@@ -2453,6 +2485,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6aa3cbae63b5",
+      "title": "「一番くじ『劇場版 薬屋のひとりごと 亡妃の秘宝』」本日より順次発売！（HOBBY Watch）",
+      "url": "https://news.yahoo.co.jp/articles/8f8ab8fda3102b5310fb465bbb24bd792712f47f",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000003-imphbw-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "1c72d6ee17df",
@@ -2972,19 +3025,19 @@
     {
       "id": "c051c11ad6c2",
       "title": "4th seasonが放送されたTVアニメ「Re:ゼロから始める異世界生活」のジグソーパズル2種をテンヨーが発売。初めてでも組みやすい108ピース",
-      "url": "https://prtimes.jp/main/html/rd/p/000000021.000182787.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
+      "url": "https://www.iza.ne.jp/pressrelease/prtimes/OUGSXCJIVNOQ5B6IU37USRTZYY/",
+      "host": "iza.ne.jp",
+      "source": "イザ！",
       "summary": "",
       "publishedAt": "2026-12-04T03:55:20.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/182787/21/182787-21-e07b664f11f04a589669a150ad4d62f2-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "image": "https://www.iza.ne.jp/common/images/ogp_default_iza.png",
       "categories": [
         "anime"
       ],
       "works": [
         "rezero"
       ],
-      "isPR": true,
+      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
@@ -3243,14 +3296,14 @@
       "isNew": false
     },
     {
-      "id": "43918ef7fe89",
-      "title": "アクションファンタジー『闘神転生記』2027年アニメ化決定！超特報ビジュアル＆PVが一挙解禁",
-      "url": "https://news.infoseek.co.jp/article/abematimes_10294461/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "id": "f3d89a25dec1",
+      "title": "「闘神転生記」2027年アニメ化！音楽は梶浦由記、監督は黒﨑豪 “超特報PV”公開（動画あり）",
+      "url": "https://natalie.mu/comic/news/701062",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10294461_0-enlarge.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -3261,14 +3314,14 @@
       "isNew": false
     },
     {
-      "id": "f3d89a25dec1",
-      "title": "「闘神転生記」2027年アニメ化！音楽は梶浦由記、監督は黒﨑豪 “超特報PV”公開（動画あり）",
-      "url": "https://natalie.mu/comic/news/701062",
-      "host": "natalie.mu",
-      "source": "ナタリー",
+      "id": "43918ef7fe89",
+      "title": "アクションファンタジー『闘神転生記』2027年アニメ化決定！超特報ビジュアル＆PVが一挙解禁",
+      "url": "https://news.infoseek.co.jp/article/abematimes_10294461/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "image": "",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10294461_0-enlarge.jpg",
       "categories": [
         "anime"
       ],
@@ -3407,24 +3460,6 @@
       "works": [
         "tensura"
       ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c209159459ab",
-      "title": "『悪役令嬢の追放後！教会改革ごはんで悠々シスター暮らし』アニメ化で来年放送 出演は長谷川育美、阿座上洋平",
-      "url": "https://www.ehime-np.co.jp/article/202612030222",
-      "host": "ehime-np.co.jp",
-      "source": "愛媛新聞",
-      "summary": "",
-      "publishedAt": "2026-12-03T14:15:29.000Z",
-      "image": "https://www.ehime-np.co.jp/media/images/img/logo_ogp.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
