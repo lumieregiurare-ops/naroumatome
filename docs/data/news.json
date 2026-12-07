@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:00:21.948Z",
+  "updatedAt": "2026-12-07T18:30:25.662Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
@@ -7,7 +7,7 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 110,
-  "todayCount": 4,
+  "todayCount": 5,
   "categories": [
     {
       "id": "anime",
@@ -27,7 +27,7 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 6
+      "count": 7
     },
     {
       "id": "game",
@@ -50,7 +50,7 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 6
+      "count": 5
     },
     {
       "id": "mushoku",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 35
+      "count": 36
     },
     {
       "id": "kagejitsu",
@@ -295,12 +295,12 @@
   ],
   "sources": [
     {
-      "name": "山陽新聞",
+      "name": "Yahoo!ニュース",
       "count": 12
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 12
+      "name": "山陽新聞",
+      "count": 11
     },
     {
       "name": "ラノベニュースオンライン",
@@ -353,6 +353,10 @@
     {
       "name": "オリコンニュース",
       "count": 3
+    },
+    {
+      "name": "Infoseek",
+      "count": 2
     },
     {
       "name": "Dellows News",
@@ -444,10 +448,6 @@
     },
     {
       "name": "電撃ホビーウェブ",
-      "count": 1
-    },
-    {
-      "name": "Infoseek",
       "count": 1
     },
     {
@@ -759,7 +759,7 @@
         },
         {
           "title": "『薬屋のひとりごと』猫猫が“姫君”姿にネットざわつく「心底嫌そうな顔」「かわいい！」",
-          "url": "https://www.oricon.co.jp/news/2497807/",
+          "url": "https://www.oricon.co.jp/news/2497807/full/",
           "source": "オリコンニュース",
           "publishedAt": "2026-12-07T06:10:00.000Z",
           "isPR": false
@@ -838,6 +838,33 @@
       ]
     },
     {
+      "id": "544bfcd56eb8",
+      "title": "『転スラ』リムル奮闘！シオンは能力進化 第95話あらすじ＆場面カット公開",
+      "summary": "",
+      "url": "https://www.sanyonews.jp/article/1989093?kw",
+      "image": "https://static.sanyonews.jp/image/article/size1/8/f/3/2/8f32ab86c07e5ec05d0b22f7a8bae192_1.jpg",
+      "leadSource": "山陽新聞",
+      "publishedAt": "2026-12-07T15:37:34.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "カット",
+        "場面"
+      ],
+      "articles": [
+        {
+          "title": "TVアニメ「転生したら剣でしたII」、第10話のあらすじと場面カット、WEB予告動画を公開",
+          "url": "https://www.at-s.com/media/articles/anime/tenken-s2-ep10-synopsis-preview/",
+          "source": "アットエス",
+          "publishedAt": "2026-12-07T09:19:51.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "46856ea621c3",
       "title": "新規映像も！『薬屋のひとりごと』特別編集版が12/11の金ローで放送決定",
       "summary": "",
@@ -859,6 +886,35 @@
           "url": "https://abema.tv/channels/abema-anime/slots/AJMqes9qRF2UhV",
           "source": "ABEMA",
           "publishedAt": "2026-12-06T21:53:25.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "de5bf5c84280",
+      "title": "薬屋のひとりごと：圧倒的人気 2026年秋アニメ ABEMA再生数ランキング中間で首位",
+      "summary": "",
+      "url": "https://mantan-web.jp/article/20261207dog00m200070000a.html",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/07/20261207dog00m200070000a/001.jpg",
+      "leadSource": "Mantan Web",
+      "publishedAt": "2026-12-07T10:44:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "keywords": [
+        "薬屋",
+        "abema",
+        "ランキング"
+      ],
+      "articles": [
+        {
+          "title": "2026年、新作秋アニメのABEMA中間ランキングを発表！再生数はTVアニメ『薬屋のひとりごと』第3期、コメント数は『FX戦士くるみちゃん』が首位を獲得！",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000004386_000064643/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-07T05:00:05.000Z",
           "isPR": false
         }
       ]
@@ -890,70 +946,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "29f43a405fd2",
-      "title": "TVアニメ「転生したら剣でしたII」、第10話のあらすじと場面カット、WEB予告動画を公開",
-      "summary": "",
-      "url": "https://www.at-s.com/media/articles/anime/tenken-s2-ep10-synopsis-preview/",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/2/b/9/22b9c923dbfb3d78eddefbc250b30004_1.jpg",
-      "leadSource": "アットエス",
-      "publishedAt": "2026-12-07T09:19:51.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "カット",
-        "場面"
-      ],
-      "articles": [
-        {
-          "title": "『転スラ』魔王レオン動く！グランベルの軍勢も攻め入る 第89話あらすじ＆場面カット解禁",
-          "url": "https://www.sanyonews.jp/article/1962182?rct",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-05T20:17:14.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "da12d04df4f2",
-      "title": "「薬屋のひとりごと」全話無料一挙放送！第3期最終話の直後にも“初”全話放送も♪【ABEMA】",
-      "summary": "TVアニメ『薬屋のひとりごと』より、第1期から第3期最新話までの無料一挙放送が決定。2026年12月9日（水）から順次ABEMAで放送されるほか、12月11日（金）からは特別企画「薬屋 WEEK」も開催される。",
-      "url": "https://animeanime.jp/article/2026/12/07/105411.html",
-      "image": "https://animeanime.jp/imgs/rss/964393.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-07T02:43:03.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "abema",
-        "全話無料一挙放送",
-        "無料一挙放送"
-      ],
-      "articles": [
-        {
-          "title": "「Re:ゼロ」全シリーズ「幼女戦記」第1期・第2期ほか、異世界アニメ3作品をABEMAで全話無料一挙放送",
-          "url": "https://thetv.jp/news/detail/1459682/19253178/",
-          "source": "WEBザテレビジョン",
-          "publishedAt": "2026-12-05T16:32:58.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-07T17:30:19.764Z",
-    "previousCount": 105,
-    "newCount": 5
+    "previousAt": "2026-12-07T18:00:21.948Z",
+    "previousCount": 110,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-07T18:30:21.948Z",
+  "nextUpdateAt": "2026-12-07T19:00:25.662Z",
   "items": [
     {
       "id": "93041da54e2d",
@@ -971,7 +972,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e2386d275312",
@@ -990,6 +991,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "544bfcd56eb8",
+      "title": "『転スラ』リムル奮闘！シオンは能力進化 第95話あらすじ＆場面カット公開",
+      "url": "https://www.sanyonews.jp/article/1989093?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-07T15:37:34.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/8/f/3/2/8f32ab86c07e5ec05d0b22f7a8bae192_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c209159459ab",
@@ -1025,7 +1046,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "46856ea621c3",
@@ -1086,7 +1107,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c37487beffc5",
@@ -1484,12 +1505,12 @@
     {
       "id": "f8d063845b1d",
       "title": "『薬屋のひとりごと』猫猫が“姫君”姿にネットざわつく「心底嫌そうな顔」「かわいい！」",
-      "url": "https://www.oricon.co.jp/news/2497807/",
+      "url": "https://www.oricon.co.jp/news/2497807/full/",
       "host": "oricon.co.jp",
       "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-12-07T06:10:00.000Z",
-      "image": "",
+      "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497807/20261203_160732_p_o_45582150.jpg",
       "categories": [
         "other"
       ],
@@ -1558,6 +1579,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "38ea0e55c807",
+      "title": "2026年、新作秋アニメのABEMA中間ランキングを発表！再生数はTVアニメ『薬屋のひとりごと』第3期、コメント数は『FX戦士くるみちゃん』が首位を獲得！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000004386_000064643/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-07T05:00:05.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "2b7a6485686c",
@@ -2283,26 +2325,6 @@
       "isNew": false
     },
     {
-      "id": "46ca8bb793fa",
-      "title": "『転スラ』魔王レオン動く！グランベルの軍勢も攻め入る 第89話あらすじ＆場面カット解禁",
-      "url": "https://www.sanyonews.jp/article/1962182?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-05T20:17:14.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/2/b/9/22b9c923dbfb3d78eddefbc250b30004_1.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "01371568aec8",
       "title": "転生貴族、鑑定スキルで成り上がる 第３期 [字] ＃３６【アガルアニメ】",
       "url": "https://www.tbs.co.jp/tv/20261213_C940.html",
@@ -2359,7 +2381,7 @@
       "isPR": false,
       "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "45beed357751",
@@ -2419,7 +2441,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e00ce091f696",
@@ -2624,26 +2646,6 @@
         "anime"
       ],
       "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "299970487651",
-      "title": "『転スラ』衝撃の戦闘！封印の解かれたクロノア、破壊の化身に 第94話あらすじ＆場面カット解禁",
-      "url": "https://www.sanyonews.jp/article/1985402",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/d/9/c/b/d9cb1ddffdf8abde09ac68fbbed84f89_1.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
