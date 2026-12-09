@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-09T18:00:21.690Z",
+  "updatedAt": "2026-12-09T18:30:21.661Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 111,
-  "todayCount": 3,
+  "total": 112,
+  "todayCount": 4,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 67
+      "count": 68
     },
     {
       "id": "comic",
@@ -62,7 +62,7 @@
       "id": "rezero",
       "title": "Re:ゼロから始める異世界生活",
       "short": "リゼロ",
-      "count": 3
+      "count": 4
     },
     {
       "id": "honzuki",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 43
+      "count": 44
     },
     {
       "id": "kagejitsu",
@@ -146,7 +146,7 @@
       "id": "gaikotsu",
       "title": "骸骨騎士様、只今異世界へお出掛け中",
       "short": "骸骨騎士様",
-      "count": 1
+      "count": 0
     },
     {
       "id": "isesuma",
@@ -296,7 +296,7 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 13
+      "count": 14
     },
     {
       "name": "山陽新聞",
@@ -371,6 +371,10 @@
       "count": 1
     },
     {
+      "name": "日経クロストレンド",
+      "count": 1
+    },
+    {
       "name": "ABEMA TIMES",
       "count": 1
     },
@@ -435,10 +439,6 @@
       "count": 1
     },
     {
-      "name": "インサイド",
-      "count": 1
-    },
-    {
       "name": "ライブドアニュース",
       "count": 1
     },
@@ -451,7 +451,7 @@
       "count": 1
     },
     {
-      "name": "Howl.Link",
+      "name": "aniradarjp.com",
       "count": 1
     },
     {
@@ -476,8 +476,8 @@
       "image": "https://animeanime.jp/imgs/rss/965440.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-09T15:22:36.000Z",
-      "sourceCount": 12,
-      "articleCount": 16,
+      "sourceCount": 13,
+      "articleCount": 17,
       "categories": [
         "anime",
         "comic"
@@ -493,6 +493,13 @@
           "url": "https://press.moviewalker.jp/mv93652/schedule/th744/",
           "source": "MOVIE WALKER PRESS",
           "publishedAt": "2026-12-09T15:22:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『薬屋のひとりごと』初の劇場版が440館で公開 長沼範裕監督のこだわりとは",
+          "url": "https://xtrend.nikkei.com/atcl/contents/18/01241/00025/?i_cid",
+          "source": "日経クロストレンド",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
           "isPR": false
         },
         {
@@ -536,13 +543,6 @@
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-09T03:01:01.000Z",
           "isPR": false
-        },
-        {
-          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念キャンペーンが博多リバレインモールで開催決定！",
-          "url": "https://prtimes.jp/main/html/rd/p/000000114.000160791.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-09T03:00:02.000Z",
-          "isPR": true
         }
       ]
     },
@@ -895,12 +895,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-09T17:30:19.749Z",
+    "previousAt": "2026-12-09T18:00:21.690Z",
     "previousCount": 111,
-    "newCount": 10
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T18:30:21.690Z",
+  "nextUpdateAt": "2026-12-09T19:00:21.661Z",
   "items": [
     {
       "id": "a3e6dec08fa1",
@@ -963,6 +963,26 @@
       "isNew": false
     },
     {
+      "id": "cbc7dbdff881",
+      "title": "『薬屋のひとりごと』初の劇場版が440館で公開 長沼範裕監督のこだわりとは",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01241/00025/?i_cid",
+      "host": "xtrend.nikkei.com",
+      "source": "日経クロストレンド",
+      "summary": "",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "image": "https://xtrend.nikkei.com/atcl/contents/18/01241/00025/nxr_m.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "ebc8145562eb",
       "title": "『薬屋のひとりごと』梨花妃（リファひ）の情報まとめ",
       "url": "https://www.animatetimes.com/news/img.php?id",
@@ -976,6 +996,27 @@
       ],
       "works": [
         "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "631e1978cba2",
+      "title": "転スラ アニメイト先行 お月見 &ドットアートの新作グッズ発売!",
+      "url": "https://collabo-cafe.com/events/collabo/ten-sura-moon-viewing-impact-connect-anime-store-goods2026/",
+      "host": "collabo-cafe.com",
+      "source": "コラボカフェ",
+      "summary": "",
+      "publishedAt": "2026-12-09T13:48:53.000Z",
+      "image": "https://collabo-cafe.com/wp-content/uploads/086711674d70f7e953b3416296c989a7-307.jpg",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "tensura"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -1041,7 +1082,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9a2b2b9642c3",
@@ -1365,27 +1406,6 @@
       "isNew": false
     },
     {
-      "id": "631e1978cba2",
-      "title": "転スラ アニメイト先行 お月見 &ドットアートの新作グッズ発売!",
-      "url": "https://collabo-cafe.com/events/collabo/ten-sura-moon-viewing-impact-connect-anime-store-goods2026/",
-      "host": "collabo-cafe.com",
-      "source": "コラボカフェ",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:03:19.000Z",
-      "image": "https://collabo-cafe.com/wp-content/uploads/086711674d70f7e953b3416296c989a7-307.jpg",
-      "categories": [
-        "anime",
-        "goods"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "ad3df8ef5a65",
       "title": "欠けた月のメルセデス〜吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する〜(アニメ)の関連ニュース一覧",
       "url": "https://thetv.jp/program/0001079515/news/",
@@ -1461,7 +1481,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7f5a3608ca46",
@@ -1582,7 +1602,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "36d05e23c359",
@@ -1781,7 +1801,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9879fb93949d",
@@ -1859,7 +1879,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8175bed9b524",
@@ -2170,7 +2190,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dce821ff96ac",
@@ -2461,7 +2481,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "35523dc4cfd8",
@@ -2600,13 +2620,13 @@
     },
     {
       "id": "c37487beffc5",
-      "title": "【コスプレ】清楚な白ワンピと風になびく三つ編みが可憐すぎ！「無職転生」ロキシーの美女レイヤーが魅せるにっこり笑顔にキュン【写真8枚】",
-      "url": "https://www.inside-games.jp/article/2026/12/07/192252.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
+      "title": "【コスプレ】清楚な白ワンピと風になびく三つ編みが可憐すぎ！「無職転生」ロキシーの美女レイヤーが魅せるにっこり笑顔にキュン【写真8枚】 (インサイド)",
+      "url": "https://news.yahoo.co.jp/articles/b5aa7657c2fe99b5cb710a5fdf24fe0cc1423695/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-07T11:00:02.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1813678.jpg",
+      "publishedAt": "2026-12-07T12:20:06.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ42Kst2T95yau_0w_TTClJ9u07FZrS6N0NuKybhbLf1W3LdQeIYCcDHc5ogjPTnfWRajX29xuHoU-vnz-5dSjufIK9MBYiaBMl1yskmn-uuhl",
       "categories": [
         "other"
       ],
@@ -2670,7 +2690,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "29f43a405fd2",
@@ -2690,7 +2710,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7dc675305230",
@@ -2806,26 +2826,6 @@
       "isNew": false
     },
     {
-      "id": "dc2453861e11",
-      "title": "アニメ批評その1459 骸骨騎士様、只今異世界へお出掛け中Ⅱ - マイセンのブログ",
-      "url": "https://t.co/f69ZKhre6F",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "gaikotsu"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "22a7e97a39c5",
       "title": "転生ゴブリンだけど質問ある？｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題",
       "url": "https://tver.jp/series/srg30tsddq",
@@ -2842,6 +2842,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6e05aed67e80",
+      "title": "『リゼロ4期』奪還編はいつから？全8話・見逃し配信・原作範囲を解説",
+      "url": "https://aniradarjp.com/rezero-season4-dakkan-airdate/",
+      "host": "aniradarjp.com",
+      "source": "aniradarjp.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "image": "https://aniradarjp.com/wp-content/uploads/2026/08/aniradar-rezero-season4-dakkan-guide-eyecatch.webp",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "rezero"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "dacfd87adbae",
