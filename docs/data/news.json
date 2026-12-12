@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:30:18.498Z",
+  "updatedAt": "2026-12-12T01:00:20.033Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 51
+      "count": 50
     },
     {
       "id": "kagejitsu",
@@ -319,10 +319,6 @@
       "count": 7
     },
     {
-      "name": "オリコンニュース",
-      "count": 4
-    },
-    {
       "name": "電撃オンライン",
       "count": 4
     },
@@ -332,6 +328,10 @@
     },
     {
       "name": "ニコニコニュース",
+      "count": 4
+    },
+    {
+      "name": "山陽新聞",
       "count": 4
     },
     {
@@ -347,11 +347,15 @@
       "count": 3
     },
     {
-      "name": "Infoseek",
+      "name": "オリコンニュース",
       "count": 3
     },
     {
-      "name": "山陽新聞",
+      "name": "アニメイトタイムズ",
+      "count": 3
+    },
+    {
+      "name": "Infoseek",
       "count": 3
     },
     {
@@ -360,6 +364,10 @@
     },
     {
       "name": "マイナビニュース",
+      "count": 2
+    },
+    {
+      "name": "福井新聞社",
       "count": 2
     },
     {
@@ -372,10 +380,6 @@
     },
     {
       "name": "PR TIMES",
-      "count": 2
-    },
-    {
-      "name": "アニメイトタイムズ",
       "count": 2
     },
     {
@@ -431,15 +435,7 @@
       "count": 1
     },
     {
-      "name": "インサイド",
-      "count": 1
-    },
-    {
       "name": "読売テレビ",
-      "count": 1
-    },
-    {
-      "name": "福井新聞社",
       "count": 1
     },
     {
@@ -476,10 +472,6 @@
     },
     {
       "name": "J:magazine!",
-      "count": 1
-    },
-    {
-      "name": "山形新聞",
       "count": 1
     },
     {
@@ -1079,13 +1071,33 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-12T00:00:18.603Z",
-    "previousCount": 139,
-    "newCount": 3
+    "previousAt": "2026-12-12T00:30:18.498Z",
+    "previousCount": 136,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-12T01:00:18.498Z",
+  "nextUpdateAt": "2026-12-12T01:30:20.033Z",
   "items": [
+    {
+      "id": "eecf71fa228d",
+      "title": "【まおりゅう】ガチャはどれを引くべき？【転スラ】",
+      "url": "https://appmedia.jp/ten-sura-m/27053896",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:38:35.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2023/03/145410_zm20o.webp",
+      "categories": [
+        "game"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
     {
       "id": "17d414fed322",
       "title": "「襲われたのか…」 『薬屋のひとりごと』2期、壬氏のセリフの真意は？ 「なろう版」に記された猫猫の過酷な展開（マグミクス）",
@@ -1105,7 +1117,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0f37b66f127f",
@@ -1170,12 +1182,12 @@
     {
       "id": "66855f850533",
       "title": "『薬屋のひとりごと』新規映像で“新事実” 楼蘭救った人物判明でネット涙「えええっ!?」「良すぎて泣いた」",
-      "url": "https://www.oricon.co.jp/news/2499232/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2770409",
+      "host": "fukuishimbun.co.jp",
+      "source": "福井新聞社",
       "summary": "",
       "publishedAt": "2026-12-11T21:40:00.000Z",
-      "image": "",
+      "image": "https://fki.ismcdn.jp/mwimgs/5/a/-/img_5af2243d92d559c244c72fda3a5311ae68747.jpg",
       "categories": [
         "other"
       ],
@@ -1292,7 +1304,7 @@
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-11T16:03:04.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zqrr3aubyhfiYtiJAeUXuxvn0eQ4MMc1NJuIV2cuTzhBLT4gru1QdY5nmvHsCF92ELgUI4hg6MMSOkObolu_Q2qRdqi_AvG2TrRzhc_WzwaJR17vD1NxZav-2XmWvZU0w==",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zqrr3aubyhfiYtiJAeUXuzg0z524oD5Fwk0Kf33MSOPTbQbQCyNp6W01Hn18xkqBBCiiAxC-G_nAWpdFj7CYa47oTqxs9I72JKDyZRzSrS5bDsARmV_9Fxf0qtCiinfyA==",
       "categories": [
         "other"
       ],
@@ -1339,26 +1351,6 @@
       ],
       "works": [
         "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "eecf71fa228d",
-      "title": "【まおりゅう】ガチャはどれを引くべき？【転スラ】",
-      "url": "https://appmedia.jp/ten-sura-m/27053896",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T15:25:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2023/03/145410_zm20o.webp",
-      "categories": [
-        "game"
-      ],
-      "works": [
-        "tensura"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -1888,14 +1880,14 @@
       "isNew": false
     },
     {
-      "id": "cf4b47861e1d",
-      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話（動画あり）",
-      "url": "https://natalie.mu/comic/news/702411",
-      "host": "natalie.mu",
-      "source": "ナタリー",
+      "id": "776fb9724085",
+      "title": "転生魔女は滅びを告げる：2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生",
+      "url": "https://mantan-web.jp/article/20261211dog00m200062000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
       "summary": "",
       "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/11/20261211dog00m200062000a/001.jpg",
       "categories": [
         "anime"
       ],
@@ -1906,14 +1898,14 @@
       "isNew": false
     },
     {
-      "id": "776fb9724085",
-      "title": "転生魔女は滅びを告げる：2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生",
-      "url": "https://mantan-web.jp/article/20261211dog00m200062000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
+      "id": "cf4b47861e1d",
+      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話（動画あり）",
+      "url": "https://natalie.mu/comic/news/702411",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
       "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/11/20261211dog00m200062000a/001.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -2008,26 +2000,6 @@
       "summary": "",
       "publishedAt": "2026-12-11T08:16:00.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015131-toushin-000-1-view.jpg?exp=10800",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "61cc8aaa8f62",
-      "title": "アニメ「薬屋のひとりごと」狐の里で祭りに参加する「猫猫」が立体化！POP UP PARADEの”Lサイズ”が予約受付開始",
-      "url": "https://www.inside-games.jp/article/2026/12/11/192524.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "",
-      "publishedAt": "2026-12-11T08:15:03.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1819271.webp",
       "categories": [
         "anime"
       ],
@@ -2634,6 +2606,26 @@
       "isNew": false
     },
     {
+      "id": "2d389dfebaea",
+      "title": "『劇場版 陰の実力者になりたくて！ 残響編』2027年5月公開 予告映像が解禁で新キャラ役は釘宮理恵",
+      "url": "https://www.sanyonews.jp/article/2028888?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-10T16:18:46.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/c/3/8/d/c38da9bf19cec5e0a5efd4624bb9b98d_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kagejitsu"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "c28d5c538fb8",
       "title": "限界OLさんは悪役令嬢さまに仕えたい の一覧",
       "url": "https://collabo-cafe.com/events/category/genkai-ol-akuyaku-reijou/",
@@ -2710,7 +2702,7 @@
     {
       "id": "6efb76e6c7d0",
       "title": "【本日12/10発売開始】年に一度のお祭り企画！シリーズ累計1500万部突破の人気作『本好きの下剋上』のふぁんぶっく",
-      "url": "https://news.nicovideo.jp/watch/nw20111747?news_ref",
+      "url": "https://news.nicovideo.jp/watch/nw20111747",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -3104,26 +3096,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "2d389dfebaea",
-      "title": "『劇場版 陰の実力者になりたくて！ 残響編』2027年5月公開 予告映像が解禁で新キャラ役は釘宮理恵",
-      "url": "https://www.yamagata-np.jp/oricon/photo.php?id",
-      "host": "yamagata-np.jp",
-      "source": "山形新聞",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:48:29.000Z",
-      "image": "https://www.yamagata-np.jp/",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kagejitsu"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "1fb1a35b1cef",
@@ -3521,6 +3493,24 @@
       "isNew": false
     },
     {
+      "id": "6d63c5e9d286",
+      "title": "アニコミ「青春のやり直しは異世界で」｜アニメ声優・キャラクター・登場人物・2027冬アニメ最新情報一覧",
+      "url": "https://www.animatetimes.com/tag/details.php?id",
+      "host": "animatetimes.com",
+      "source": "アニメイトタイムズ",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "3ff9b21d842b",
       "title": "【検定情報】「L魔王学院の不適合者ST」が新規通過 【BITES】を正統進化させたゲーム性を搭載か",
       "url": "https://p-johojima.jp/new_machine/post-78114/",
@@ -3538,7 +3528,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5d85a55a6645",
