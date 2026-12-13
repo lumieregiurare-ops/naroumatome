@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:00:24.902Z",
+  "updatedAt": "2026-12-13T01:30:18.402Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
@@ -12,12 +12,12 @@
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 77
+      "count": 78
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 6
+      "count": 7
     },
     {
       "id": "book",
@@ -27,7 +27,7 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 11
+      "count": 12
     },
     {
       "id": "game",
@@ -56,13 +56,13 @@
       "id": "mushoku",
       "title": "無職転生 ～異世界行ったら本気だす～",
       "short": "無職転生",
-      "count": 11
+      "count": 10
     },
     {
       "id": "rezero",
       "title": "Re:ゼロから始める異世界生活",
       "short": "リゼロ",
-      "count": 12
+      "count": 13
     },
     {
       "id": "honzuki",
@@ -296,7 +296,7 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Mantan Web",
@@ -307,12 +307,12 @@
       "count": 9
     },
     {
-      "name": "アニメ！アニメ！",
+      "name": "ナタリー",
       "count": 9
     },
     {
-      "name": "ナタリー",
-      "count": 8
+      "name": "アニメ！アニメ！",
+      "count": 9
     },
     {
       "name": "ラノベニュースオンライン",
@@ -320,7 +320,7 @@
     },
     {
       "name": "GameWith",
-      "count": 6
+      "count": 7
     },
     {
       "name": "電撃オンライン",
@@ -351,10 +351,6 @@
       "count": 2
     },
     {
-      "name": "ウォーカープラス",
-      "count": 2
-    },
-    {
       "name": "ABEMA TIMES",
       "count": 2
     },
@@ -371,11 +367,11 @@
       "count": 2
     },
     {
-      "name": "Dellows News",
-      "count": 2
+      "name": "ABEMA",
+      "count": 1
     },
     {
-      "name": "ABEMA",
+      "name": "マグミクス",
       "count": 1
     },
     {
@@ -384,6 +380,10 @@
     },
     {
       "name": "マイナビニュース",
+      "count": 1
+    },
+    {
+      "name": "ウォーカープラス",
       "count": 1
     },
     {
@@ -447,6 +447,10 @@
       "count": 1
     },
     {
+      "name": "電ファミニコゲーマー",
+      "count": 1
+    },
+    {
       "name": "共同通信PRワイヤー",
       "count": 1
     },
@@ -460,10 +464,6 @@
     },
     {
       "name": "Gamer",
-      "count": 1
-    },
-    {
-      "name": "GAME Watch",
       "count": 1
     },
     {
@@ -489,6 +489,10 @@
     {
       "name": "ライブドアニュース",
       "count": 1
+    },
+    {
+      "name": "Dellows News",
+      "count": 1
     }
   ],
   "topics": [
@@ -501,7 +505,7 @@
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-12T01:45:03.000Z",
       "sourceCount": 7,
-      "articleCount": 8,
+      "articleCount": 7,
       "categories": [
         "anime",
         "goods"
@@ -553,13 +557,6 @@
           "source": "Mantan Web",
           "publishedAt": "2026-12-10T09:23:00.000Z",
           "isPR": false
-        },
-        {
-          "title": "TVアニメ『薬屋のひとりごと』第59話先行カット公開 『金ロー』で特別編集版も放送（リアルサウンド）",
-          "url": "https://news.yahoo.co.jp/articles/2eb9d71e15087fbc7f7ab2a5137e338b2f6a8678",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-10T09:18:19.000Z",
-          "isPR": false
         }
       ]
     },
@@ -572,10 +569,10 @@
       "leadSource": "SmartNews",
       "publishedAt": "2026-12-12T08:33:00.000Z",
       "sourceCount": 5,
-      "articleCount": 8,
+      "articleCount": 7,
       "categories": [
         "other",
-        "anime"
+        "goods"
       ],
       "keywords": [
         "薬屋",
@@ -602,13 +599,6 @@
           "url": "https://natalie.mu/comic/news/702498",
           "source": "ナタリー",
           "publishedAt": "2026-12-12T06:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「襲われたのか…」 『薬屋のひとりごと』2期、壬氏のセリフの真意は？ 「なろう版」に記された猫猫の過酷な展開（マグミクス）",
-          "url": "https://news.yahoo.co.jp/articles/aaf69c99a2ba85ca161e929cea87996d1520c242",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-12T00:20:00.000Z",
           "isPR": false
         },
         {
@@ -643,7 +633,7 @@
       "leadSource": "Mantan Web",
       "publishedAt": "2026-12-12T14:23:20.000Z",
       "sourceCount": 4,
-      "articleCount": 5,
+      "articleCount": 6,
       "categories": [
         "anime",
         "goods"
@@ -659,6 +649,13 @@
           "url": "https://www.sanyonews.jp/article/2037178?rct",
           "source": "山陽新聞",
           "publishedAt": "2026-12-12T10:53:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「劇場版 薬屋のひとりごと」公開舞台挨拶、悠木碧「猫猫の心拍数2割増しで演じた」（イベントレポート）",
+          "url": "https://natalie.mu/comic/news/702526",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-12T08:45:00.000Z",
           "isPR": false
         },
         {
@@ -680,56 +677,6 @@
           "url": "https://news.yahoo.co.jp/articles/1cf06817e28efb65bd39d496faf0d3cea1ffb97c",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-11T03:03:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "0c2764da9f9c",
-      "title": "「サモンズボード」×TVアニメ「無職転生III ～異世界行ったら本気だす～」のコラボが開催！泥沼のルーデウス、ラノア魔法大学の教師ロキシーなどがガチャに登場",
-      "summary": "",
-      "url": "https://www.gamer.ne.jp/news/202612100066/image/7/",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/405079.png?date=1687340958",
-      "leadSource": "Gamer",
-      "publishedAt": "2026-12-10T15:50:05.000Z",
-      "sourceCount": 4,
-      "articleCount": 5,
-      "categories": [
-        "anime",
-        "game"
-      ],
-      "keywords": [
-        "無職転生",
-        "サモンズボード",
-        "コラボ"
-      ],
-      "articles": [
-        {
-          "title": "【サモンズボード】『無職転生』コラボガチャ性能まとめ",
-          "url": "https://gamewith.jp/summonsboard/article/show/405079",
-          "source": "GameWith",
-          "publishedAt": "2026-12-10T09:58:55.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『サモンズボード』×『無職転生Ⅲ ～異世界行ったら本気だす～』コラボ開催！",
-          "url": "https://gamewith.jp/gamedb/1695/articles/67061",
-          "source": "GameWith",
-          "publishedAt": "2026-12-10T07:59:26.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【サモンズボード】TVアニメ『無職転生Ⅲ ～異世界行ったら本気だす～』とのコラボ開催！",
-          "url": "https://prtimes.jp/main/html/rd/p/000002216.000025063.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-10T04:33:59.000Z",
-          "isPR": true
-        },
-        {
-          "title": "サモンズボード、『無職転生Ⅲ』とのコラボを開催へ",
-          "url": "https://news.dellows.jp/1616504/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-10T04:33:59.000Z",
           "isPR": false
         }
       ]
@@ -920,37 +867,45 @@
       ]
     },
     {
-      "id": "0b36866f62df",
-      "title": "金曜ロードショーで放送された『薬屋のひとりごと』4分間の新規映像、死んだと思われた子翠の\"真実\"にSNS大反響",
+      "id": "0c2764da9f9c",
+      "title": "「サモンズボード」×TVアニメ「無職転生III ～異世界行ったら本気だす～」のコラボが開催！泥沼のルーデウス、ラノア魔法大学の教師ロキシーなどがガチャに登場",
       "summary": "",
-      "url": "https://news.mynavi.jp/article/20261212-5534794/",
-      "image": "https://news.mynavi.jp/article/20261212-5534794/ogp_images/ogp.jpg",
-      "leadSource": "マイナビニュース",
-      "publishedAt": "2026-12-12T08:30:47.000Z",
+      "url": "https://www.gamer.ne.jp/news/202612100066/image/7/",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/405079.png?date=1687340958",
+      "leadSource": "Gamer",
+      "publishedAt": "2026-12-10T15:50:05.000Z",
       "sourceCount": 3,
-      "articleCount": 3,
+      "articleCount": 4,
       "categories": [
-        "anime"
+        "anime",
+        "game"
       ],
       "keywords": [
-        "薬屋",
-        "ロードショー",
-        "金曜"
+        "無職転生",
+        "サモンズボード",
+        "コラボ"
       ],
       "articles": [
         {
-          "title": "アニメ「薬屋のひとりごと」特別版が「金曜ロードショー」にて本日21時から放送",
-          "url": "https://game.watch.impress.co.jp/docs/news/2162424.html",
-          "source": "GAME Watch",
-          "publishedAt": "2026-12-10T15:00:00.000Z",
+          "title": "【サモンズボード】『無職転生』コラボガチャ性能まとめ",
+          "url": "https://gamewith.jp/summonsboard/article/show/405079",
+          "source": "GameWith",
+          "publishedAt": "2026-12-10T09:58:55.000Z",
           "isPR": false
         },
         {
-          "title": "金曜ロードショー：「薬屋のひとりごと」スペシャルエディション 第2期ラストにつながる新規映像を追加",
-          "url": "https://mantan-web.jp/article/20261210dog00m200015000a.html",
-          "source": "Mantan Web",
-          "publishedAt": "2026-12-10T11:12:00.000Z",
+          "title": "『サモンズボード』×『無職転生Ⅲ ～異世界行ったら本気だす～』コラボ開催！",
+          "url": "https://gamewith.jp/gamedb/1695/articles/67061",
+          "source": "GameWith",
+          "publishedAt": "2026-12-10T07:59:26.000Z",
           "isPR": false
+        },
+        {
+          "title": "【サモンズボード】TVアニメ『無職転生Ⅲ ～異世界行ったら本気だす～』とのコラボ開催！",
+          "url": "https://prtimes.jp/main/html/rd/p/000002216.000025063.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-10T04:33:59.000Z",
+          "isPR": true
         }
       ]
     },
@@ -1061,15 +1016,44 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "19734041a75e",
+      "title": "『薬屋のひとりごと』2期、「なろう版」とアニメ版に相違点 猫猫の過酷な運命も描写？（1/2 ページ）",
+      "summary": "",
+      "url": "https://magmix.jp/post/390010",
+      "image": "https://magmix.jp/wp-content/uploads/2027/12/261210-kusuriyanarou-01.jpg",
+      "leadSource": "マグミクス",
+      "publishedAt": "2026-12-12T12:04:07.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "keywords": [
+        "薬屋",
+        "猫猫",
+        "過酷"
+      ],
+      "articles": [
+        {
+          "title": "「襲われたのか…」 『薬屋のひとりごと』2期、壬氏のセリフの真意は？ 「なろう版」に記された猫猫の過酷な展開（マグミクス）",
+          "url": "https://news.yahoo.co.jp/articles/aaf69c99a2ba85ca161e929cea87996d1520c242",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-12T00:20:00.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T00:30:18.112Z",
-    "previousCount": 135,
-    "newCount": 5
+    "previousAt": "2026-12-13T01:00:24.902Z",
+    "previousCount": 136,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T01:30:24.902Z",
+  "nextUpdateAt": "2026-12-13T02:00:18.402Z",
   "items": [
     {
       "id": "51f77daf1060",
@@ -1089,7 +1073,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a29f932df47c",
@@ -1109,7 +1093,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "feaa8b308faf",
@@ -1159,7 +1143,7 @@
       "source": "映画.com",
       "summary": "",
       "publishedAt": "2026-12-12T22:16:11.000Z",
-      "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -1220,7 +1204,7 @@
       "source": "ABEMA",
       "summary": "",
       "publishedAt": "2026-12-12T15:19:10.000Z",
-      "image": "",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/25-109_s3_p1/thumb001.png?height=720&quality=75&version=1759140818&width=1280",
       "categories": [
         "other"
       ],
@@ -1251,6 +1235,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "19734041a75e",
+      "title": "『薬屋のひとりごと』2期、「なろう版」とアニメ版に相違点 猫猫の過酷な運命も描写？（1/2 ページ）",
+      "url": "https://magmix.jp/post/390010",
+      "host": "magmix.jp",
+      "source": "マグミクス",
+      "summary": "",
+      "publishedAt": "2026-12-12T12:04:07.000Z",
+      "image": "https://magmix.jp/wp-content/uploads/2027/12/261210-kusuriyanarou-01.jpg",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "a12a0ba02fec",
@@ -1293,22 +1298,25 @@
       "isNew": false
     },
     {
-      "id": "c88ad84181c4",
-      "title": "【猫×異世界】猫は好きだがそんな異世界は嫌だ！猫と人間の立場が逆転した猫様至上の異世界に困惑【作者に聞いた】",
-      "url": "https://www.walkerplus.com/article/1285750/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
+      "id": "bf4eb86318d8",
+      "title": "「劇場版 薬屋のひとりごと」公開舞台挨拶、悠木碧「猫猫の心拍数2割増しで演じた」（イベントレポート）",
+      "url": "https://natalie.mu/comic/news/702526",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
-      "publishedAt": "2026-12-12T09:33:19.000Z",
-      "image": "https://news.walkerplus.com/article/1285750/15112802_615.jpg",
+      "publishedAt": "2026-12-12T08:45:00.000Z",
+      "image": "",
       "categories": [
-        "other"
+        "goods",
+        "anime"
       ],
-      "works": [],
+      "works": [
+        "kusuriya"
+      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "183d3f64316a",
@@ -2297,6 +2305,24 @@
       "isNew": false
     },
     {
+      "id": "cf4b47861e1d",
+      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話",
+      "url": "https://natalie.mu/comic/news/702411",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "776fb9724085",
       "title": "転生魔女は滅びを告げる：2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生",
       "url": "https://mantan-web.jp/article/20261211dog00m200062000a.html",
@@ -2323,24 +2349,6 @@
       "summary": "",
       "publishedAt": "2026-12-11T09:00:00.000Z",
       "image": "https://contents.oricon.co.jp/upimg/news/2500000/2499099/20261211_171726_p_o_54043258.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cf4b47861e1d",
-      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話",
-      "url": "https://natalie.mu/comic/news/702411",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "",
       "categories": [
         "anime"
       ],
@@ -2713,7 +2721,7 @@
       "source": "Excite エキサイト",
       "summary": "",
       "publishedAt": "2026-12-11T04:10:00.000Z",
-      "image": "https://s.eximg.jp/exnews/feed/Atpress/7d/Atpress_657566/Atpress_657566_1.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -2844,6 +2852,25 @@
       "isNew": false
     },
     {
+      "id": "c11c9db355c9",
+      "title": "『ニセモノの錬金術師』TVアニメが2027年に放送開始、累計100万部突破の人気異世界マンガ",
+      "url": "https://news.denfaminicogamer.jp/news/2612113z",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/85f4f7ed8e69de3cca541a6279f7a068-1-724x1024.png",
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "8f1ea209bf6a",
       "title": "「劇場版 薬屋のひとりごと」米津玄師が猫猫を描き下ろし、主題歌ジャケット公開",
       "url": "https://natalie.mu/comic/news/702296",
@@ -2866,7 +2893,7 @@
     {
       "id": "e0439f2f9cba",
       "title": "TVアニメ『Re:ゼロから始める異世界生活』より、初めてでも組みやすい108ピースのジグソーパズルが登場！",
-      "url": "https://news.nicovideo.jp/watch/nw20114034?from",
+      "url": "https://news.nicovideo.jp/watch/nw20114034",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -3059,26 +3086,6 @@
       "isNew": false
     },
     {
-      "id": "6345d0920fff",
-      "title": "アニメ「薬屋のひとりごと」特別版が「金曜ロードショー」にて本日21時から放送",
-      "url": "https://game.watch.impress.co.jp/docs/news/2162424.html",
-      "host": "game.watch.impress.co.jp",
-      "source": "GAME Watch",
-      "summary": "",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2162/424/002.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "5fbe29e18747",
       "title": "コミュ障引きこもり女子と無礼な冷酷王子の口下手な二人がおりなすラブコメファンタジー、完結！『引きこもり女子は異世界召喚されて女神となる～冷酷王子の妃なんてお断りです！～2』発売",
       "url": "https://prtimes.jp/main/html/rd/p/000001067.000049835.html",
@@ -3236,26 +3243,6 @@
       "isNew": false
     },
     {
-      "id": "c060a0a3e403",
-      "title": "TVアニメ『薬屋のひとりごと』第59話先行カット公開 『金ロー』で特別編集版も放送（リアルサウンド）",
-      "url": "https://news.yahoo.co.jp/articles/2eb9d71e15087fbc7f7ab2a5137e338b2f6a8678",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-10T09:18:19.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00010038-realsound-000-1-view.jpg?exp=10800",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "c8083488e1d9",
       "title": "『薬屋のひとりごと』猫猫に差し出された手の主は…第59話あらすじ＆場面カット公開",
       "url": "https://www.oricon.co.jp/news/2498830/full/",
@@ -3273,7 +3260,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7383a2c58228",
@@ -3493,26 +3480,6 @@
       "isNew": false
     },
     {
-      "id": "16ac494d28fd",
-      "title": "サモンズボード、『無職転生Ⅲ』とのコラボを開催へ",
-      "url": "https://news.dellows.jp/1616504/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:33:59.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1616504_1.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "78bb8bb7e073",
       "title": "友麻碧の小説「メイデーア転生物語」アニメ化 片思いから始まる転生ファンタジー（コメントあり）",
       "url": "https://natalie.mu/comic/news/702099",
@@ -3529,7 +3496,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c1b6571392bd",
@@ -3589,6 +3556,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "c495812b7fcf",
+      "title": "【グラクロ】双子メイドの妹レム(リゼロ)の評価とおすすめ装備【七つの大罪】",
+      "url": "https://gamewith.jp/7taizai/article/show/263669",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T03:42:48.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/263669.png?date=1616990267",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "rezero"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "35037b77e56d",
