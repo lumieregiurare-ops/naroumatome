@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-14T08:30:18.428Z",
+  "updatedAt": "2026-12-14T09:00:20.876Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 103,
+  "total": 107,
   "todayCount": 44,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 67
+      "count": 69
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 7
+      "count": 10
     },
     {
       "id": "book",
@@ -27,22 +27,22 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 7
+      "count": 6
     },
     {
       "id": "game",
       "label": "ゲーム",
-      "count": 2
+      "count": 3
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 17
+      "count": 16
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 19
+      "count": 20
     }
   ],
   "works": [
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 42
+      "count": 40
     },
     {
       "id": "kagejitsu",
@@ -164,7 +164,7 @@
       "id": "katainaka",
       "title": "片田舎のおっさん、剣聖になる",
       "short": "片田舎のおっさん",
-      "count": 1
+      "count": 0
     },
     {
       "id": "nozomanu",
@@ -224,7 +224,7 @@
       "id": "tenken",
       "title": "転生したら剣でした",
       "short": "転剣",
-      "count": 1
+      "count": 2
     },
     {
       "id": "rupunana",
@@ -254,7 +254,7 @@
       "id": "tensei-kizoku",
       "title": "転生貴族、鑑定スキルで成り上がる",
       "short": "転生貴族",
-      "count": 2
+      "count": 4
     },
     {
       "id": "kuro-no-shokanshi",
@@ -296,22 +296,22 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 17
-    },
-    {
-      "name": "Mantan Web",
-      "count": 9
+      "count": 16
     },
     {
       "name": "アニメ！アニメ！",
       "count": 7
     },
     {
-      "name": "ナタリー",
-      "count": 6
+      "name": "Mantan Web",
+      "count": 7
     },
     {
       "name": "ラノベニュースオンライン",
+      "count": 6
+    },
+    {
+      "name": "ナタリー",
       "count": 6
     },
     {
@@ -319,23 +319,39 @@
       "count": 5
     },
     {
-      "name": "オリコンニュース",
+      "name": "コラボカフェ",
       "count": 4
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 4
+    },
+    {
+      "name": "GameWith",
+      "count": 3
+    },
+    {
+      "name": "マイナビニュース",
+      "count": 3
     },
     {
       "name": "アットエス",
       "count": 3
     },
     {
-      "name": "電撃オンライン",
+      "name": "オリコンニュース",
       "count": 3
     },
     {
-      "name": "コラボカフェ",
+      "name": "Howl.Link",
       "count": 3
     },
     {
-      "name": "PASH! PLUS",
+      "name": "ABEMA TIMES",
+      "count": 3
+    },
+    {
+      "name": "ABEMA",
       "count": 2
     },
     {
@@ -343,19 +359,11 @@
       "count": 2
     },
     {
-      "name": "アニメイトタイムズ",
+      "name": "WEBザテレビジョン",
       "count": 2
     },
     {
-      "name": "マイナビニュース",
-      "count": 2
-    },
-    {
-      "name": "GameWith",
-      "count": 2
-    },
-    {
-      "name": "Howl.Link",
+      "name": "電撃オンライン",
       "count": 2
     },
     {
@@ -367,15 +375,11 @@
       "count": 2
     },
     {
-      "name": "ABEMA TIMES",
+      "name": "おた☆スケ",
       "count": 2
     },
     {
       "name": "Infoseek",
-      "count": 1
-    },
-    {
-      "name": "WEBザテレビジョン",
       "count": 1
     },
     {
@@ -384,6 +388,10 @@
     },
     {
       "name": "ニッポン放送企画書サイト",
+      "count": 1
+    },
+    {
+      "name": "アニメイトタイムズ",
       "count": 1
     },
     {
@@ -407,6 +415,10 @@
       "count": 1
     },
     {
+      "name": "TBSテレビ",
+      "count": 1
+    },
+    {
       "name": "AppMedia",
       "count": 1
     },
@@ -419,10 +431,6 @@
       "count": 1
     },
     {
-      "name": "ABEMA",
-      "count": 1
-    },
-    {
       "name": "マグミクス",
       "count": 1
     },
@@ -431,15 +439,11 @@
       "count": 1
     },
     {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
       "name": "ニコニコ大百科",
       "count": 1
     },
     {
-      "name": "おた☆スケ",
+      "name": "gamebiz【ゲームビズ】",
       "count": 1
     },
     {
@@ -453,23 +457,19 @@
     {
       "name": "ゴリミー",
       "count": 1
-    },
-    {
-      "name": "アニメハック",
-      "count": 1
     }
   ],
   "topics": [
     {
-      "id": "b9dd2373f958",
-      "title": "「劇場版 薬屋のひとりごと」興収11億円の大ヒットスタート！悠木碧&大塚剛央ら出演のラジオ特番も放送決定",
-      "summary": "『劇場版 薬屋のひとりごと 亡妃の秘宝』が2026年12月11日に公開を迎え、週末3日間で観客動員数が74万人、興行収入が11億円を記録したことがわかった。また映画の公開を記念し、12月30日にはニッポン放送のラジオ番組『オールナイトニッポン』とのコラボレーション特番の放送が決定した。猫猫役の悠木碧、壬氏役の大塚剛央…",
-      "url": "https://animeanime.jp/article/2026/12/14/105609.html",
-      "image": "https://animeanime.jp/imgs/rss/967211.jpg",
-      "leadSource": "アニメ！アニメ！",
+      "id": "d7d2a8389f91",
+      "title": "「壬氏のサービスシーン」劇場版 薬屋のひとりごと 亡妃の秘宝 ふりーまんさんの映画レビュー（感想・評価）",
+      "summary": "",
+      "url": "https://eiga.com/movie/104923/review/07325543/",
+      "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
+      "leadSource": "映画.com",
       "publishedAt": "2026-12-14T06:18:21.000Z",
-      "sourceCount": 13,
-      "articleCount": 20,
+      "sourceCount": 7,
+      "articleCount": 7,
       "categories": [
         "anime",
         "goods"
@@ -480,20 +480,6 @@
         "劇場"
       ],
       "articles": [
-        {
-          "title": "「壬氏のサービスシーン」劇場版 薬屋のひとりごと 亡妃の秘宝 ふりーまんさんの映画レビュー（感想・評価）",
-          "url": "https://eiga.com/movie/104923/review/07325543/",
-          "source": "映画.com",
-          "publishedAt": "2026-12-14T06:18:21.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』週末3日間で観客動員74万人、興行収入11億を記録！ 映画公開を記念してオールナイトニッポンとのコラボ特番も放送決定",
-          "url": "https://www.pashplus.jp/anime/507236/",
-          "source": "PASH! PLUS",
-          "publishedAt": "2026-12-14T06:16:51.000Z",
-          "isPR": false
-        },
         {
           "title": "『オールナイトニッポンGOLD ～劇場版 薬屋のひとりごと 亡妃の秘宝SP～』放送決定！",
           "url": "https://sales.1242.com/news/261214_005?hs_amp",
@@ -509,6 +495,56 @@
           "isPR": false
         },
         {
+          "title": "映画公開記念！『オールナイトニッポンGOLD ～劇場版 薬屋のひとりごと 亡妃の秘宝SP～』放送決定！",
+          "url": "https://news.1242.com/article/557540",
+          "source": "ニッポン放送 NEWS ONLINE",
+          "publishedAt": "2026-12-14T02:08:45.000Z",
+          "isPR": false
+        },
+        {
+          "title": "映画『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念キャンペーンが博多リバレインモールにて開催中",
+          "url": "https://ln-news.com/articles/127446",
+          "source": "ラノベニュースオンライン",
+          "publishedAt": "2026-12-14T00:30:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【モンスト】無職転生コラボの評価とイベントまとめ",
+          "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587568",
+          "source": "GameWith",
+          "publishedAt": "2026-12-13T18:17:11.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：長沼範裕監督が込めた思い 「劇場で見ることを踏まえて全力で」",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tSTJxSnhiaFhmRTI1dzI2ZkFfVzZwZUZUNGFKdVpUOXhMSi1NbGd1MW9JTFRTQ2VXLWRFSUJISlQxVFJOeVhZRU5HOHdzQVROSjZuWnJTUk56ZDNqYWI4NXJZU1cwTm9ZQ1Vn?oc=5",
+          "source": "Mantan Web",
+          "publishedAt": "2026-12-12T06:21:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "b9dd2373f958",
+      "title": "「劇場版 薬屋のひとりごと」興収11億円の大ヒットスタート！悠木碧&大塚剛央ら出演のラジオ特番も放送決定",
+      "summary": "『劇場版 薬屋のひとりごと 亡妃の秘宝』が2026年12月11日に公開を迎え、週末3日間で観客動員数が74万人、興行収入が11億円を記録したことがわかった。また映画の公開を記念し、12月30日にはニッポン放送のラジオ番組『オールナイトニッポン』とのコラボレーション特番の放送が決定した。猫猫役の悠木碧、壬氏役の大塚剛央…",
+      "url": "https://animeanime.jp/article/2026/12/14/105609.html",
+      "image": "https://animeanime.jp/imgs/rss/967211.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-14T03:29:31.000Z",
+      "sourceCount": 6,
+      "articleCount": 13,
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "keywords": [
+        "薬屋",
+        "劇場版",
+        "億円"
+      ],
+      "articles": [
+        {
           "title": "『劇場版 薬屋のひとりごと』公開3日間で興行収入11億円、観客動員74万人突破（リアルサウンド）",
           "url": "https://news.yahoo.co.jp/articles/53929dfcb7999bc358f1c87ac2f5e5e9e8b6978f",
           "source": "Yahoo!ニュース",
@@ -516,10 +552,10 @@
           "isPR": false
         },
         {
-          "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演",
-          "url": "https://natalie.mu/comic/news/702673",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-14T02:43:00.000Z",
+          "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演 (コミックナタリー)",
+          "url": "https://news.yahoo.co.jp/articles/6270250cb5c5efc4b8adf0eb130455168c048839/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-14T02:43:19.000Z",
           "isPR": false
         },
         {
@@ -535,6 +571,34 @@
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-14T02:22:02.000Z",
           "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝＞「オールナイトニッポンGOLD」12月30日放送 “猫猫”悠木碧、“壬氏”大塚剛央がメインパーソナリティー 見上愛、伊瀬茉莉也も (MANTANWEB)",
+          "url": "https://news.yahoo.co.jp/articles/65d97d8cf591188153f9b2b963e514ec2e352913/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-14T02:13:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：「オールナイトニッポンGOLD」12月30日放送 “猫猫”悠木碧、“壬氏”大塚剛央がメインパーソナリティー 見上愛、伊瀬茉莉也も",
+          "url": "https://mantan-web.jp/article/20261214dog00m200017000a.html",
+          "source": "Mantan Web",
+          "publishedAt": "2026-12-14T02:10:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：公開3日で興収11億円 74万人動員の大ヒットスタート",
+          "url": "https://mantan-web.jp/article/20261214dog00m200019000a.html",
+          "source": "Mantan Web",
+          "publishedAt": "2026-12-14T02:09:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版『薬屋のひとりごと』公開3日間で興収11億円突破 最終興収50～60億円ペースの好発進に東宝歓喜（オリコン）",
+          "url": "https://news.yahoo.co.jp/articles/6e6ae510849c279940d344f5c559cf962030fca0",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-14T02:03:35.000Z",
+          "isPR": false
         }
       ]
     },
@@ -546,15 +610,15 @@
       "image": "https://animeanime.jp/imgs/ogp_f/966755.jpg",
       "leadSource": "ニコニコニュース",
       "publishedAt": "2026-12-11T14:21:25.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "sourceCount": 4,
+      "articleCount": 4,
       "categories": [
         "anime"
       ],
       "keywords": [
         "魔女",
         "転生魔女",
-        "ファンタジー"
+        "運命"
       ],
       "articles": [
         {
@@ -565,24 +629,17 @@
           "isPR": false
         },
         {
+          "title": "引きこもり魔女の運命は「転生魔女は滅びを告げる」TVアニメ化決定",
+          "url": "https://www.ota-suke.jp/news/293199",
+          "source": "おた☆スケ",
+          "publishedAt": "2026-12-11T09:51:00.000Z",
+          "isPR": false
+        },
+        {
           "title": "『転⽣魔⼥は滅びを告げる』2027年にTVアニメが化決定！ 引きこもり魔女・セナの⼀歩が世界を揺るがす運命を引き寄せる異世界ファンタジー",
           "url": "https://eeo.today/media/2026/12/11/420701/",
           "source": "eeo",
           "publishedAt": "2026-12-11T09:22:19.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『転生魔女は滅びを告げる』2027年アニメ化決定！ 引きこもり魔女と年下王子の異世界ファンタジー",
-          "url": "https://dengekionline.com/article/202612/97067",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表 : ニュース",
-          "url": "https://anime.eiga.com/news/128075/",
-          "source": "アニメハック",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
           "isPR": false
         }
       ]
@@ -596,7 +653,7 @@
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-14T02:15:03.000Z",
       "sourceCount": 3,
-      "articleCount": 4,
+      "articleCount": 3,
       "categories": [
         "anime",
         "other"
@@ -604,7 +661,7 @@
       "keywords": [
         "薬屋",
         "コーデ",
-        "猫猫"
+        "cancam"
       ],
       "articles": [
         {
@@ -620,47 +677,68 @@
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-12T06:27:00.000Z",
           "isPR": false
-        },
-        {
-          "title": "薬屋のひとりごと＞初の劇場版公開に悠木碧「感無量」 猫猫は「いつもより心拍2割増し」（MANTANWEB）",
-          "url": "https://news.yahoo.co.jp/articles/21048b98344cd15d5b577c7ec9a72a2415c9319e",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-12T05:38:00.000Z",
-          "isPR": false
         }
       ]
     },
     {
-      "id": "d337f41149a4",
-      "title": "転生魔女は滅びを告げる＞2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生（MANTANWEB）",
+      "id": "4066f54bf932",
+      "title": "転生貴族、鑑定スキルで成り上がる 第３期 [終] [字] ＃３６【アガルアニメ】",
       "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/eca50d6cce7d07f2fc3ecd4be0b1b45ab80a8e6a?page",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/11/20261211dog00m200062000a/001.jpg",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11T09:13:00.000Z",
+      "url": "https://www.tbs.co.jp/tv/20261213_C940.html",
+      "image": "https://www.tbs.co.jp/ro/img/ogp.png",
+      "leadSource": "TBSテレビ",
+      "publishedAt": "2026-12-13T16:47:46.000Z",
       "sourceCount": 3,
       "articleCount": 3,
       "categories": [
         "anime"
       ],
       "keywords": [
-        "テレビアニメ",
-        "転生魔女",
-        "脱引"
+        "転生貴族",
+        "スキル",
+        "鑑定"
       ],
       "articles": [
         {
-          "title": "転生魔女は滅びを告げる：2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生",
-          "url": "https://mantan-web.jp/article/20261211dog00m200062000a.html",
-          "source": "Mantan Web",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "title": "秋アニメ、早くも続々と最新話…本日は『転生貴族、鑑定スキルで成り上がる』が佳境、第36話「再会」【先行カット】",
+          "url": "https://0115765.com/archives/217650",
+          "source": "オタク総研",
+          "publishedAt": "2026-12-13T03:13:42.000Z",
           "isPR": false
         },
         {
-          "title": "『転生魔女は滅びを告げる』2027年テレビアニメ化 制作はアトリエププリエ",
-          "url": "https://www.oricon.co.jp/news/2499099/full/",
-          "source": "オリコンニュース",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "title": "アニメ『転生貴族、鑑定スキルで成り上がる 第3期』第36話「再会」のあらすじ＆先行カット解禁",
+          "url": "https://ln-news.com/articles/127460",
+          "source": "ラノベニュースオンライン",
+          "publishedAt": "2026-12-12T04:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "d75d813b420c",
+      "title": "『ぼくとドラゴン』×『転生ゴブリンだけど質問ある？』コラボ開催！",
+      "summary": "",
+      "url": "https://gamewith.jp/gamedb/328/articles/67256",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/328/rectangle/67256.png?t=1797237311",
+      "leadSource": "GameWith",
+      "publishedAt": "2026-12-14T08:35:05.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "goods"
+      ],
+      "keywords": [
+        "ドラゴン",
+        "ゴブリン",
+        "コラボ"
+      ],
+      "articles": [
+        {
+          "title": "『ぼくとドラゴン』×『転生ゴブリンだけど質問ある？』コラボキャンペーンを12月14日(月)より実施！｜Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000015_000179664/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-14T07:00:00.000Z",
           "isPR": false
         }
       ]
@@ -690,62 +768,6 @@
           "url": "https://news.yahoo.co.jp/articles/e07f1c193fe6c37ff408303a09ef85a2691d0ea1",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-14T07:21:26.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "d2246b6b65a3",
-      "title": "『VIVANT』が2週連続1位！『劇場版 薬屋のひとりごと』が初登場【映画動員ランキング】",
-      "summary": "",
-      "url": "https://lp.p.pia.jp/article/news/529585/index.html?detail",
-      "image": "https://lp.p.pia.jp/shared/materials/c33e83ce-0a17-483f-80ef-ff40580e4d1f/origin.jpg",
-      "leadSource": "ぴあエンタメ情報",
-      "publishedAt": "2026-12-14T06:00:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime",
-        "web"
-      ],
-      "keywords": [
-        "薬屋",
-        "vivant",
-        "ランキング"
-      ],
-      "articles": [
-        {
-          "title": "【映画動員ランキング】「VIVANT」動員1位キープ、初登場は「薬屋のひとりごと」「超宇宙刑事ギャバン」（映画ナタリー）",
-          "url": "https://news.yahoo.co.jp/articles/19df01ec38fc65ae7ae374c9fb3971320dc08a61",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-14T05:00:12.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "8a36ac52817e",
-      "title": "TVアニメ「異世界転生騒動記」第1話あらすじ・先行カットと番宣CMを公開",
-      "summary": "",
-      "url": "https://www.at-s.com/media/articles/anime/isekai-tensei-soudouki-ep1-synopsis-cm/",
-      "image": "https://0115765.com/wp-content/uploads/2026/12/20261212-0px47s6v-1024x576.jpg",
-      "leadSource": "アットエス",
-      "publishedAt": "2026-12-14T05:08:36.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "カット",
-        "先行"
-      ],
-      "articles": [
-        {
-          "title": "秋アニメ、早くも続々と最新話…本日は『転生貴族、鑑定スキルで成り上がる』が佳境、第36話「再会」【先行カット】",
-          "url": "https://0115765.com/archives/217650",
-          "source": "オタク総研",
-          "publishedAt": "2026-12-13T03:13:42.000Z",
           "isPR": false
         }
       ]
@@ -890,13 +912,52 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T08:00:20.050Z",
-    "previousCount": 101,
-    "newCount": 5
+    "previousAt": "2026-12-14T08:30:18.428Z",
+    "previousCount": 103,
+    "newCount": 12
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T09:00:18.428Z",
+  "nextUpdateAt": "2026-12-14T09:30:20.876Z",
   "items": [
+    {
+      "id": "d75d813b420c",
+      "title": "『ぼくとドラゴン』×『転生ゴブリンだけど質問ある？』コラボ開催！",
+      "url": "https://gamewith.jp/gamedb/328/articles/67256",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:35:05.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/328/rectangle/67256.png?t=1797237311",
+      "categories": [
+        "goods"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "19fd0881220c",
+      "title": "『薬屋のひとりごと』第59話SNSの反応まとめ - 馬閃の強さに視聴者騒然「バトルマンガから来てない?」里樹妃との関係にも注目",
+      "url": "https://news.mynavi.jp/article/20261214-5544661/",
+      "host": "news.mynavi.jp",
+      "source": "マイナビニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:33:27.000Z",
+      "image": "https://news.mynavi.jp/article/20261214-5544661/ogp_images/ogp.jpg",
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "25a3945b21d2",
       "title": "「薬屋のひとりごと」猫猫や壬氏たちの描き下ろしが欲しすぎる！ 全26種のカード付きクッキー発売中",
@@ -911,46 +972,6 @@
       ],
       "works": [
         "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c2e05fe589f0",
-      "title": "『ジョジョの奇妙な冒険』『薬屋のひとりごと』など主人公を見守る“実家”のような21キャラが集結！ アニメを通じて大切な人を思い出す“帰省したくなる広告”が展開",
-      "url": "https://www.pashplus.jp/anime/507253/",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
-      "summary": "",
-      "publishedAt": "2026-12-14T07:48:08.000Z",
-      "image": "https://www.pashplus.jp/wp-content/uploads/01-2722.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "4dc9b4cbbbc7",
-      "title": "TVアニメ「片田舎のおっさん、剣聖になる II」、7月8日より放送開始決定！ (GAME Watch)",
-      "url": "https://news.yahoo.co.jp/articles/c662f333a323d3055ec16ff30343f838168097c8/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-14T07:45:36.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3MqkJ5UaD7WaLMXgqHAO4-3lwcPFbyKFOIrqbL8UQBofMUa0HP8eqqg2-NBIipVvHKWjROqFTM78GSqSY_IgLBfrf1mYZI24VVrytRaAFgNkCnlKX3UL9ucJhntyY5aCD",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "katainaka"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -972,6 +993,24 @@
       "works": [
         "kusuriya"
       ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "048856b88e3c",
+      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
+      "url": "https://abema.tv/now-on-air/isekai-anime-4",
+      "host": "abema.tv",
+      "source": "ABEMA",
+      "summary": "",
+      "publishedAt": "2026-12-14T07:07:17.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1024,27 +1063,6 @@
       "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
       "categories": [
         "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4bfe96838e53",
-      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』週末3日間で観客動員74万人、興行収入11億を記録！ 映画公開を記念してオールナイトニッポンとのコラボ特番も放送決定",
-      "url": "https://www.pashplus.jp/anime/507236/",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
-      "summary": "",
-      "publishedAt": "2026-12-14T06:16:51.000Z",
-      "image": "https://www.pashplus.jp/wp-content/uploads/b644252e004bb2a443d25de0ffba0bab.jpg",
-      "categories": [
-        "anime",
-        "goods"
       ],
       "works": [
         "kusuriya"
@@ -1112,27 +1130,6 @@
       "isNew": false
     },
     {
-      "id": "d5c106c191b0",
-      "title": "【映画動員ランキング】「VIVANT」動員1位キープ、初登場は「薬屋のひとりごと」「超宇宙刑事ギャバン」（映画ナタリー）",
-      "url": "https://news.yahoo.co.jp/articles/19df01ec38fc65ae7ae374c9fb3971320dc08a61",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-14T05:00:12.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000076-nataliee-000-4-view.jpg?exp=10800",
-      "categories": [
-        "anime",
-        "web"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "3da271410b20",
       "title": "『オールナイトニッポンGOLD ～劇場版 薬屋のひとりごと 亡妃の秘宝SP～』放送決定！",
       "url": "https://sales.1242.com/news/261214_005?hs_amp",
@@ -1171,7 +1168,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7cb1f363a9c8",
@@ -1315,15 +1312,16 @@
     },
     {
       "id": "ffbd947d36dd",
-      "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演",
-      "url": "https://natalie.mu/comic/news/702673",
-      "host": "natalie.mu",
-      "source": "ナタリー",
+      "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演 (コミックナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/6270250cb5c5efc4b8adf0eb130455168c048839/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-14T02:43:00.000Z",
-      "image": "",
+      "publishedAt": "2026-12-14T02:43:19.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ykQx-m-AOlVKnuxVOVeP3VwzGYw8Zsd33A2tBpMQoc_B_b5WX8uA3C5dIhI7r8ZLrfD5ev7ay34pzebKC7INFz7wSMlvBQv94Qp3tMShLz-",
       "categories": [
-        "anime"
+        "anime",
+        "comic"
       ],
       "works": [
         "kusuriya"
@@ -1556,12 +1554,12 @@
     {
       "id": "bbf192a04c1b",
       "title": "『キングダム』『あなたのお城の小人さん』『サイレント・ウィッチ』『しゃばけ』など人気作がランクイン！「auブックパス」年間ランキングを発表",
-      "url": "https://prtimes.jp/main/html/rd/p/000000612.000006388.html",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14VW0zSGtNSlhhdTdURkVxOTZBSXg1YkM4UUc1Y1NVOURjRWNrY3NQVWN4NC1Ha0FVRlZDWHVQaS1sUmlTaVc2d3QwS21QLXNLYV9HU1Z1RkdKNTJ5VGZaa0Z6TTFuWUdUOHc?oc=5",
       "host": "prtimes.jp",
       "source": "PR TIMES",
       "summary": "",
       "publishedAt": "2026-12-14T01:00:02.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/6388/612/6388-612-630902b19edd8e9b50926c2a246e33c3-2000x1098.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "image": "",
       "categories": [
         "web"
       ],
@@ -1569,7 +1567,7 @@
         "silent-witch"
       ],
       "isPR": true,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1733,7 +1731,7 @@
     {
       "id": "e92156c416b2",
       "title": "アニコミ「青春のやり直しは異世界で」特設ページ",
-      "url": "https://t.co/RIKeVb3l7F",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2T1A4NjBZZ2xYUVg1XzJuZ3JrVlpBRXZMRVpvX0xZd0I3eFlLa0U1eU8wbjVBdXgzNUdJ?oc=5",
       "host": "t.co",
       "source": "Howl.Link",
       "summary": "",
@@ -1744,6 +1742,26 @@
       ],
       "works": [],
       "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "4066f54bf932",
+      "title": "転生貴族、鑑定スキルで成り上がる 第３期 [終] [字] ＃３６【アガルアニメ】",
+      "url": "https://www.tbs.co.jp/tv/20261213_C940.html",
+      "host": "tbs.co.jp",
+      "source": "TBSテレビ",
+      "summary": "",
+      "publishedAt": "2026-12-13T16:47:46.000Z",
+      "image": "https://www.tbs.co.jp/ro/img/ogp.png",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensei-kizoku"
+      ],
+      "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": true
@@ -1751,12 +1769,12 @@
     {
       "id": "e58603e90a9a",
       "title": "【モンスト】リセマラ・ガチャ当たりランキング｜無職転生第1弾を反映【11/30更新】",
-      "url": "https://appmedia.jp/monst/7973",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kZDg1ckFPOHNEWFFvYzFnYTRBVF9vN1dJQVhEZTJSOVctejFIQUJqR29OWXV5Wk55clZqZ2FoMDhIYks5?oc=5",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-13T15:40:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2015/07/182752_7xay5.png",
+      "image": "",
       "categories": [
         "game",
         "web"
@@ -1765,7 +1783,7 @@
         "mushoku"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1826,6 +1844,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "174af9975b49",
+      "title": "第11話 転生したら剣でしたII",
+      "url": "https://thetv.jp/program/0001064066/11/",
+      "host": "thetv.jp",
+      "source": "WEBザテレビジョン",
+      "summary": "",
+      "publishedAt": "2026-12-13T06:09:19.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tenken"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "e809fcbecff8",
@@ -2006,6 +2044,24 @@
       "isNew": false
     },
     {
+      "id": "9c57c6e206f2",
+      "title": "【異世界漫画】解雇された暗黒兵士87話【後編】",
+      "url": "https://t.co/t9VTUgk2nO",
+      "host": "t.co",
+      "source": "Howl.Link",
+      "summary": "",
+      "publishedAt": "2026-12-12T20:00:34.000Z",
+      "image": "",
+      "categories": [
+        "comic"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "400a335ed4df",
       "title": "【Hulu アニメ 秋冬ランキング：2026年10～12月】異世界転生・チート系アニメ群雄割拠！秋の夜長によりどりみどり【12/12更新】",
       "url": "https://www.chiba-tv.com/plus/detail/2026112201859",
@@ -2183,12 +2239,12 @@
     {
       "id": "a1cf397bc618",
       "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：長沼範裕監督が込めた思い 「劇場で見ることを踏まえて全力で」",
-      "url": "https://mantan-web.jp/article/20261212dog00m200009000a.html",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tSTJxSnhiaFhmRTI1dzI2ZkFfVzZwZUZUNGFKdVpUOXhMSi1NbGd1MW9JTFRTQ2VXLWRFSUJISlQxVFJOeVhZRU5HOHdzQVROSjZuWnJTUk56ZDNqYWI4NXJZU1cwTm9ZQ1Vn?oc=5",
       "host": "mantan-web.jp",
       "source": "Mantan Web",
       "summary": "",
       "publishedAt": "2026-12-12T06:21:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/12/20261212dog00m200009000a/001.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -2196,7 +2252,7 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2423,7 +2479,7 @@
     {
       "id": "37d8f8cc74b0",
       "title": "【今週の注目記事】1位は悠木碧ら登壇、「劇場版 薬屋のひとりごと」完成披露上映会",
-      "url": "https://natalie.mu/comic/news/702362",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xcVRZWmZjbXRDdHNtNDJ5SEEzTVZNbUdaVmhNRFVsV3JjNmM1YVhCSjdlOFhEVWp4c2NWT2hBVTAwSW9KNjNZVjVtcnA?oc=5",
       "host": "natalie.mu",
       "source": "ナタリー",
       "summary": "",
@@ -2436,7 +2492,7 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2461,6 +2517,24 @@
       "isNew": false
     },
     {
+      "id": "020431700425",
+      "title": "TVアニメ「『異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～』2nd Season」キービジュアル [画像・動画ギャラリー 4/5]",
+      "url": "https://natalie.mu/comic/gallery/news/702439/2992622",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-11T14:47:02.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5059309971bb",
       "title": "TVアニメ「異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～2nd Season」PV第2弾",
       "url": "https://natalie.mu/comic/gallery/news/702439/media/145782",
@@ -2479,6 +2553,27 @@
       "isNew": false
     },
     {
+      "id": "aac63b314288",
+      "title": "アニメ「薬屋のひとりごと」声優・キャラクター一覧｜1～3期・劇場版・ゲームの全キャスト216人を網羅",
+      "url": "https://times.abema.tv/articles/-/10099956",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-11T14:45:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/c/8/1200w/img_c89d5b475b0c6f86da9e0f4b3c27b756168553.jpg",
+      "categories": [
+        "anime",
+        "game"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "c75c9843481c",
       "title": "冬夏アキハル「転生悪女の黒歴史」最新刊 第20巻 1月4日発売!",
       "url": "https://collabo-cafe.com/events/collabo/tenkuro-comics20-release/?amp",
@@ -2495,6 +2590,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f58747285f6a",
+      "title": "転生魔女は滅びを告げる 2027年TVアニメ化!スタッフ発表",
+      "url": "https://collabo-cafe.com/events/collabo/tenshou-majo-horobi-anime-2027/?amp",
+      "host": "collabo-cafe.com",
+      "source": "コラボカフェ",
+      "summary": "",
+      "publishedAt": "2026-12-11T14:31:07.000Z",
+      "image": "https://collabo-cafe.com/wp-content/uploads/tenshou-majo-horobi-teaser-visual.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "b80960c87a1e",
@@ -2551,26 +2664,6 @@
       "isNew": false
     },
     {
-      "id": "161f6cfbb5e9",
-      "title": "薬屋のひとりごと：猫猫が「AERA」表紙に 蜷川実花とコラボ",
-      "url": "https://mantan-web.jp/article/20261211dog00m200105000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:02:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/11/20261211dog00m200105000a/001.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "1ccd33f895b4",
       "title": "「転生魔女は滅びを告げる」TVアニメ化！ 27年放送、引きこもり魔女が運命引き寄せる異世界ファンタジー",
       "url": "https://animeanime.jp/article/2026/12/11/105552.html",
@@ -2608,6 +2701,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f13bf3a43998",
+      "title": "引きこもり魔女の運命は「転生魔女は滅びを告げる」TVアニメ化決定",
+      "url": "https://www.ota-suke.jp/news/293199",
+      "host": "ota-suke.jp",
+      "source": "おた☆スケ",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:51:00.000Z",
+      "image": "http://www.ota-suke.jp/images/editor/tak/image2026/1211_97.webp",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "dff31628e1cd",
@@ -2666,6 +2777,26 @@
       "isNew": false
     },
     {
+      "id": "62d3a90d01db",
+      "title": "『転生貴族、鑑定スキルで成り上がる』“俺TUEEE”じゃない異世界ものをチームで描く…キーマンが語る第3期の現場と仕事観",
+      "url": "https://gamebiz.jp/news/436494",
+      "host": "gamebiz.jp",
+      "source": "gamebiz【ゲームビズ】",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "image": "https://i3.gamebiz.jp/media/9f9c5e64-9f33-48c5-95ad-95fac2147ec1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensei-kizoku"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "4b51f2e8fc1e",
       "title": "『転⽣魔⼥は滅びを告げる』2027年にTVアニメが化決定！ 引きこもり魔女・セナの⼀歩が世界を揺るがす運命を引き寄せる異世界ファンタジー",
       "url": "https://eeo.today/media/2026/12/11/420701/",
@@ -2682,6 +2813,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "91db0c8cef2d",
+      "title": "「転生魔女は滅びを告げる」 [画像ギャラリー 4/4]",
+      "url": "https://natalie.mu/comic/gallery/news/702339/3043879",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:15:47.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "d337f41149a4",
@@ -2717,6 +2866,24 @@
       "works": [
         "rezero"
       ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "cf4b47861e1d",
+      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話",
+      "url": "https://news.nicovideo.jp/watch/nw20115948",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:09:07.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -2800,67 +2967,13 @@
       "isNew": false
     },
     {
-      "id": "776fb9724085",
-      "title": "転生魔女は滅びを告げる：2027年テレビアニメ化 脱引きこもりを決意した女子校生が異世界転生",
-      "url": "https://mantan-web.jp/article/20261211dog00m200062000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/11/20261211dog00m200062000a/001.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7a60ece90830",
-      "title": "『転生魔女は滅びを告げる』2027年アニメ化決定！ 引きこもり魔女と年下王子の異世界ファンタジー",
-      "url": "https://dengekionline.com/article/202612/97067",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/97067/ogp_vCBc.jpg?x=1280",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "a0465d7a6b76",
       "title": "『転生魔女は滅びを告げる』2027年テレビアニメ化 制作はアトリエププリエ",
-      "url": "https://www.oricon.co.jp/news/2499099/full/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20115878",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2500000/2499099/20261211_171726_p_o_54043258.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cf4b47861e1d",
-      "title": "アニメ「異世界転生騒動記」伯爵家の子供に守銭奴とオタクの魂宿る第1話（動画あり）",
-      "url": "https://natalie.mu/comic/news/702411",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "publishedAt": "2026-12-11T09:00:28.000Z",
       "image": "",
       "categories": [
         "anime"
@@ -2873,31 +2986,13 @@
     },
     {
       "id": "452a1b46796f",
-      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表 : ニュース",
-      "url": "https://anime.eiga.com/news/128075/",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
+      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表",
+      "url": "https://news.nicovideo.jp/watch/nw20115865",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://media.eiga.com/images/anime/news/128075/photo/baf75a0b017ff90f/640.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f21defac6815",
-      "title": "冬アニメ『異世界転生騒動記』第1話あらすじ＆場面カット",
-      "url": "https://www.animatetimes.com/news/details.php?id",
-      "host": "animatetimes.com",
-      "source": "アニメイトタイムズ",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://www.animatetimes.com/img/ogimage.png",
+      "publishedAt": "2026-12-11T09:00:26.000Z",
+      "image": "",
       "categories": [
         "anime"
       ],
