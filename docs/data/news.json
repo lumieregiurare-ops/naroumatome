@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:00:23.560Z",
+  "updatedAt": "2026-12-14T18:30:24.131Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
@@ -7,17 +7,17 @@
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
   "total": 110,
-  "todayCount": 4,
+  "todayCount": 5,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 74
+      "count": 75
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 8
+      "count": 7
     },
     {
       "id": "book",
@@ -27,7 +27,7 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 7
+      "count": 6
     },
     {
       "id": "game",
@@ -37,7 +37,7 @@
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 20
+      "count": 18
     },
     {
       "id": "other",
@@ -254,7 +254,7 @@
       "id": "tensei-kizoku",
       "title": "転生貴族、鑑定スキルで成り上がる",
       "short": "転生貴族",
-      "count": 4
+      "count": 3
     },
     {
       "id": "kuro-no-shokanshi",
@@ -300,7 +300,7 @@
     },
     {
       "name": "ナタリー",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Mantan Web",
@@ -359,8 +359,16 @@
       "count": 2
     },
     {
+      "name": "ウォーカープラス",
+      "count": 2
+    },
+    {
       "name": "コラボカフェ",
       "count": 2
+    },
+    {
+      "name": "朝日新聞",
+      "count": 1
     },
     {
       "name": "ファミ通",
@@ -395,11 +403,7 @@
       "count": 1
     },
     {
-      "name": "ABEMA TIMES",
-      "count": 1
-    },
-    {
-      "name": "マイナビニュース",
+      "name": "アメーバブログ",
       "count": 1
     },
     {
@@ -407,15 +411,7 @@
       "count": 1
     },
     {
-      "name": "ぴあエンタメ情報",
-      "count": 1
-    },
-    {
       "name": "ニッポン放送企画書サイト",
-      "count": 1
-    },
-    {
-      "name": "アニメイトタイムズ",
       "count": 1
     },
     {
@@ -459,15 +455,7 @@
       "count": 1
     },
     {
-      "name": "ウォーカープラス",
-      "count": 1
-    },
-    {
       "name": "ネタフル",
-      "count": 1
-    },
-    {
-      "name": "ニコニコニュース",
       "count": 1
     }
   ],
@@ -479,9 +467,9 @@
       "url": "https://animeanime.jp/article/2026/12/14/105609.html",
       "image": "https://animeanime.jp/imgs/rss/967211.jpg",
       "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-14T15:07:30.000Z",
+      "publishedAt": "2026-12-14T16:12:11.000Z",
       "sourceCount": 15,
-      "articleCount": 25,
+      "articleCount": 27,
       "categories": [
         "anime",
         "goods"
@@ -492,6 +480,13 @@
         "亡妃"
       ],
       "articles": [
+        {
+          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念TVアニメ「薬屋のひとりごと」第1期＆第2期・全48話をアニマックスで一挙放送！",
+          "url": "https://www.asahi.com/and/pressrelease/17013134",
+          "source": "朝日新聞",
+          "publishedAt": "2026-12-14T16:12:11.000Z",
+          "isPR": false
+        },
         {
           "title": "映画公開記念！『オールナイトニッポンGOLD ～劇場版 薬屋のひとりごと 亡妃の秘宝SP～』放送決定！",
           "url": "https://news.1242.com/article/557540",
@@ -514,6 +509,13 @@
           "isPR": false
         },
         {
+          "title": "米津玄師、劇場版 『薬屋のひとりごと』主題歌「春が灯り」フルアニメMVが公開 (シネマトゥデイ)",
+          "url": "https://news.yahoo.co.jp/articles/efc05a69a81473084b4e00360761641947a2b26d/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-14T11:29:46.000Z",
+          "isPR": false
+        },
+        {
           "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開3日で興収11億突破。一部グッズは受注販売へ",
           "url": "https://dengekionline.com/article/202612/96609",
           "source": "電撃オンライン",
@@ -532,20 +534,6 @@
           "url": "https://natalie.mu/comic/news/702815",
           "source": "ナタリー",
           "publishedAt": "2026-12-14T11:16:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "米津玄師『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」MV公開！映画本編の映像をふんだんに使用",
-          "url": "https://news.yahoo.co.jp/articles/9c05648d74ff52dd612821a341b3a50275ce88de/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-14T11:15:41.000Z",
-          "isPR": false
-        },
-        {
-          "title": "米津玄師、劇場版『薬屋のひとりごと』主題歌「春が灯り」MV公開 映画本編の映像を使用したフルアニメーション作品に（オリコン）",
-          "url": "https://news.yahoo.co.jp/articles/eac3894ecb0603b207fccb2fc123eb17a48dcd4c?source",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-14T11:10:00.000Z",
           "isPR": false
         }
       ]
@@ -594,48 +582,6 @@
       ]
     },
     {
-      "id": "4066f54bf932",
-      "title": "転生貴族、鑑定スキルで成り上がる 第３期 [終] [字] ＃３６【アガルアニメ】",
-      "summary": "",
-      "url": "https://www.tbs.co.jp/tv/20261213_C940.html",
-      "image": "https://www.tbs.co.jp/tv/img/20261213_C940_hd1.jpg",
-      "leadSource": "TBSテレビ",
-      "publishedAt": "2026-12-13T16:47:46.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "転生貴族",
-        "スキル",
-        "鑑定"
-      ],
-      "articles": [
-        {
-          "title": "秋アニメ、早くも続々と最新話…本日は『転生貴族、鑑定スキルで成り上がる』が佳境、第36話「再会」【先行カット】",
-          "url": "https://0115765.com/archives/217650",
-          "source": "オタク総研",
-          "publishedAt": "2026-12-13T03:13:42.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アニメ『転生貴族、鑑定スキルで成り上がる 第3期』第36話「再会」のあらすじ＆先行カット解禁",
-          "url": "https://ln-news.com/articles/127460",
-          "source": "ラノベニュースオンライン",
-          "publishedAt": "2026-12-12T04:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ『転生貴族、鑑定スキルで成り上がる 第3期』12月13日（日）夜11時30分～放送の最終回",
-          "url": "https://news.nicovideo.jp/watch/nw20117538",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-12-11T18:15:22.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "b9768ddc267b",
       "title": "TVアニメ「世界最高の暗殺者、異世界貴族に転生する Season2」キービジュアル第2弾 ©月夜 涙・れい亜/KADOKAWA/暗殺貴族２製作委員会 [画像・動画ギャラリー 1/17]",
       "summary": "",
@@ -666,6 +612,41 @@
           "url": "https://t.co/dbGZmXef7a",
           "source": "Howl.Link",
           "publishedAt": "2026-12-14T09:00:07.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "4066f54bf932",
+      "title": "転生貴族、鑑定スキルで成り上がる 第３期 [終] [字] ＃３６【アガルアニメ】",
+      "summary": "",
+      "url": "https://www.tbs.co.jp/tv/20261213_C940.html",
+      "image": "https://www.tbs.co.jp/tv/img/20261213_C940_hd1.jpg",
+      "leadSource": "TBSテレビ",
+      "publishedAt": "2026-12-13T16:47:46.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "転生貴族",
+        "スキル",
+        "鑑定"
+      ],
+      "articles": [
+        {
+          "title": "秋アニメ、早くも続々と最新話…本日は『転生貴族、鑑定スキルで成り上がる』が佳境、第36話「再会」【先行カット】",
+          "url": "https://0115765.com/archives/217650",
+          "source": "オタク総研",
+          "publishedAt": "2026-12-13T03:13:42.000Z",
+          "isPR": false
+        },
+        {
+          "title": "アニメ『転生貴族、鑑定スキルで成り上がる 第3期』第36話「再会」のあらすじ＆先行カット解禁",
+          "url": "https://ln-news.com/articles/127460",
+          "source": "ラノベニュースオンライン",
+          "publishedAt": "2026-12-12T04:00:00.000Z",
           "isPR": false
         }
       ]
@@ -758,6 +739,34 @@
           "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587568",
           "source": "GameWith",
           "publishedAt": "2026-12-13T18:17:11.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "40ffb9161446",
+      "title": "「南国リゾート謎解きエンターテインメント」劇場版 薬屋のひとりごと 亡妃の秘宝 オレンジさんの映画レビュー（感想・評価）",
+      "summary": "",
+      "url": "https://eiga.com/movie/104923/review/07326719/",
+      "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
+      "leadSource": "映画.com",
+      "publishedAt": "2026-12-14T12:43:30.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "薬屋",
+        "レビュー",
+        "劇場版"
+      ],
+      "articles": [
+        {
+          "title": "『「劇場版 薬屋のひとりごと 亡妃の秘宝」の映画レビューと興行収入予想』",
+          "url": "https://ameblo.jp/roninfilms/entry-12985483672.html",
+          "source": "アメーバブログ",
+          "publishedAt": "2026-12-14T08:30:00.000Z",
           "isPR": false
         }
       ]
@@ -873,44 +882,36 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "091792fa2226",
-      "title": "Re:ゼロから始める異世界生活の金バッジ、12月18日発売",
-      "summary": "",
-      "url": "https://news.dellows.jp/1653189/",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1653189_1.jpg",
-      "leadSource": "Dellows News",
-      "publishedAt": "2026-12-14T01:00:02.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other",
-        "anime"
-      ],
-      "keywords": [
-        "バッジ",
-        "異世界生活"
-      ],
-      "articles": [
-        {
-          "title": "4th seasonが放送されたTVアニメ「Re:ゼロから始める異世界生活」が「金バッジ」に初登場。全10種をテンヨーが12月18日に発売",
-          "url": "https://animeanime.jp/release/prtimes/20261214/334088.html",
-          "source": "アニメ！アニメ！",
-          "publishedAt": "2026-12-14T01:00:00.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T17:30:21.469Z",
-    "previousCount": 104,
-    "newCount": 13
+    "previousAt": "2026-12-14T18:00:23.560Z",
+    "previousCount": 110,
+    "newCount": 5
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T18:30:23.560Z",
+  "nextUpdateAt": "2026-12-14T19:00:24.131Z",
   "items": [
+    {
+      "id": "d6c6de10bf63",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念TVアニメ「薬屋のひとりごと」第1期＆第2期・全48話をアニマックスで一挙放送！",
+      "url": "https://www.asahi.com/and/pressrelease/17013134",
+      "host": "asahi.com",
+      "source": "朝日新聞",
+      "summary": "",
+      "publishedAt": "2026-12-14T16:12:11.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "5080f61eef25",
       "title": "【Kindleで実質半額】『チ。』『ニセモノの錬金術師』『本好きの下剋上』が50％ポイント還元【漫画セール情報】",
@@ -967,7 +968,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b20af28f2f5e",
@@ -1129,6 +1130,26 @@
       "isNew": false
     },
     {
+      "id": "ece9c888bde3",
+      "title": "米津玄師、劇場版 『薬屋のひとりごと』主題歌「春が灯り」フルアニメMVが公開 (シネマトゥデイ)",
+      "url": "https://news.yahoo.co.jp/articles/efc05a69a81473084b4e00360761641947a2b26d/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T11:29:46.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ42IySiUE2GyP7aprNwGsa83vCj05zrdhGORnphz-268j7gMoUj5Vh45yJbgx6kHm0bnoFCl2m4MylegtKFiti4uLOQAxwcRtZ4JrhdL2SfAD",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "809b76c45cf3",
       "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開3日で興収11億突破。一部グッズは受注販売へ",
       "url": "https://dengekionline.com/article/202612/96609",
@@ -1185,7 +1206,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "98f242f71702",
@@ -1323,7 +1344,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "643c5dff8198",
@@ -1362,7 +1383,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8205c189490c",
@@ -1380,27 +1401,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "6b13e2260f6f",
-      "title": "「ま まさか!？」「最高のコラボ」『葬送のフリーレン』が『薬屋のひとりごと』猫猫＆壬氏と写った「秘宝のフリーレン」に大反響",
-      "url": "https://times.abema.tv/articles/-/10297241",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-14T10:18:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/1200w/img_8264937ccb15a0f7a0591c10808614ff274029.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3741bd8c0612",
@@ -1418,7 +1419,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "daea2b931feb",
@@ -1439,16 +1440,16 @@
       "isNew": false
     },
     {
-      "id": "1f357572677d",
-      "title": "『薬屋のひとりごと』キャラ名が覚えられないファンに向けて原作者がまさかの呼びかけ「原作者がこう言ってくれて助かる」「一緒でよかったです笑」と話題に",
-      "url": "https://news.mynavi.jp/article/20261214-5545186/",
-      "host": "news.mynavi.jp",
-      "source": "マイナビニュース",
+      "id": "7ed54681b78b",
+      "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」ビジュアル [画像ギャラリー 2/2]",
+      "url": "https://natalie.mu/comic/gallery/news/702673/3037672?ref",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
-      "publishedAt": "2026-12-14T09:56:04.000Z",
-      "image": "https://news.mynavi.jp/article/20261214-5545186/ogp_images/ogp.jpg",
+      "publishedAt": "2026-12-14T09:21:26.000Z",
+      "image": "",
       "categories": [
-        "other"
+        "anime"
       ],
       "works": [
         "kusuriya"
@@ -1456,7 +1457,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "e46bbc74fbae",
@@ -1475,7 +1476,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a523798c687c",
@@ -1533,6 +1534,26 @@
       "isNew": false
     },
     {
+      "id": "5c7801fc1b12",
+      "title": "『「劇場版 薬屋のひとりごと 亡妃の秘宝」の映画レビューと興行収入予想』",
+      "url": "https://ameblo.jp/roninfilms/entry-12985483672.html",
+      "host": "ameblo.jp",
+      "source": "アメーバブログ",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:30:00.000Z",
+      "image": "https://stat.ameba.jp/user_images/20261124/09/roninfilms/90/7a/j/o0566080015844978241.jpg?cax=1280-720",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "25a3945b21d2",
       "title": "「薬屋のひとりごと」猫猫や壬氏たちの描き下ろしが欲しすぎる！ 全26種のカード付きクッキー発売中",
       "url": "https://animeanime.jp/article/2026/12/14/105628.html",
@@ -1588,7 +1609,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "257e51af2551",
@@ -1645,27 +1666,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "d2246b6b65a3",
-      "title": "『VIVANT』が2週連続1位！『劇場版 薬屋のひとりごと』が初登場【映画動員ランキング】",
-      "url": "https://lp.p.pia.jp/article/news/529585/index.html?detail",
-      "host": "lp.p.pia.jp",
-      "source": "ぴあエンタメ情報",
-      "summary": "",
-      "publishedAt": "2026-12-14T06:00:00.000Z",
-      "image": "https://lp.p.pia.jp/shared/materials/c33e83ce-0a17-483f-80ef-ff40580e4d1f/origin.jpg",
-      "categories": [
-        "anime",
-        "web"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "0c0bad91ec8f",
@@ -1745,27 +1745,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "bdc6ae23f3ee",
-      "title": "『劇場版薬屋のひとりごと』オールナイトニッポンとのコラボ特番放送決定",
-      "url": "https://www.animatetimes.com/news/details.php?id",
-      "host": "animatetimes.com",
-      "source": "アニメイトタイムズ",
-      "summary": "",
-      "publishedAt": "2026-12-14T04:15:00.000Z",
-      "image": "https://www.animatetimes.com/img/ogimage.png",
-      "categories": [
-        "anime",
-        "goods"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "7cb1f363a9c8",
@@ -1849,16 +1828,15 @@
     },
     {
       "id": "ffbd947d36dd",
-      "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演 (コミックナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/6270250cb5c5efc4b8adf0eb130455168c048839/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "title": "「劇場版 薬屋のひとりごと」×ANN、12月30日に放送 悠木碧＆大塚剛央ら出演",
+      "url": "https://natalie.mu/comic/news/702673",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
-      "publishedAt": "2026-12-14T02:43:19.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ykQx-m-AOlVKnuxVOVeP3VwzGYw8Zsd33A2tBpMQoc_B_b5WX8uA3C5dIhI7r8ZLrfD5ev7ay34pzebKC7INFz7wSMlvBQv94Qp3tMShLz-",
+      "publishedAt": "2026-12-14T02:43:00.000Z",
+      "image": "",
       "categories": [
-        "anime",
-        "comic"
+        "anime"
       ],
       "works": [
         "kusuriya"
@@ -2555,7 +2533,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a0465d7a6b76",
@@ -2674,6 +2652,24 @@
       "isNew": false
     },
     {
+      "id": "c88ad84181c4",
+      "title": "【猫×異世界】猫は好きだがそんな異世界は嫌だ！猫と人間の立場が逆転した猫様至上の異世界に困惑【作者に聞いた】",
+      "url": "https://www.walkerplus.com/article/1285750/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-12T09:33:19.000Z",
+      "image": "https://news.walkerplus.com/article/1285750/15112802_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "51f77daf1060",
       "title": "「望まぬ不死の冒険者」TVアニメ第2期2027年4月より放送決定！ティザービジュアル公開！第1期振り返りPV・第2期先行カットも公開！TOKYO MX・ＢＳ日テレにて2027年1月より第1期再放送決定",
       "url": "https://prtimes.jp/main/html/rd/p/000000172.000084062.html",
@@ -2786,7 +2782,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bdbdc07aed27",
@@ -3022,26 +3018,6 @@
       ],
       "works": [
         "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "95ef647ef377",
-      "title": "TVアニメ『転生貴族、鑑定スキルで成り上がる 第3期』12月13日（日）夜11時30分～放送の最終回",
-      "url": "https://news.nicovideo.jp/watch/nw20117538",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-11T18:15:22.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensei-kizoku"
       ],
       "isPR": false,
       "viaGoogle": false,
