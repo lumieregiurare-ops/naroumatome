@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T19:30:21.483Z",
+  "updatedAt": "2026-12-14T20:00:21.581Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 111,
+  "total": 113,
   "todayCount": 7,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 76
+      "count": 75
     },
     {
       "id": "comic",
@@ -37,12 +37,12 @@
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 18
+      "count": 19
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 12
+      "count": 14
     }
   ],
   "works": [
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 44
+      "count": 46
     },
     {
       "id": "kagejitsu",
@@ -224,7 +224,7 @@
       "id": "tenken",
       "title": "転生したら剣でした",
       "short": "転剣",
-      "count": 3
+      "count": 2
     },
     {
       "id": "rupunana",
@@ -328,10 +328,14 @@
     },
     {
       "name": "WEBザテレビジョン",
-      "count": 4
+      "count": 3
     },
     {
       "name": "アットエス",
+      "count": 3
+    },
+    {
+      "name": "オリコンニュース",
       "count": 3
     },
     {
@@ -351,15 +355,15 @@
       "count": 2
     },
     {
-      "name": "オリコンニュース",
-      "count": 2
-    },
-    {
       "name": "Dellows News",
       "count": 2
     },
     {
       "name": "PR TIMES",
+      "count": 2
+    },
+    {
+      "name": "ウォーカープラス",
       "count": 2
     },
     {
@@ -396,6 +400,10 @@
     },
     {
       "name": "サブカルウォーカー",
+      "count": 1
+    },
+    {
+      "name": "ABEMA TIMES",
       "count": 1
     },
     {
@@ -448,10 +456,6 @@
     },
     {
       "name": "電撃ホビーウェブ",
-      "count": 1
-    },
-    {
-      "name": "ウォーカープラス",
       "count": 1
     },
     {
@@ -748,6 +752,35 @@
       ]
     },
     {
+      "id": "6b13e2260f6f",
+      "title": "「ま まさか!？」「最高のコラボ」『葬送のフリーレン』が『薬屋のひとりごと』猫猫＆壬氏と写った「秘宝のフリーレン」に大反響",
+      "summary": "",
+      "url": "https://times.abema.tv/articles/-/10297241",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/1200w/img_8264937ccb15a0f7a0591c10808614ff274029.jpg",
+      "leadSource": "ABEMA TIMES",
+      "publishedAt": "2026-12-14T10:18:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "goods",
+        "other"
+      ],
+      "keywords": [
+        "薬屋",
+        "フリーレン",
+        "葬送"
+      ],
+      "articles": [
+        {
+          "title": "『葬送のフリーレン』作者が描く『薬屋のひとりごと』イラスト 日テレの河出奈都美アナ絶賛",
+          "url": "https://www.oricon.co.jp/news/2499292/photo/2/",
+          "source": "オリコンニュース",
+          "publishedAt": "2026-12-14T03:20:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "daea2b931feb",
       "title": "アニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』第11話「水着でダンジョン」のあらすじ＆先行カット解禁",
       "summary": "",
@@ -858,43 +891,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "091792fa2226",
-      "title": "Re:ゼロから始める異世界生活の金バッジ、12月18日発売",
-      "summary": "",
-      "url": "https://news.dellows.jp/1653189/",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1653189_1.jpg",
-      "leadSource": "Dellows News",
-      "publishedAt": "2026-12-14T01:00:02.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other",
-        "anime"
-      ],
-      "keywords": [
-        "バッジ",
-        "異世界生活"
-      ],
-      "articles": [
-        {
-          "title": "4th seasonが放送されたTVアニメ「Re:ゼロから始める異世界生活」が「金バッジ」に初登場。全10種をテンヨーが12月18日に発売",
-          "url": "https://animeanime.jp/release/prtimes/20261214/334088.html",
-          "source": "アニメ！アニメ！",
-          "publishedAt": "2026-12-14T01:00:00.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T19:00:22.130Z",
+    "previousAt": "2026-12-14T19:30:21.483Z",
     "previousCount": 111,
-    "newCount": 2
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T20:00:21.483Z",
+  "nextUpdateAt": "2026-12-14T20:30:21.581Z",
   "items": [
     {
       "id": "aa019850fadc",
@@ -914,7 +919,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "048856b88e3c",
@@ -1119,7 +1124,7 @@
       "source": "映画情報どっとこむ",
       "summary": "",
       "publishedAt": "2026-12-14T12:04:01.000Z",
-      "image": "https://eigajoho.com/wp-content/uploads/2026/12/春が灯り_MV薬屋のひとりごと.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -1424,6 +1429,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6b13e2260f6f",
+      "title": "「ま まさか!？」「最高のコラボ」『葬送のフリーレン』が『薬屋のひとりごと』猫猫＆壬氏と写った「秘宝のフリーレン」に大反響",
+      "url": "https://times.abema.tv/articles/-/10297241",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-14T10:18:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/1200w/img_8264937ccb15a0f7a0591c10808614ff274029.jpg",
+      "categories": [
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "3741bd8c0612",
@@ -1767,6 +1792,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "516eaabd2cab",
+      "title": "『葬送のフリーレン』作者が描く『薬屋のひとりごと』イラスト 日テレの河出奈都美アナ絶賛",
+      "url": "https://www.oricon.co.jp/news/2499292/photo/2/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T03:20:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "ced7344a720c",
@@ -2200,7 +2245,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "83e39d429716",
@@ -2335,26 +2380,6 @@
       ],
       "works": [
         "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "174af9975b49",
-      "title": "第11話 転生したら剣でしたII",
-      "url": "https://thetv.jp/program/0001064066/11/",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-13T06:09:19.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tenken"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -2672,6 +2697,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "c88ad84181c4",
+      "title": "【猫×異世界】猫は好きだがそんな異世界は嫌だ！猫と人間の立場が逆転した猫様至上の異世界に困惑【作者に聞いた】",
+      "url": "https://www.walkerplus.com/article/1285750/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-12T09:33:19.000Z",
+      "image": "https://news.walkerplus.com/article/1285750/15112802_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "51f77daf1060",
