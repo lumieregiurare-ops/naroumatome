@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T18:30:24.131Z",
+  "updatedAt": "2026-12-14T19:00:22.130Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 110,
-  "todayCount": 5,
+  "total": 111,
+  "todayCount": 6,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 75
+      "count": 76
     },
     {
       "id": "comic",
@@ -74,7 +74,7 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 44
+      "count": 45
     },
     {
       "id": "kagejitsu",
@@ -335,6 +335,10 @@
       "count": 3
     },
     {
+      "name": "ABEMA",
+      "count": 2
+    },
+    {
       "name": "映画.com",
       "count": 2
     },
@@ -356,10 +360,6 @@
     },
     {
       "name": "PR TIMES",
-      "count": 2
-    },
-    {
-      "name": "ウォーカープラス",
       "count": 2
     },
     {
@@ -443,15 +443,19 @@
       "count": 1
     },
     {
-      "name": "ABEMA",
-      "count": 1
-    },
-    {
       "name": "キャラグー",
       "count": 1
     },
     {
       "name": "電撃ホビーウェブ",
+      "count": 1
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 1
+    },
+    {
+      "name": "ニコニコ大百科",
       "count": 1
     },
     {
@@ -885,13 +889,31 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T18:00:23.560Z",
+    "previousAt": "2026-12-14T18:30:24.131Z",
     "previousCount": 110,
-    "newCount": 5
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T19:00:24.131Z",
+  "nextUpdateAt": "2026-12-14T19:30:22.130Z",
   "items": [
+    {
+      "id": "048856b88e3c",
+      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
+      "url": "https://abema.tv/now-on-air/isekai-anime-4",
+      "host": "abema.tv",
+      "source": "ABEMA",
+      "summary": "",
+      "publishedAt": "2026-12-14T16:12:31.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "d6c6de10bf63",
       "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念TVアニメ「薬屋のひとりごと」第1期＆第2期・全48話をアニマックスで一挙放送！",
@@ -910,7 +932,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5080f61eef25",
@@ -1147,7 +1169,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "809b76c45cf3",
@@ -1457,7 +1479,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e46bbc74fbae",
@@ -1551,7 +1573,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "25a3945b21d2",
@@ -2652,24 +2674,6 @@
       "isNew": false
     },
     {
-      "id": "c88ad84181c4",
-      "title": "【猫×異世界】猫は好きだがそんな異世界は嫌だ！猫と人間の立場が逆転した猫様至上の異世界に困惑【作者に聞いた】",
-      "url": "https://www.walkerplus.com/article/1285750/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-12T09:33:19.000Z",
-      "image": "https://news.walkerplus.com/article/1285750/15112802_615.jpg",
-      "categories": [
-        "other"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "51f77daf1060",
       "title": "「望まぬ不死の冒険者」TVアニメ第2期2027年4月より放送決定！ティザービジュアル公開！第1期振り返りPV・第2期先行カットも公開！TOKYO MX・ＢＳ日テレにて2027年1月より第1期再放送決定",
       "url": "https://prtimes.jp/main/html/rd/p/000000172.000084062.html",
@@ -2923,6 +2927,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "c2af9a08847e",
+      "title": "薬屋のひとりごととは (クスリヤノヒトリゴトとは) [単語記事]",
+      "url": "https://dic.nicovideo.jp/a/%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8",
+      "host": "dic.nicovideo.jp",
+      "source": "ニコニコ大百科",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:28:51.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "cdf97ca4cea3",
