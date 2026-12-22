@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-21T19:33:32.701Z",
+  "updatedAt": "2026-12-22T01:51:53.162Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 99,
-  "todayCount": 3,
+  "total": 101,
+  "todayCount": 16,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 61
+      "count": 59
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 11
+      "count": 9
     },
     {
       "id": "book",
@@ -27,22 +27,22 @@
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 8
+      "count": 7
     },
     {
       "id": "game",
       "label": "ゲーム",
-      "count": 3
+      "count": 2
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 14
+      "count": 15
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 16
+      "count": 22
     }
   ],
   "works": [
@@ -50,13 +50,13 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 8
+      "count": 6
     },
     {
       "id": "mushoku",
       "title": "無職転生 ～異世界行ったら本気だす～",
       "short": "無職転生",
-      "count": 6
+      "count": 7
     },
     {
       "id": "rezero",
@@ -74,13 +74,13 @@
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 38
+      "count": 42
     },
     {
       "id": "kagejitsu",
       "title": "陰の実力者になりたくて！",
       "short": "陰の実力者",
-      "count": 2
+      "count": 1
     },
     {
       "id": "tate",
@@ -164,7 +164,7 @@
       "id": "katainaka",
       "title": "片田舎のおっさん、剣聖になる",
       "short": "片田舎のおっさん",
-      "count": 3
+      "count": 1
     },
     {
       "id": "nozomanu",
@@ -296,55 +296,51 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 15
+      "count": 18
     },
     {
       "name": "ラノベニュースオンライン",
       "count": 9
     },
     {
-      "name": "WEBザテレビジョン",
-      "count": 7
+      "name": "山陽新聞",
+      "count": 9
     },
     {
       "name": "ニコニコニュース",
-      "count": 6
+      "count": 5
+    },
+    {
+      "name": "WEBザテレビジョン",
+      "count": 5
+    },
+    {
+      "name": "電撃オンライン",
+      "count": 4
     },
     {
       "name": "Howl.link",
-      "count": 5
-    },
-    {
-      "name": "アニメ！アニメ！",
-      "count": 5
-    },
-    {
-      "name": "山陽新聞",
-      "count": 5
+      "count": 4
     },
     {
       "name": "MANTAN WEB",
       "count": 4
     },
     {
+      "name": "アニメ！アニメ！",
+      "count": 3
+    },
+    {
       "name": "マイナビニュース",
-      "count": 4
+      "count": 3
     },
     {
       "name": "ナタリー",
       "count": 3
     },
     {
-      "name": "電撃オンライン",
-      "count": 3
-    },
-    {
       "name": "オリコンニュース",
       "count": 3
-    },
-    {
-      "name": "ｄメニューニュース",
-      "count": 2
     },
     {
       "name": "Infoseek",
@@ -359,11 +355,31 @@
       "count": 2
     },
     {
-      "name": "MOVIE WALKER PRESS",
+      "name": "ITmedia",
       "count": 1
     },
     {
       "name": "ABEMA",
+      "count": 1
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 1
+    },
+    {
+      "name": "インサイド",
+      "count": 1
+    },
+    {
+      "name": "アットエス",
+      "count": 1
+    },
+    {
+      "name": "MOVIE WALKER PRESS",
+      "count": 1
+    },
+    {
+      "name": "Dellows News",
       "count": 1
     },
     {
@@ -383,7 +399,7 @@
       "count": 1
     },
     {
-      "name": "ぴあエンタメ情報",
+      "name": "ライブドアニュース",
       "count": 1
     },
     {
@@ -391,19 +407,7 @@
       "count": 1
     },
     {
-      "name": "Dellows News",
-      "count": 1
-    },
-    {
-      "name": "ライブドアニュース",
-      "count": 1
-    },
-    {
-      "name": "AERA DIGITAL",
-      "count": 1
-    },
-    {
-      "name": "ウォーカープラス",
+      "name": "PR TIMES",
       "count": 1
     },
     {
@@ -412,6 +416,14 @@
     },
     {
       "name": "はてなブログ",
+      "count": 1
+    },
+    {
+      "name": "Ameba News [アメーバニュース]",
+      "count": 1
+    },
+    {
+      "name": "ｄメニューニュース",
       "count": 1
     },
     {
@@ -439,10 +451,6 @@
       "count": 1
     },
     {
-      "name": "AppMedia",
-      "count": 1
-    },
-    {
       "name": "uzurea.net",
       "count": 1
     }
@@ -456,8 +464,8 @@
       "image": "https://animeanime.jp/imgs/rss/970669.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-21T09:15:03.000Z",
-      "sourceCount": 7,
-      "articleCount": 11,
+      "sourceCount": 6,
+      "articleCount": 9,
       "categories": [
         "anime",
         "book"
@@ -483,17 +491,10 @@
           "isPR": false
         },
         {
-          "title": "『薬屋のひとりごと 亡妃の秘宝』入場者プレゼント第2弾が12月26日より配布決定 劇場版ガイド映像も解禁",
-          "url": "https://lp.p.pia.jp/article/news/530098/index.html?detail",
-          "source": "ぴあエンタメ情報",
-          "publishedAt": "2026-12-21T04:40:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版「薬屋のひとりごと」入プレ第2弾は小冊子3種、若晴・銀山・水蛇の前日譚を描く (映画ナタリー)",
-          "url": "https://news.yahoo.co.jp/articles/8f36907d2646e9a61fe061faf380422aa2f2b080/images/000",
+          "title": "『薬屋のひとりごと 亡妃の秘宝』入場者プレゼント第2弾が12月26日より配布決定 劇場版ガイド映像も解禁 (ぴあ)",
+          "url": "https://news.yahoo.co.jp/articles/4e3eb7241744960832ccf693907c590e60d099e2/images/000",
           "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-21T04:26:11.000Z",
+          "publishedAt": "2026-12-21T04:40:06.000Z",
           "isPR": false
         },
         {
@@ -523,40 +524,62 @@
           "source": "オリコンニュース",
           "publishedAt": "2026-12-21T03:00:00.000Z",
           "isPR": false
+        },
+        {
+          "title": "【動画】【薬屋のひとりごと 亡妃の秘宝】見上愛、“銀山”の反響に「恥ずかしい」 映画館での“観客のすすり泣き”も明かす 悠木碧、大塚剛央、伊瀬茉莉也が大ヒット御礼舞台あいさつに登場",
+          "url": "https://mantan-web.jp/movie/vL1neKoQiOg.html",
+          "source": "MANTAN WEB",
+          "publishedAt": "2026-12-19T13:09:17.000Z",
+          "isPR": false
         }
       ]
     },
     {
-      "id": "8cd281274217",
-      "title": "『薬屋のひとりごと』猫猫が父・羅漢に鎌を向ける？ 『ヤニすう』作者の応援イラストにファン歓喜（1/2 ページ）",
+      "id": "59ccb7939f45",
+      "title": "1位は馬閃と里樹妃の場面。『薬屋のひとりごと』第59話“宴”のコメント最多シーンTOP3が公開、ライオンに興奮する猫猫や壬氏の反応も",
       "summary": "",
-      "url": "https://magmix.jp/post/391357",
-      "image": "https://magmix.jp/wp-content/uploads/2027/12/261221_kusuriya_01.jpg",
-      "leadSource": "マグミクス",
-      "publishedAt": "2026-12-21T09:40:00.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
+      "url": "https://dengekionline.com/article/202612/98164",
+      "image": "https://cimg.kgl-systems.io/camion/files/98164/ogp_ptry.jpg?x=1280",
+      "leadSource": "電撃オンライン",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "sourceCount": 4,
+      "articleCount": 6,
       "categories": [
-        "other"
+        "anime",
+        "goods"
       ],
       "keywords": [
         "薬屋",
-        "イラスト",
-        "猫猫"
+        "猫猫",
+        "壬氏"
       ],
       "articles": [
         {
-          "title": "『薬屋のひとりごと』を『ヤニすう』作者・地主先生が描いたら…応援イラストに反響",
-          "url": "https://news.mynavi.jp/article/20261221-5580105/",
-          "source": "マイナビニュース",
-          "publishedAt": "2026-12-21T07:08:48.000Z",
+          "title": "アニメ「薬屋のひとりごと」より「猫猫」プライズフィギュア化！お花に座るオリジナルポーズ、狐の里で祭りに参加する姿の2種",
+          "url": "https://news.yahoo.co.jp/articles/800d7a4a713a546750e8f8e3ff2fb659970e6bf4",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-21T21:41:06.000Z",
           "isPR": false
         },
         {
-          "title": "＜薬屋のひとりごと＞応援イラストに橘オレコ氏が登場 美しい猫猫の姿に「さとこちゃんに薬作ってあげて」と反響",
-          "url": "https://news.yahoo.co.jp/articles/5d192ef4276e89766e6bc42ba0beea8b293aae89/images/000",
+          "title": "上司と部下であり共犯者、そして…？「薬屋のひとりごと」猫猫と壬氏の一言では言い表せない関係性に迫る(画像2/7)",
+          "url": "https://press.moviewalker.jp/news/article/1466821/image19531099/",
+          "source": "MOVIE WALKER PRESS",
+          "publishedAt": "2026-12-21T17:12:14.000Z",
+          "isPR": false
+        },
+        {
+          "title": "米津玄師、『薬屋のひとりごと』猫猫を描き下ろし 映画主題歌「春が灯り」ジャケット公開",
+          "url": "https://www.sanyonews.jp/article/2035948?rct",
+          "source": "山陽新聞",
+          "publishedAt": "2026-12-21T16:59:52.000Z",
+          "isPR": false
+        },
+        {
+          "title": "壬氏＆馬閃がキス!?腹筋崩壊級の“すれ違い会話”に「アンジャッシュみたい」と爆笑の嵐！アニメ『薬屋のひとりごと』第60話",
+          "url": "https://news.yahoo.co.jp/articles/69fbb38373c6fcbef6bfbf1eac6adbe215fd22d7",
           "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-21T04:40:33.000Z",
+          "publishedAt": "2026-12-21T08:39:15.000Z",
           "isPR": false
         },
         {
@@ -569,73 +592,50 @@
       ]
     },
     {
-      "id": "d311a6fd60bc",
-      "title": "「薬屋のひとりごと」猫猫や壬氏の描き起こしミニキャラが超キュート！ ハズレなしでグッズ当たるオンラインくじ第2弾",
-      "summary": "アニメ『薬屋のひとりごと』より、新規描き起こしのミニキャライラストを使用したオンラインくじ第2弾が登場。2026年12月24日12時より「くじ引き堂」にて販売され、ブランケットや巾着、アクリルスタンドなどの賞品が用意される。",
-      "url": "https://animeanime.jp/article/2026/12/21/105834.html",
-      "image": "https://animeanime.jp/imgs/rss/970679.png",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-21T17:12:14.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
+      "id": "893f9293c0c0",
+      "title": "『薬屋のひとりごと』アオアシ作者が描くイラストにネットざわつく「販売して欲しい」",
+      "summary": "",
+      "url": "https://www.sanyonews.jp/article/2040466?kw",
+      "image": "https://static.sanyonews.jp/image/article/size1/a/e/2/d/ae2d7e256ff92574a500a94dfa8ca67d_1.jpg",
+      "leadSource": "山陽新聞",
+      "publishedAt": "2026-12-21T20:29:30.000Z",
+      "sourceCount": 4,
+      "articleCount": 5,
       "categories": [
-        "other",
-        "goods"
+        "other"
       ],
       "keywords": [
         "薬屋",
-        "猫猫",
-        "壬氏"
+        "イラスト",
+        "作者"
       ],
       "articles": [
         {
-          "title": "上司と部下であり共犯者、そして…？「薬屋のひとりごと」猫猫と壬氏の一言では言い表せない関係性に迫る(画像2/7)",
-          "url": "https://press.moviewalker.jp/news/article/1466821/image19531099/",
-          "source": "MOVIE WALKER PRESS",
-          "publishedAt": "2026-12-21T17:12:14.000Z",
+          "title": "『葬送のフリーレン』作者が描いた『薬屋のひとりごと』猫猫にネット衝撃「すげぇ…」「魔法が使えそう」",
+          "url": "https://www.sanyonews.jp/photo/detail?article_id",
+          "source": "山陽新聞",
+          "publishedAt": "2026-12-21T11:30:26.000Z",
           "isPR": false
         },
         {
-          "title": "『薬屋のひとりごと』オンラインくじ第2弾! 猫猫や壬氏のミニキャラがかわいいブランケット、巾着など全21種",
-          "url": "https://news.mynavi.jp/article/20261221-5579537/",
+          "title": "『薬屋のひとりごと』猫猫が父・羅漢に鎌を向ける？ 『ヤニすう』作者の応援イラストにファン歓喜（1/2 ページ）",
+          "url": "https://magmix.jp/post/391357",
+          "source": "マグミクス",
+          "publishedAt": "2026-12-21T09:40:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『薬屋のひとりごと』を『ヤニすう』作者・地主先生が描いたら…応援イラストに反響",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wZFppY1hMR05JY1E4emtzNk4xWUt4NzNXTDlfTUF4MHNsMDdueW8xb1FZXzJtcE8yU0wxNkg5NFVIa3E5M3FQbW1Nc1NCUnA2ZzlGVDlLVkhSR1JY?oc=5",
           "source": "マイナビニュース",
-          "publishedAt": "2026-12-21T04:32:18.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "11c744c9c3a7",
-      "title": "今年最も売れた電子書籍はコミック『片田舎のおっさん、剣聖になる』9巻！ 今年の急上昇作品に『渡部",
-      "summary": "",
-      "url": "https://news.nicovideo.jp/watch/nw20156853?news_ref",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1767902_1.jpg",
-      "leadSource": "ニコニコニュース",
-      "publishedAt": "2026-12-21T06:21:22.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "comic",
-        "book"
-      ],
-      "keywords": [
-        "片田舎のおっさん",
-        "片田舎",
-        "剣聖"
-      ],
-      "articles": [
-        {
-          "title": "ブックリスタ年間ランキング2026、総合1位は『片田舎のおっさん、剣聖になる』9巻",
-          "url": "https://news.dellows.jp/1767902/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-21T02:00:02.000Z",
+          "publishedAt": "2026-12-21T07:08:48.000Z",
           "isPR": false
         },
         {
-          "title": "【画像】今年最も売れた電子書籍はコミック『片田舎のおっさん、剣聖になる』9巻！ 今年の急上昇作品に『渡部 秀デジタル写真集』『八つ墓村』が選出 1/6 - ライブドアニュース",
-          "url": "https://news.livedoor.com/pr_article/detail/33114206/image/58405627/",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-21T02:00:00.000Z",
+          "title": "＜薬屋のひとりごと＞応援イラストに橘オレコ氏が登場 美しい猫猫の姿に「さとこちゃんに薬作ってあげて」と反響",
+          "url": "https://news.yahoo.co.jp/articles/5d192ef4276e89766e6bc42ba0beea8b293aae89/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-21T04:40:33.000Z",
           "isPR": false
         }
       ]
@@ -644,8 +644,8 @@
       "id": "54930e62fc62",
       "title": "山下大輝、菱川花菜、照井春佳、下野紘が魅力を語る 2027年冬アニメ「転生エルフ」ABEMAで放送直前特番を無料放送",
       "summary": "",
-      "url": "https://thetv.jp/news/detail/1469873/",
-      "image": "https://thetv.jp/i/nw/1469873/19676486.jpg?w=1284",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSFhjX0tXWVo5ZWNQdG5oMDIwZy13bkoxWGFiSXFQTmZYal9XV2FwcmxodUVEMnJwS0p3RzV3Mk43SkgwNV9CNVZocXRhQQ?oc=5",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "leadSource": "WEBザテレビジョン",
       "publishedAt": "2026-12-20T03:30:00.000Z",
       "sourceCount": 3,
@@ -670,7 +670,35 @@
           "title": "2027年冬の新作異世界ファンタジー『転生エルフ』12月26日（土）夜8時よりABEMAで放送直前特番の無料放送決定！山下大輝、菱川花菜、照井春佳、下野紘がアニメの見どころを徹底解説！",
           "url": "https://news.infoseek.co.jp/article/prtimes_000004489_000064643/",
           "source": "Infoseek",
-          "publishedAt": "2026-12-19T01:15:21.000Z",
+          "publishedAt": "2026-12-19T07:10:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "8c8cdad352ca",
+      "title": "ABEMAで2027年冬アニメ『異世界転生騒動記』を地上波1週間先行配信",
+      "summary": "",
+      "url": "https://news.dellows.jp/1202770/",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1202770_1.jpg",
+      "leadSource": "Dellows News",
+      "publishedAt": "2026-12-21T14:36:18.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "abema",
+        "異世界転生騒動記",
+        "地上波"
+      ],
+      "articles": [
+        {
+          "title": "“貴族×武将×オタク”異色の組み合わせ異世界ファンタジー「異世界転生騒動記」ABEMAで地上波1週間先行・見放題独占配信決定",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TR1MzM2FIREpIdXdWSnBKczNORHdBOWlXbVBHWGFXYXNYYnFYWTFxLWl5Yl9fOEVDUHJiTWFjTm9nWmwzTmI5LWZsT0dZZnMtWDlVYzJJdGNGUQ?oc=5",
+          "source": "WEBザテレビジョン",
+          "publishedAt": "2026-12-21T14:19:15.000Z",
           "isPR": false
         }
       ]
@@ -705,29 +733,30 @@
       ]
     },
     {
-      "id": "90bdb98abb16",
-      "title": "壬氏＆馬閃がキス!?腹筋崩壊級の“すれ違い会話”に「アンジャッシュみたい」と爆笑の嵐！アニメ『薬屋のひとりごと』第60話",
-      "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/69fbb38373c6fcbef6bfbf1eac6adbe215fd22d7",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10299275-abemad-000-1-view.jpg?exp=10800",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-12-21T08:39:15.000Z",
+      "id": "d311a6fd60bc",
+      "title": "「薬屋のひとりごと」猫猫や壬氏の描き起こしミニキャラが超キュート！ ハズレなしでグッズ当たるオンラインくじ第2弾",
+      "summary": "アニメ『薬屋のひとりごと』より、新規描き起こしのミニキャライラストを使用したオンラインくじ第2弾が登場。2026年12月24日12時より「くじ引き堂」にて販売され、ブランケットや巾着、アクリルスタンドなどの賞品が用意される。",
+      "url": "https://animeanime.jp/article/2026/12/21/105834.html",
+      "image": "https://animeanime.jp/imgs/rss/970679.png",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-21T08:45:03.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
+        "goods",
         "anime"
       ],
       "keywords": [
         "薬屋",
-        "アンジャッシュ",
-        "壬氏"
+        "ミニキャラ",
+        "オンライン"
       ],
       "articles": [
         {
-          "title": "『薬屋のひとりごと』第60話SNSの反応、壬氏と馬閃の\"勘違いコント\"に反響続々「会話が完全にアンジャッシュ」",
-          "url": "https://news.mynavi.jp/article/20261221-5579165/",
+          "title": "『薬屋のひとりごと』オンラインくじ第2弾! 猫猫や壬氏のミニキャラがかわいいブランケット、巾着など全21種",
+          "url": "https://news.mynavi.jp/article/20261221-5579537/",
           "source": "マイナビニュース",
-          "publishedAt": "2026-12-21T03:04:57.000Z",
+          "publishedAt": "2026-12-21T04:32:18.000Z",
           "isPR": false
         }
       ]
@@ -736,8 +765,8 @@
       "id": "8ffcf78b7aa8",
       "title": "＜薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開",
       "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/7aefd1636d137a492110cffea7413e68334e9c8f",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-01470254-the_tv-000-2-view.jpg?exp=10800",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQWdjU0ltZXY4UzFNX19vbmNJZzRoeGNnQW81ZjA3VEZ0X1VfSTc1bGZzVC1kNXFLOU5IcWZELUI0ZHhZOFJGN0FpcUtQSjEyOU5xQ0lYTWwwdWhab1FGU3RVUmh3VEhhSGRKNkxNWEVNTWtmbC1FZ0JtY2hReDQ?oc=5",
+      "image": "https://thetv.jp/i/nw/1470254/19701760.jpg?w=1284",
       "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-21T05:49:12.000Z",
       "sourceCount": 2,
@@ -752,8 +781,8 @@
       ],
       "articles": [
         {
-          "title": "薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開",
-          "url": "https://thetv.jp/news/detail/1470254/",
+          "title": "薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開 (関連動画)",
+          "url": "https://thetv.jp/news/detail/1470254/embed/video/",
           "source": "WEBザテレビジョン",
           "publishedAt": "2026-12-21T05:49:00.000Z",
           "isPR": false
@@ -789,13 +818,42 @@
       ]
     },
     {
-      "id": "a0465d7a6b76",
-      "title": "『転生魔女は滅びを告げる』2027年テレビアニメ化 制作はアトリエププリエ",
+      "id": "a12a0ba02fec",
+      "title": "『薬屋のひとりごと』悠木碧、猫猫ぽい衣装でイベント登場 “劇場版”は「絶対に面白い」",
       "summary": "",
-      "url": "https://www.sanyonews.jp/article/2036730",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/4/b/8/74b87d85c0085e69e52d34d80878c9ba_1.jpg",
+      "url": "https://www.sanyonews.jp/article/2037178?rct",
+      "image": "https://static.sanyonews.jp/image/article/size1/b/5/b/b/b5bbcdad1df608937df8fcaa448f1947_1.jpg",
       "leadSource": "山陽新聞",
-      "publishedAt": "2026-12-20T20:08:22.000Z",
+      "publishedAt": "2026-12-21T03:07:09.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "keywords": [
+        "薬屋",
+        "猫猫",
+        "劇場版"
+      ],
+      "articles": [
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：花、色、音の緻密な表現 猫猫と壬氏の関係は？ 長沼範裕監督インタビュー",
+          "url": "https://mantan-web.jp/article/20261218dog00m200027000a.html",
+          "source": "MANTAN WEB",
+          "publishedAt": "2026-12-19T22:01:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "452a1b46796f",
+      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化ティザービジュアル、メインスタッフ発表",
+      "summary": "",
+      "url": "https://news.ameba.jp/entry/20261220-26907165",
+      "image": "https://image.ext-news.ameba.jp/163ed81b/NDNjMmIxNDMtMWMxZS00N2EzLWJjNjgtNjAyZTlhYWM5ZTAw",
+      "leadSource": "Ameba News [アメーバニュース]",
+      "publishedAt": "2026-12-20T13:44:55.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
@@ -803,9 +861,8 @@
         "comic"
       ],
       "keywords": [
-        "アトリエププリエ",
-        "転生魔女",
-        "制作"
+        "ティザービジュアル",
+        "転生魔女"
       ],
       "articles": [
         {
@@ -845,44 +902,267 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "d9f85e2754c5",
-      "title": "『薬屋のひとりごと』『呪術廻戦』『リゼロ』など350作品以上がABEMAで年末年始に無料放送。大晦日からは『金田一少年の事件簿』の全話年越し無料一挙放送も実施",
-      "summary": "",
-      "url": "https://www.famitsu.com/article/202612/98045",
-      "image": "https://cimg.kgl-systems.io/camion/files/98045/thumbnail_UGwM.jpg?x=1280",
-      "leadSource": "ファミ通",
-      "publishedAt": "2026-12-20T07:10:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "薬屋",
-        "abema",
-        "呪術廻戦"
-      ],
-      "articles": [
-        {
-          "title": "ABEMA「年末年始 アニメ無料大放出祭」開催「薬屋のひとりごと」「呪術廻戦」「Re:ゼロ」など350作以上を無料一挙放送",
-          "url": "https://thetv.jp/news/detail/1469861/19674597/",
-          "source": "WEBザテレビジョン",
-          "publishedAt": "2026-12-20T03:16:58.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-21T09:47:07.707Z",
-    "previousCount": 96,
-    "newCount": 22
+    "previousAt": "2026-12-21T19:33:32.701Z",
+    "previousCount": 99,
+    "newCount": 16
   },
   "updateGapMin": 236,
-  "nextUpdateAt": "2026-12-21T23:29:32.701Z",
+  "nextUpdateAt": "2026-12-22T05:47:53.162Z",
   "items": [
+    {
+      "id": "7090759a52ae",
+      "title": "【ワークマン】2500円の「薬屋のひとりごと」ウォレットショルダー」 お薬手帳やペットボトルを収納可能 - ITmedia Mobile",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news057.html",
+      "host": "itmedia.co.jp",
+      "source": "ITmedia",
+      "summary": "",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/l_asa_100item_01.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "65b86cc18fad",
+      "title": "悪役令嬢なのに真面目すぎ!?",
+      "url": "https://news.nicovideo.jp/watch/nw20160101?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-22T00:51:17.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "6694f20e5b3b",
+      "title": "第2回GAウェブ小説コンテストの中間選考結果が発表",
+      "url": "https://ln-news.com/articles/127528",
+      "host": "ln-news.com",
+      "source": "ラノベニュースオンライン",
+      "summary": "",
+      "publishedAt": "2026-12-22T00:30:00.000Z",
+      "image": "https://assets.ln-news.com/images/medias/5e63fa60bd244f338584f60b0e796ae1.jpg",
+      "categories": [
+        "web",
+        "book"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "048856b88e3c",
+      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
+      "url": "https://abema.tv/now-on-air/isekai-anime-4",
+      "host": "abema.tv",
+      "source": "ABEMA",
+      "summary": "",
+      "publishedAt": "2026-12-22T00:04:31.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "6489cbf336e8",
+      "title": "【都市伝説】足のあいだから逆さまに覗くと異世界が見える!? 試した少年たちが見た予想外の結末にゾクリ…【作者に聞く】",
+      "url": "https://www.walkerplus.com/article/1464828/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-21T23:33:09.000Z",
+      "image": "https://news.walkerplus.com/article/1464828/19447378_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "a0465d7a6b76",
+      "title": "『転生魔女は滅びを告げる』2027年テレビアニメ化 制作はアトリエププリエ",
+      "url": "https://www.sanyonews.jp/article/2036730",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-21T22:25:26.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/7/4/b/8/74b87d85c0085e69e52d34d80878c9ba_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "c0f9d3d928f0",
+      "title": "【コスプレ】「無職転生」「風の谷のナウシカ」など人気キャラが台湾に集結！美しい表情とスタイル抜群なアジアンビューティー7選【写真26枚】",
+      "url": "https://www.inside-games.jp/article/2026/12/22/193122.html",
+      "host": "inside-games.jp",
+      "source": "インサイド",
+      "summary": "",
+      "publishedAt": "2026-12-21T22:00:04.000Z",
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1823060.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "mushoku"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "59ccb7939f45",
+      "title": "1位は馬閃と里樹妃の場面。『薬屋のひとりごと』第59話“宴”のコメント最多シーンTOP3が公開、ライオンに興奮する猫猫や壬氏の反応も",
+      "url": "https://dengekionline.com/article/202612/98164",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/98164/ogp_ptry.jpg?x=1280",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "caf83377ce93",
+      "title": "アニメ「薬屋のひとりごと」より「猫猫」プライズフィギュア化！お花に座るオリジナルポーズ、狐の里で祭りに参加する姿の2種",
+      "url": "https://news.yahoo.co.jp/articles/800d7a4a713a546750e8f8e3ff2fb659970e6bf4",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-21T21:41:06.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000003-isd-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c51d42203592",
+      "title": "【第3期13話】無職転生Ⅲ ～異世界行ったら本気だす～ 13話 日記",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rUDdRNjdxclRrNXJ2UEFhM3ZZVHNQLVVoMDg2QjBrTVVhOVc1VFdHR1dnMG5CQk1mZ3dodVFfS2FVUkdRYkZDSnZ2UFBITjNSRWViSlA5Yk5MMk1rUFpON1R4ZlktbFFjQVd0bXZ3Q1JIaU0?oc=5",
+      "host": "at-s.com",
+      "source": "アットエス",
+      "summary": "",
+      "publishedAt": "2026-12-21T21:35:30.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "mushoku"
+      ],
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "44927955816e",
+      "title": "「かくりよの宿飯」の友麻碧氏による小説「メイデーア転生物語」アニメ化が決定",
+      "url": "https://news.infoseek.co.jp/article/eigacom_20261222001/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/eigacom/eigacom_20261222001_0.jpg",
+      "categories": [
+        "anime",
+        "book"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "893f9293c0c0",
+      "title": "『薬屋のひとりごと』アオアシ作者が描くイラストにネットざわつく「販売して欲しい」",
+      "url": "https://www.sanyonews.jp/article/2040466?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-21T20:29:30.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/a/e/2/d/ae2d7e256ff92574a500a94dfa8ca67d_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "627bbd50c85f",
+      "title": "『薬屋のひとりごと』第3期、核心に迫るアニメMV公開 ヨルシカによるOP曲をフル尺使用",
+      "url": "https://www.sanyonews.jp/article/2032676?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-21T18:38:27.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/7/a/8/67a870ec331f5a8c6deb909d894473a1_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "14578b2409c1",
       "title": "第12話 転生ゴブリンだけど質問ある？",
@@ -909,9 +1189,29 @@
       "source": "MOVIE WALKER PRESS",
       "summary": "",
       "publishedAt": "2026-12-21T17:12:14.000Z",
-      "image": "",
+      "image": "https://press.moviewalker.jp/api/resizeimage/news/article/1466821/19531099?w=615",
       "categories": [
         "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "e28cf24e2b84",
+      "title": "米津玄師、『薬屋のひとりごと』猫猫を描き下ろし 映画主題歌「春が灯り」ジャケット公開",
+      "url": "https://www.sanyonews.jp/article/2035948?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-21T16:59:52.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/f/c/9/c/fc9cbaad62e67467f1f97363fdb8f7c2_1.jpg",
+      "categories": [
+        "anime"
       ],
       "works": [
         "kusuriya"
@@ -922,14 +1222,14 @@
       "isNew": true
     },
     {
-      "id": "048856b88e3c",
-      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
-      "url": "https://abema.tv/now-on-air/isekai-anime-4",
-      "host": "abema.tv",
-      "source": "ABEMA",
+      "id": "8c8cdad352ca",
+      "title": "ABEMAで2027年冬アニメ『異世界転生騒動記』を地上波1週間先行配信",
+      "url": "https://news.dellows.jp/1202770/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
       "summary": "",
-      "publishedAt": "2026-12-21T15:00:24.000Z",
-      "image": "",
+      "publishedAt": "2026-12-21T14:36:18.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1202770_1.jpg",
       "categories": [
         "anime"
       ],
@@ -942,41 +1242,20 @@
     {
       "id": "549df7908e09",
       "title": "“貴族×武将×オタク”異色の組み合わせ異世界ファンタジー「異世界転生騒動記」ABEMAで地上波1週間先行・見放題独占配信決定",
-      "url": "https://thetv.jp/news/detail/1459675/19253123/",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TR1MzM2FIREpIdXdWSnBKczNORHdBOWlXbVBHWGFXYXNYYnFYWTFxLWl5Yl9fOEVDUHJiTWFjTm9nWmwzTmI5LWZsT0dZZnMtWDlVYzJJdGNGUQ?oc=5",
       "host": "thetv.jp",
       "source": "WEBザテレビジョン",
       "summary": "",
       "publishedAt": "2026-12-21T14:19:15.000Z",
-      "image": "https://thetv.jp/i/nw/1459675/19253123.jpg?w=1284",
+      "image": "",
       "categories": [
         "anime"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a0e84e910123",
-      "title": "台湾・智宝がアニメ事業を拡大！「薬屋のひとりごと」など大型イベント開催へ―台湾メディア",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjYzbHhsR2l2ZHktM25DS2tPczk5R0RiQlJTSW82bGJ1UlhUMmhXMHU4NE5sUk1mTGNGa3cxcEpRTWtiSmpNYW5yM1FIM3ZEdWpxR3g5Q0RhWnJvbnM4TTJvVkw0eGlEdnZPelF5SXpyMXlHaVhuWkU0aWFBOWNVY2V0QzM5NHA0eTdz0gGQAUFVX3lxTE9RVGNLT3RZNERkWXZqYUNiY21MUmFDV2ljNXhEUk1HSHJoU1lFT09qaklYZGdBdjljcFI4bXpld1NGWmdVTU5tRDVsODI3VkxkZXRmSHJScDRIeFRaNFRlWFo1TDl6OFNfTWFNZmRtY3dFQlhjbU9yekd0VTM3QkgwWFYtLWtFRVZ2RmM3UG9LZw?oc=5",
-      "host": "topics.smt.docomo.ne.jp",
-      "source": "ｄメニューニュース",
-      "summary": "",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime",
-        "goods"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
       "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0102dbdc132d",
@@ -998,6 +1277,26 @@
       "isNew": false
     },
     {
+      "id": "d1413a2ffcfc",
+      "title": "『葬送のフリーレン』作者が描いた『薬屋のひとりごと』猫猫にネット衝撃「すげぇ…」「魔法が使えそう」",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-21T11:30:26.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "3bf5b3ba7bca",
       "title": "劇場版『薬屋のひとりごと』栗山アナがアフレコに初挑戦 壬氏様への黄色い声も…《長崎》 (長崎国際テレビ)",
       "url": "https://news.yahoo.co.jp/articles/3226b939008f6f56d2cdc1cad54419b22344d463/images/009",
@@ -1015,7 +1314,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8cd281274217",
@@ -1025,7 +1324,7 @@
       "source": "マグミクス",
       "summary": "",
       "publishedAt": "2026-12-21T09:40:00.000Z",
-      "image": "https://magmix.jp/wp-content/uploads/2027/12/261221_kusuriya_01.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1035,7 +1334,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f7fa21691c85",
@@ -1094,7 +1393,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "32b28a038008",
@@ -1114,7 +1413,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d311a6fd60bc",
@@ -1178,33 +1477,14 @@
       "isNew": false
     },
     {
-      "id": "c6fb557e7904",
-      "title": "【本日予約開始】累計部数180万部突破『バッドエンド目前のヒロインに転生した私、今世では恋愛するつもりがチートな兄が離してくれません!?』ファンブック、コミックス最新巻、新グッズが同時発売決定！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000000256_000174060/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-21T07:45:36.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "categories": [
-        "comic",
-        "goods"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "b2ed0adf06f8",
       "title": "『薬屋のひとりごと』を『ヤニすう』作者・地主先生が描いたら…応援イラストに反響",
-      "url": "https://news.mynavi.jp/article/20261221-5580105/",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wZFppY1hMR05JY1E4emtzNk4xWUt4NzNXTDlfTUF4MHNsMDdueW8xb1FZXzJtcE8yU0wxNkg5NFVIa3E5M3FQbW1Nc1NCUnA2ZzlGVDlLVkhSR1JY?oc=5",
       "host": "news.mynavi.jp",
       "source": "マイナビニュース",
       "summary": "",
       "publishedAt": "2026-12-21T07:08:48.000Z",
-      "image": "https://news.mynavi.jp/article/20261221-5580105/ogp_images/ogp.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1212,7 +1492,7 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1224,7 +1504,7 @@
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-21T07:04:58.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000265-spnannex-000-8-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000265-spnannex-000-12-view.jpg?exp=10800",
       "categories": [
         "goods"
       ],
@@ -1239,7 +1519,7 @@
     {
       "id": "2d7d465ae8f8",
       "title": "「ニセコイ」の古味直志が異世界バディコメディ読切でジャンプに登場",
-      "url": "https://natalie.mu/comic/news/703994",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkQW4yNm5HcnBQZGgyZ0xJOGFLZEJzWGJ6aURJWHdteGJGQzBURHFjVzBGcUhMX2ZNSjN4b0VOdWtJMFhHTWlFTkZ3RXI?oc=5",
       "host": "natalie.mu",
       "source": "ナタリー",
       "summary": "",
@@ -1250,7 +1530,7 @@
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1272,24 +1552,22 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "11c744c9c3a7",
-      "title": "今年最も売れた電子書籍はコミック『片田舎のおっさん、剣聖になる』9巻！ 今年の急上昇作品に『渡部",
-      "url": "https://news.nicovideo.jp/watch/nw20156853?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "id": "c6fb557e7904",
+      "title": "【本日予約開始】累計部数180万部突破『バッドエンド目前のヒロインに転生した私、今世では恋愛するつもりがチートな兄が離してくれません!?』ファンブック、コミックス最新巻、新グッズが同時発売決定！",
+      "url": "https://news.livedoor.com/pr_article/detail/33116429/?from_page",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
       "summary": "",
-      "publishedAt": "2026-12-21T06:21:22.000Z",
-      "image": "",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/5/c/5c658_1863_5191a837_d04a5d75.jpg",
       "categories": [
         "comic",
-        "book"
+        "goods"
       ],
-      "works": [
-        "katainaka"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1298,12 +1576,12 @@
     {
       "id": "8ffcf78b7aa8",
       "title": "＜薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開",
-      "url": "https://news.yahoo.co.jp/articles/7aefd1636d137a492110cffea7413e68334e9c8f",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQWdjU0ltZXY4UzFNX19vbmNJZzRoeGNnQW81ZjA3VEZ0X1VfSTc1bGZzVC1kNXFLOU5IcWZELUI0ZHhZOFJGN0FpcUtQSjEyOU5xQ0lYTWwwdWhab1FGU3RVUmh3VEhhSGRKNkxNWEVNTWtmbC1FZ0JtY2hReDQ?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-21T05:49:12.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-01470254-the_tv-000-2-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -1311,14 +1589,14 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "438f9ba37307",
-      "title": "薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開",
-      "url": "https://thetv.jp/news/detail/1470254/",
+      "title": "薬屋のひとりごと＞第3期第2クールが2027年4月2日(金)放送開始 猫猫と白娘々が対峙する最新15秒PV公開 (関連動画)",
+      "url": "https://thetv.jp/news/detail/1470254/embed/video/",
       "host": "thetv.jp",
       "source": "WEBザテレビジョン",
       "summary": "",
@@ -1333,7 +1611,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2f298027286",
@@ -1436,17 +1714,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0028032ca6d5",
-      "title": "『薬屋のひとりごと 亡妃の秘宝』入場者プレゼント第2弾が12月26日より配布決定 劇場版ガイド映像も解禁",
-      "url": "https://lp.p.pia.jp/article/news/530098/index.html?detail",
-      "host": "lp.p.pia.jp",
-      "source": "ぴあエンタメ情報",
+      "title": "『薬屋のひとりごと 亡妃の秘宝』入場者プレゼント第2弾が12月26日より配布決定 劇場版ガイド映像も解禁 (ぴあ)",
+      "url": "https://news.yahoo.co.jp/articles/4e3eb7241744960832ccf693907c590e60d099e2/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-21T04:40:00.000Z",
-      "image": "https://lp.p.pia.jp/shared/materials/5e9a6051-3c5e-4b67-bc67-809b6128c12e/origin.jpg",
+      "publishedAt": "2026-12-21T04:40:06.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ44SyZ6A4c5Iph_SSZB0FX598GzlF1IiPRb-BTtAYldDzIzhXDjshEWN7HUniQE8QxFgSmekU3GGHDqbB6I-DLU2ww4voObxTm2ZoX_q9gRO836nDsFBv4eWMqZEGplZfxg==",
       "categories": [
         "anime"
       ],
@@ -1457,26 +1735,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "17ef524a5968",
-      "title": "新作秋アニメ＜陰の実力者になりたくて！ 2nd season＞ノンクレジットED「Polaris in the Night」ラムダVer.公開",
-      "url": "https://thetv.jp/news/detail/1161717/landing/?utm_source",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-21T04:39:39.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kagejitsu"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "14184db54f6c",
@@ -1499,20 +1757,18 @@
       "isNew": false
     },
     {
-      "id": "571207fce013",
-      "title": "劇場版「薬屋のひとりごと」入プレ第2弾は小冊子3種、若晴・銀山・水蛇の前日譚を描く (映画ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/8f36907d2646e9a61fe061faf380422aa2f2b080/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "8f70f8ab47f8",
+      "title": "痛快復讐異世界ファンタジー！『俺が育てた最強キャラに転生したので、歯向かうヤツはすべてぶん殴って生きる事にしました。』",
+      "url": "https://news.nicovideo.jp/watch/nw20156389",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-21T04:26:11.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ44RVKTeWoSmWb2zLhmWm9h286ha1Cq0QpqYD6MZX27PnL0-e3Kdyuq1zZcN4WaFt7apYAvY_-g1S6Hm1g3vyu5p_LYFbe_olRpw2UpyDhoZ5",
+      "publishedAt": "2026-12-21T04:30:26.000Z",
+      "image": "",
       "categories": [
-        "anime"
+        "other"
       ],
-      "works": [
-        "kusuriya"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1620,16 +1876,17 @@
       "isNew": false
     },
     {
-      "id": "93a77727ddb8",
-      "title": "『薬屋のひとりごと』第60話SNSの反応、壬氏と馬閃の\"勘違いコント\"に反響続々「会話が完全にアンジャッシュ」",
-      "url": "https://news.mynavi.jp/article/20261221-5579165/",
-      "host": "news.mynavi.jp",
-      "source": "マイナビニュース",
+      "id": "a12a0ba02fec",
+      "title": "『薬屋のひとりごと』悠木碧、猫猫ぽい衣装でイベント登場 “劇場版”は「絶対に面白い」",
+      "url": "https://www.sanyonews.jp/article/2037178?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-21T03:04:57.000Z",
-      "image": "https://news.mynavi.jp/article/20261221-5579165/ogp_images/ogp.jpg",
+      "publishedAt": "2026-12-21T03:07:09.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/b/5/b/b/b5bbcdad1df608937df8fcaa448f1947_1.jpg",
       "categories": [
-        "anime"
+        "anime",
+        "goods"
       ],
       "works": [
         "kusuriya"
@@ -1637,7 +1894,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "81c05be1ac46",
@@ -1682,7 +1939,7 @@
     {
       "id": "38af35c120d0",
       "title": "【インタビュー】強気な自分に憧れて「悪役令嬢モノ」に夢中！ スピラ・スピカ・幹葉が語る、心をカラフルにする読書時間",
-      "url": "https://news.nicovideo.jp/watch/nw20155868?news_ref",
+      "url": "https://news.nicovideo.jp/watch/nw20155868",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -1698,35 +1955,14 @@
       "isNew": false
     },
     {
-      "id": "210b501e2438",
-      "title": "ブックリスタ年間ランキング2026、総合1位は『片田舎のおっさん、剣聖になる』9巻",
-      "url": "https://news.dellows.jp/1767902/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "11c744c9c3a7",
+      "title": "今年最も売れた電子書籍はコミック『片田舎のおっさん、剣聖になる』9巻！ 今年の急上昇作品に『渡部 秀デジタル写真集』『八つ墓村』が選出",
+      "url": "https://prtimes.com/main/html/rd/p/000000614.000006388.html",
+      "host": "prtimes.com",
+      "source": "PR TIMES",
       "summary": "",
       "publishedAt": "2026-12-21T02:00:02.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1767902_1.jpg",
-      "categories": [
-        "book",
-        "web"
-      ],
-      "works": [
-        "katainaka"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "2e55340a1477",
-      "title": "【画像】今年最も売れた電子書籍はコミック『片田舎のおっさん、剣聖になる』9巻！ 今年の急上昇作品に『渡部 秀デジタル写真集』『八つ墓村』が選出 1/6 - ライブドアニュース",
-      "url": "https://news.livedoor.com/pr_article/detail/33114206/image/58405627/",
-      "host": "news.livedoor.com",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "image": "https://image.news.livedoor.com/newsimage/stf/0/7/076d6_1863_fc8865eb_713e5786.jpg",
+      "image": "https://prcdn.freetls.fastly.net/release_image/6388/614/6388-614-2dacfe2ce2adf9fd25b959b503b5378b-352x500.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
         "comic",
         "book"
@@ -1734,10 +1970,10 @@
       "works": [
         "katainaka"
       ],
-      "isPR": false,
+      "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f0f04cb94e4d",
@@ -1760,63 +1996,6 @@
       "isNew": false
     },
     {
-      "id": "544b40d5c4de",
-      "title": "米津にミセス、アイナに幾田りら…「薬屋のひとりごと」は音楽もスゴかった！ プロデューサーが明かす劇場版の見どころ",
-      "url": "https://dot.asahi.com/articles/-/300366?page",
-      "host": "dot.asahi.com",
-      "source": "AERA DIGITAL",
-      "summary": "",
-      "publishedAt": "2026-12-21T01:30:00.000Z",
-      "image": "https://aeradot.ismcdn.jp/mwimgs/6/8/1200xm/img_68937ba54409bde7cfcd8af2ce8f0a571679854.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8f70f8ab47f8",
-      "title": "痛快復讐異世界ファンタジー！『俺が育てた最強キャラに転生したので、歯向かうヤツはすべてぶん殴って生きる事にしました。』が「ピッコマ BEST OF 2026」マンガ部門 新作ランキングで第1位を獲得！",
-      "url": "https://animeanime.jp/release/prtimes/20261221/336168.html",
-      "host": "animeanime.jp",
-      "source": "アニメ！アニメ！",
-      "summary": "",
-      "publishedAt": "2026-12-21T01:00:45.000Z",
-      "image": "https://animeanime.jp/release/imgs/list/587046.jpg",
-      "categories": [
-        "comic",
-        "web"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6489cbf336e8",
-      "title": "【都市伝説】足のあいだから逆さまに覗くと異世界が見える!? 試した少年たちが見た予想外の結末にゾクリ…【作者に聞く】",
-      "url": "https://www.walkerplus.com/article/1464828/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-20T23:29:00.000Z",
-      "image": "https://news.walkerplus.com/article/1464828/19447378_615.jpg",
-      "categories": [
-        "other"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "db5a7fa98e7e",
       "title": "【Kindleセール】99円〜・2,700冊以上「KADOKAWA Kindle本フェア」無職転生・まったく最近の探偵ときたら・涼宮ハルヒの劇場・ふしぎの国のバード・リビルドワールド・Unnamed Memory・ウスズミの果てなど（12…",
       "url": "https://netaful.jp/kindle-sale/0220033.html",
@@ -1834,7 +2013,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a43335b77a82",
@@ -1893,24 +2072,6 @@
       "isNew": false
     },
     {
-      "id": "a0465d7a6b76",
-      "title": "『転生魔女は滅びを告げる』2027年テレビアニメ化 制作はアトリエププリエ",
-      "url": "https://www.sanyonews.jp/article/2036730",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-20T20:08:22.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/4/b/8/74b87d85c0085e69e52d34d80878c9ba_1.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "932f88c2bab4",
       "title": "転生貴族の異世界冒険録2期はある？放送時期とアニメ1期の続き",
       "url": "https://anisaki.hatenadiary.com/entry/tensei-kizoku-season2",
@@ -1946,7 +2107,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "66fd54bec4de",
@@ -1968,13 +2129,13 @@
     },
     {
       "id": "452a1b46796f",
-      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表",
-      "url": "https://news.nicovideo.jp/watch/nw20154037",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化ティザービジュアル、メインスタッフ発表",
+      "url": "https://news.ameba.jp/entry/20261220-26907165",
+      "host": "news.ameba.jp",
+      "source": "Ameba News [アメーバニュース]",
       "summary": "",
-      "publishedAt": "2026-12-20T11:15:10.000Z",
-      "image": "",
+      "publishedAt": "2026-12-20T13:44:55.000Z",
+      "image": "https://image.ext-news.ameba.jp/163ed81b/NDNjMmIxNDMtMWMxZS00N2EzLWJjNjgtNjAyZTlhYWM5ZTAw",
       "categories": [
         "anime"
       ],
@@ -1987,12 +2148,12 @@
     {
       "id": "82a0a6b45e70",
       "title": "アニメ1週間：「装甲騎兵ボトムズ」新作 興収4.7億円突破 「薬屋のひとりごと」テレビアニメ第3期の第2クールは2027年4月2日スタート",
-      "url": "https://mantan-web.jp/article/20261219dog00m200028000a.html",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93M1g1TE9FQ05qaHM4RU8yUnNicmVRakMtOUZKaFphcC1VV3JubkZPanJ5aHhsd0hLOHZrZE5Dc2RSXzdxZWdpTDZHQWF6Ry1qa0RQQTVENjVxUHI1WXJ1XzdqVGp6c21JQ2hV?oc=5",
       "host": "mantan-web.jp",
       "source": "MANTAN WEB",
       "summary": "",
       "publishedAt": "2026-12-20T10:01:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/19/20261219dog00m200028000a/001.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
@@ -2000,9 +2161,9 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0818f179e726",
@@ -2067,7 +2228,7 @@
     {
       "id": "771ab3b70567",
       "title": "「必殺令嬢リーゼ ～転生した最強の殺し屋は、闇を纏う悪役令嬢となる～」試し読み [画像ギャラリー 9/9]",
-      "url": "https://natalie.mu/comic/gallery/news/703586/3052257",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XWnNwUW54c0ZaaVdKY0N5S3dWa25KNGY0NW1BWDhsbVdHYTBlRVpuT3otemNkMkhNdjJRbkVSRGdZQUhBVWllcnJNdUdNYVBsTG1aQ3hTcnl6UDFsSUJKZTFn?oc=5",
       "host": "natalie.mu",
       "source": "ナタリー",
       "summary": "",
@@ -2078,7 +2239,7 @@
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2103,30 +2264,30 @@
     {
       "id": "54930e62fc62",
       "title": "山下大輝、菱川花菜、照井春佳、下野紘が魅力を語る 2027年冬アニメ「転生エルフ」ABEMAで放送直前特番を無料放送",
-      "url": "https://thetv.jp/news/detail/1469873/",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSFhjX0tXWVo5ZWNQdG5oMDIwZy13bkoxWGFiSXFQTmZYal9XV2FwcmxodUVEMnJwS0p3RzV3Mk43SkgwNV9CNVZocXRhQQ?oc=5",
       "host": "thetv.jp",
       "source": "WEBザテレビジョン",
       "summary": "",
       "publishedAt": "2026-12-20T03:30:00.000Z",
-      "image": "https://thetv.jp/i/nw/1469873/19676486.jpg?w=1284",
+      "image": "",
       "categories": [
         "anime"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "110260099e85",
       "title": "ABEMA「年末年始 アニメ無料大放出祭」開催「薬屋のひとりごと」「呪術廻戦」「Re:ゼロ」など350作以上を無料一挙放送",
-      "url": "https://thetv.jp/news/detail/1469861/19674597/",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
+      "url": "https://news.yahoo.co.jp/articles/9e04d5c65a3dd45759f081d75bba40ab1825d556",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-20T03:16:58.000Z",
-      "image": "https://thetv.jp/i/nw/1469861/19674597.jpg?w=1284",
+      "publishedAt": "2026-12-20T03:00:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01469861-the_tv-000-1-view.jpg?exp=10800",
       "categories": [
         "anime"
       ],
@@ -2253,7 +2414,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "66518a345530",
@@ -2274,6 +2435,26 @@
       "isNew": false
     },
     {
+      "id": "dd870c33a11d",
+      "title": "『薬屋のひとりごと』壬氏の出生の秘密が判明 ネット騒然「さらっと大事なことが…」「やはりママだった」【ネタバレあり】（オリコン）",
+      "url": "https://news.yahoo.co.jp/articles/a25363956b140be2378f52cdaa60dd25fe3a6c15",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-19T19:10:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000386-oric-000-14-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "83e39d429716",
       "title": "『無職転生』第3期、悲惨な未来回避に向け行動開始 第14話あらすじ＆場面カット公開",
       "url": "https://www.sanyonews.jp/photo/detail?article_id",
@@ -2291,7 +2472,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ed9da00f5271",
@@ -2348,7 +2529,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b380665b6805",
@@ -2369,7 +2550,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b995e6b0d069",
@@ -2488,16 +2669,15 @@
       "isNew": false
     },
     {
-      "id": "dedce8b2481d",
-      "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
-      "url": "https://animeanime.jp/release/prtimes/20261219/336048.html",
-      "host": "animeanime.jp",
-      "source": "アニメ！アニメ！",
+      "id": "aafc4e1a67c0",
+      "title": "2027年冬の新作異世界ファンタジー『転生エルフ』12月26日（土）夜8時よりABEMAで放送直前特番の無料放送決定！山下大輝、菱川花菜、照井春佳、下野紘がアニメの見どころを徹底解説！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000004489_000064643/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-19T07:16:25.000Z",
-      "image": "https://animeanime.jp/release/imgs/list/586878.jpg",
+      "publishedAt": "2026-12-19T07:10:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "categories": [
-        "game",
         "anime"
       ],
       "works": [],
@@ -2547,26 +2727,6 @@
       "isNew": false
     },
     {
-      "id": "c4bb06ead9b6",
-      "title": "公式生放送の最新情報まとめ｜まおりゅう開発観察日記【転スラ】",
-      "url": "https://appmedia.jp/ten-sura-m/27198793",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T06:32:44.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2023/02/173613_kzsxc.webp",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "cae17f818094",
       "title": "くっけい on X: \"部屋の片付けしてたらリゼロの展示会で爆買いしたレシート出てきた\"",
       "url": "https://t.co/EOqv00GO7e",
@@ -2585,6 +2745,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "6c2cb8753c0f",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェが全国4都市に期間限定オープン！ 映画の世界観をカフェで満喫♡《東京・池袋店レポート》（HugKum）",
+      "url": "https://news.yahoo.co.jp/articles/61a4dacfc7aae8077d29feb86de3e98870c0d4c8",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-19T03:02:12.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010001-hugkum-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4d95311d364f",
@@ -2661,24 +2842,6 @@
       "isNew": false
     },
     {
-      "id": "aafc4e1a67c0",
-      "title": "2027年冬の新作異世界ファンタジー『転生エルフ』12月26日（土）夜8時よりABEMAで放送直前特番の無料放送決定！山下大輝、菱川花菜、照井春佳、下野紘がアニメの見どころを徹底解説！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000004489_000064643/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-19T01:15:21.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "f8695aff7cc9",
       "title": "アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春配信決定 事前登録もApp Store＆Google Play Storeにて受付開始",
       "url": "https://ln-news.com/articles/127436",
@@ -2700,46 +2863,6 @@
       "isNew": false
     },
     {
-      "id": "8966decb337c",
-      "title": "『薬屋のひとりごと』第3期は一旦終了、続きは2027年4月2日再開！第2クールも西都での物語描く（オタク総研）",
-      "url": "https://news.yahoo.co.jp/articles/ae45dfc995f625bbaaac7ae66e5969998bf68976",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-18T23:02:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00080200-otakulab-000-1-view.jpg?exp=10800",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7ad8930731a0",
-      "title": "転生したらスライムだった件（転スラ）｜仲間思いの人に見てほしいアニメと、私がいちばん好きな場面｜トミー",
-      "url": "https://t.co/Ik8P2lFDDP",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-18T21:42:02.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "f20dc69bf7f6",
       "title": "『薬屋のひとりごと 亡妃の秘宝』のコミカライズ連載が開始",
       "url": "https://ln-news.com/articles/127489",
@@ -2750,65 +2873,6 @@
       "image": "https://assets.ln-news.com/images/medias/98414b6e3eb54361abc2d66c9afaeaa6.jpg",
       "categories": [
         "comic"
-      ],
-      "works": [
-        "kusuriya"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "590871a989c5",
-      "title": "TVアニメ「おデブ悪女に転生したら、なぜかラスボス王子様に執着されています」追加配信情報が解禁！",
-      "url": "https://news.nicovideo.jp/watch/nw20149146",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-18T20:45:29.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0de9d62d7712",
-      "title": "『無職転生』第3期、第1話＆第2話あらすじ＆場面カット公開 “第1期以来の登場”エリスが剣の聖地へ",
-      "url": "https://www.sanyonews.jp/article/1947902?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-18T20:44:33.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/3/a/0/d/3a0dc05a8e2327e75794b644c6b57b15_1.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "16af9aa09973",
-      "title": "週末はイベントに行こう！：「『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ」や「TVアニメ『わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）』 POP UP SHOP」など",
-      "url": "https://ln-news.com/articles/127506",
-      "host": "ln-news.com",
-      "source": "ラノベニュースオンライン",
-      "summary": "",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "image": "https://assets.ln-news.com/images/medias/b0314392244540678ab7d4893a9f398b.jpg",
-      "categories": [
-        "anime",
-        "goods"
       ],
       "works": [
         "kusuriya"
