@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-25T20:31:49.860Z",
+  "updatedAt": "2026-12-26T00:32:58.808Z",
   "site": {
     "title": "なろう系まとめ",
     "tagline": "小説家になろう発の作品のアニメ化・コミカライズ・書籍化のニュースと、なろうのランキングをまとめています。",
     "url": "https://naroumatome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 130,
-  "todayCount": 6,
+  "total": 162,
+  "todayCount": 9,
   "categories": [
     {
       "id": "anime",
       "label": "アニメ",
-      "count": 79
+      "count": 113
     },
     {
       "id": "comic",
       "label": "コミカライズ",
-      "count": 19
+      "count": 17
     },
     {
       "id": "book",
       "label": "書籍・ラノベ",
-      "count": 12
+      "count": 15
     },
     {
       "id": "web",
       "label": "Web小説・賞",
-      "count": 8
+      "count": 10
     },
     {
       "id": "game",
       "label": "ゲーム",
-      "count": 9
+      "count": 6
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 21
+      "count": 19
     },
     {
       "id": "other",
       "label": "そのほか",
-      "count": 12
+      "count": 18
     }
   ],
   "works": [
@@ -50,13 +50,13 @@
       "id": "tensura",
       "title": "転生したらスライムだった件",
       "short": "転スラ",
-      "count": 36
+      "count": 39
     },
     {
       "id": "mushoku",
       "title": "無職転生 ～異世界行ったら本気だす～",
       "short": "無職転生",
-      "count": 18
+      "count": 8
     },
     {
       "id": "rezero",
@@ -68,19 +68,19 @@
       "id": "honzuki",
       "title": "本好きの下剋上",
       "short": "本好き",
-      "count": 1
+      "count": 0
     },
     {
       "id": "kusuriya",
       "title": "薬屋のひとりごと",
       "short": "薬屋",
-      "count": 6
+      "count": 37
     },
     {
       "id": "kagejitsu",
       "title": "陰の実力者になりたくて！",
       "short": "陰の実力者",
-      "count": 8
+      "count": 7
     },
     {
       "id": "tate",
@@ -224,7 +224,7 @@
       "id": "tenken",
       "title": "転生したら剣でした",
       "short": "転剣",
-      "count": 6
+      "count": 8
     },
     {
       "id": "rupunana",
@@ -295,44 +295,40 @@
   ],
   "sources": [
     {
+      "name": "Yahoo!ニュース",
+      "count": 19
+    },
+    {
       "name": "アニメ！アニメ！",
       "count": 18
     },
     {
       "name": "ラノベニュースオンライン",
-      "count": 10
-    },
-    {
-      "name": "Yahoo!ニュース",
-      "count": 9
+      "count": 11
     },
     {
       "name": "ナタリー",
-      "count": 8
+      "count": 9
     },
     {
       "name": "AppMedia",
-      "count": 7
-    },
-    {
-      "name": "GameWith",
       "count": 6
     },
     {
-      "name": "ライブドアニュース",
-      "count": 5
+      "name": "ニコニコニュース",
+      "count": 6
+    },
+    {
+      "name": "オリコンニュース",
+      "count": 6
     },
     {
       "name": "アットエス",
-      "count": 4
+      "count": 5
     },
     {
       "name": "電撃オンライン",
-      "count": 4
-    },
-    {
-      "name": "Dellows News",
-      "count": 4
+      "count": 5
     },
     {
       "name": "ABEMA TIMES",
@@ -347,15 +343,27 @@
       "count": 4
     },
     {
-      "name": "ABEMA",
+      "name": "マイナビニュース",
       "count": 3
     },
     {
-      "name": "ニコニコニュース",
+      "name": "Dellows News",
       "count": 3
     },
     {
-      "name": "Gamer",
+      "name": "アニメハック",
+      "count": 3
+    },
+    {
+      "name": "ライブドアニュース",
+      "count": 3
+    },
+    {
+      "name": "MANTAN WEB",
+      "count": 3
+    },
+    {
+      "name": "GameWith",
       "count": 3
     },
     {
@@ -363,7 +371,19 @@
       "count": 3
     },
     {
-      "name": "Infoseek",
+      "name": "オタク総研",
+      "count": 3
+    },
+    {
+      "name": "eeo",
+      "count": 3
+    },
+    {
+      "name": "Howl.link",
+      "count": 3
+    },
+    {
+      "name": "PASH! PLUS",
       "count": 2
     },
     {
@@ -371,7 +391,7 @@
       "count": 2
     },
     {
-      "name": "ファミ通",
+      "name": "Gamer",
       "count": 2
     },
     {
@@ -383,24 +403,48 @@
       "count": 2
     },
     {
-      "name": "オタク総研",
+      "name": "ファミ通",
       "count": 2
     },
     {
-      "name": "PASH! PLUS",
-      "count": 2
-    },
-    {
-      "name": "eeo",
-      "count": 2
-    },
-    {
-      "name": "マイナビニュース",
+      "name": "Infoseek",
       "count": 2
     },
     {
       "name": "https://www.ten-sura.com/",
       "count": 2
+    },
+    {
+      "name": "映画.com",
+      "count": 1
+    },
+    {
+      "name": "AppBank",
+      "count": 1
+    },
+    {
+      "name": "au Webポータル",
+      "count": 1
+    },
+    {
+      "name": "朝日新聞",
+      "count": 1
+    },
+    {
+      "name": "マグミクス",
+      "count": 1
+    },
+    {
+      "name": "gamebiz【ゲームビズ】",
+      "count": 1
+    },
+    {
+      "name": "読売テレビ",
+      "count": 1
+    },
+    {
+      "name": "ぴあエンタメ情報",
+      "count": 1
     },
     {
       "name": "ふねぽ",
@@ -415,7 +459,7 @@
       "count": 1
     },
     {
-      "name": "Howl.link",
+      "name": "BSフジ",
       "count": 1
     },
     {
@@ -423,11 +467,7 @@
       "count": 1
     },
     {
-      "name": "朝日新聞",
-      "count": 1
-    },
-    {
-      "name": "産経ニュース",
+      "name": "Excite エキサイト",
       "count": 1
     },
     {
@@ -435,19 +475,179 @@
       "count": 1
     },
     {
-      "name": "はてなブログ",
+      "name": "ciatr[シアター]",
       "count": 1
     },
     {
-      "name": "MANTAN WEB",
+      "name": "TVer",
       "count": 1
     },
     {
-      "name": "オリコンニュース",
+      "name": "ABEMA",
+      "count": 1
+    },
+    {
+      "name": "毎日新聞",
       "count": 1
     }
   ],
   "topics": [
+    {
+      "id": "6477e5a66397",
+      "title": "アニメ『転生したらスライムだった件 第4期第3クール』ティザービジュアルが公開 第5クールまでの放送時期も発表",
+      "summary": "",
+      "url": "https://ln-news.com/articles/127568",
+      "image": "https://assets.ln-news.com/images/medias/a231b1db1c514b6cb4dc3bffd328c9ff.jpg",
+      "leadSource": "ラノベニュースオンライン",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "sourceCount": 12,
+      "articleCount": 16,
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "keywords": [
+        "クール",
+        "転スラ",
+        "連続放送"
+      ],
+      "articles": [
+        {
+          "title": "『転スラ』第4期第3クールのティザービジュアル公開 第5クールまでの放送情報も（リアルサウンド）",
+          "url": "https://news.yahoo.co.jp/articles/2eea75bd9cd0b8806163c1a327559f6473b779b4",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-24T04:30:29.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『転スラ』第4期第3・4クールが2027年7月から連続放送！ 『クレイマンREVENGE』は4月スタート",
+          "url": "https://www.toy-people.com/jp/?p",
+          "source": "玩具人 TOY PEOPLE",
+          "publishedAt": "2026-12-23T20:46:23.000Z",
+          "isPR": false
+        },
+        {
+          "title": "TVアニメ『転生したらスライムだった件 第4期』第4期第3クールティザービジュアル＆第5クールまでの放送情報解禁！",
+          "url": "https://news.nicovideo.jp/watch/nw20168409?from",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-23T12:15:20.000Z",
+          "isPR": false
+        },
+        {
+          "title": "“分割5クール”超特大企画の『転スラ』第4期、3＋4クールは27年後半に連続放送 最終クールは再来年に",
+          "url": "https://news.infoseek.co.jp/article/otakulab_219087/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-23T11:43:48.000Z",
+          "isPR": false
+        },
+        {
+          "title": "転スラ＞テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも (MANTANWEB)",
+          "url": "https://news.yahoo.co.jp/articles/f8f2f3c340c178a681d84af5f750b9a1e4f47181/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-23T03:39:07.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「転スラ」スピンオフ「クレイマンREVENGE」PV第1弾公開、クレイマンが人生やり直し (コミックナタリー)",
+          "url": "https://news.yahoo.co.jp/articles/af3860be8eb3c79beef7be64f3fbcad906abc162/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-23T03:32:48.000Z",
+          "isPR": false
+        },
+        {
+          "title": "TVアニメ『転生したらスライムだった件 第4期』第3クールティザービジュアルが公開！",
+          "url": "https://eeo.today/media/2026/12/23/424364/",
+          "source": "eeo",
+          "publishedAt": "2026-12-23T03:12:46.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【転スラ】TVアニメ第4期第3クールティザービジュアル＆放送情報解禁！ - https://www.ten-sura.com/",
+          "url": "https://www.ten-sura.com/news/anime/tensura/news/post/12167",
+          "source": "https://www.ten-sura.com/",
+          "publishedAt": "2026-12-23T03:04:27.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "9c3abb710c8d",
+      "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」“親子の絆”を描いた公開後PVお披露目！ Spotifyコラボ「猫猫の音薬局」も開局",
+      "summary": "『劇場版 薬屋のひとりごと 亡妃の秘宝』が現在公開中だ。このたび本作より、謎解きの先に待つ切なくも愛おしい“親子の絆”を描いた「公開後PV」がお披露目となった。さらに、オーディオストリーミングサービス「Spotify」とのコラボレーションによるPOPUPイベント「猫猫の音薬局」が、2027年1月8日より東京・渋谷の三…",
+      "url": "https://animeanime.jp/article/2026/12/25/105959.html",
+      "image": "https://animeanime.jp/imgs/rss/973069.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-26T00:09:48.000Z",
+      "sourceCount": 8,
+      "articleCount": 13,
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "keywords": [
+        "薬屋",
+        "劇場版",
+        "亡妃"
+      ],
+      "articles": [
+        {
+          "title": "「激泣きした」『劇場版 薬屋のひとりごと』新PV解禁に涙腺崩壊…沐清と2人の母が紡ぐ「親子の絆」に迫る",
+          "url": "https://news.mynavi.jp/article/20261226-5602631/",
+          "source": "マイナビニュース",
+          "publishedAt": "2026-12-26T00:09:48.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』若晴、銀山、沐清に焦点を当てた公開後PVが解禁！ Spotifyとのコラボ POPUP イベントも決定",
+          "url": "https://www.pashplus.jp/anime/508856/",
+          "source": "PASH! PLUS",
+          "publishedAt": "2026-12-25T11:40:35.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：小説も大反響 発売後即重版",
+          "url": "https://mantan-web.jp/article/20261225dog00m200059000a.html",
+          "source": "MANTAN WEB",
+          "publishedAt": "2026-12-25T09:12:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝＞小説も大反響 発売後即重版 (MANTANWEB)",
+          "url": "https://news.yahoo.co.jp/articles/4ad3d5486040fedf7d5ae8c76a2c8acf3cb40861/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-25T09:12:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』|ytvウェブマガジン",
+          "url": "https://www.ytv.co.jp/webmagazine/movie/946_muljxjrmfrprd33a.html",
+          "source": "読売テレビ",
+          "publishedAt": "2026-12-25T07:12:21.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開後PV到着 SpotifyとのコラボPOPUPイベント開催決定 (クランクイン！)",
+          "url": "https://news.yahoo.co.jp/articles/194841db3d4fad8259e5d08741b04f554e50a13e/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-25T03:15:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『劇場版 薬屋のひとりごと』新たな映像解禁 Spotifyとのコラボも決定",
+          "url": "https://lp.p.pia.jp/article/news/530459/index.html?detail",
+          "source": "ぴあエンタメ情報",
+          "publishedAt": "2026-12-25T02:20:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝＞“親から子へ託された深い愛”と“秘密” 心揺さぶられるPV公開 (MANTANWEB)",
+          "url": "https://news.yahoo.co.jp/articles/fd5fa9f8a689371658b74dac5da74601a2a4d7d7/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-24T23:04:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
     {
       "id": "953bcea24932",
       "title": "【まおりゅう】シャドウ[陰の実力者]の評価とスキル｜陰実コラボ【転スラ】",
@@ -455,26 +655,19 @@
       "url": "https://appmedia.jp/ten-sura-m/80683975",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/181747_rw8ec.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-25T19:28:00.000Z",
-      "sourceCount": 6,
-      "articleCount": 8,
+      "publishedAt": "2026-12-25T22:25:30.000Z",
+      "sourceCount": 5,
+      "articleCount": 6,
       "categories": [
         "goods",
-        "game"
+        "anime"
       ],
       "keywords": [
         "コラボ",
-        "陰の実力者",
-        "シャドウ"
+        "シャドウ",
+        "陰の実力者"
       ],
       "articles": [
-        {
-          "title": "【まおりゅう】ガチャはどれを引くべき？【転スラ】",
-          "url": "https://appmedia.jp/ten-sura-m/27053896",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-25T17:55:31.000Z",
-          "isPR": false
-        },
         {
           "title": "『まおりゅう』×『陰実』コラボPart.2にてシャドウ登場【転スラ】",
           "url": "https://dengekionline.com/article/202612/98573",
@@ -484,7 +677,7 @@
         },
         {
           "title": "『転生したらスライムだった件 魔王と竜の建国譚』×『陰の実力者になりたくて！』コラボに新キャラクター「シャドウ」が登場！",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNWhVTlROQUFmTDFkeElpWG1FT1R2dmdLZWRraHpockhrblh5SWtzRlE3eXVfSEJpc0l5MldSaFFoRkNLTldyRTlBMXpCV2xoZmwwUGphTUt3dw?oc=5",
+          "url": "https://gamewith.jp/gamedb/6668/articles/67973",
           "source": "GameWith",
           "publishedAt": "2026-12-25T06:46:40.000Z",
           "isPR": false
@@ -504,15 +697,8 @@
           "isPR": false
         },
         {
-          "title": "劇場版 陰の実力者になりたくて！ 残響編：映画・アニメ",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVlIzZlpubkd1QnlqcjUyTGVId3kxODFGSm50SVZLNkhSZFhOV2VEQktYVzBpeHZmUk1fSUVVN3g0TkFtTWIxTEpqeFFCeVlKM0VMR3pRbS0?oc=5",
-          "source": "KADOKAWAオフィシャルサイト",
-          "publishedAt": "2026-12-24T07:35:14.000Z",
-          "isPR": false
-        },
-        {
           "title": "【スタレゾ】『転生したらスライムだった件』コラボ情報まとめ【ブループロトコル：スターレゾナンス】",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02czR4NzY3ZlY3RUcwRmVjWTc2dkFPN1JPMGJnVU5PdEVZaDN3dGRaVXNBWDFCS0FDd0F4c3Y1bzY5dVVkR2c?oc=5",
+          "url": "https://gamewith.jp/bpsr/594064",
           "source": "GameWith",
           "publishedAt": "2026-12-23T23:07:34.000Z",
           "isPR": false
@@ -520,126 +706,63 @@
       ]
     },
     {
-      "id": "6477e5a66397",
-      "title": "アニメ『転生したらスライムだった件 第4期第3クール』ティザービジュアルが公開 第5クールまでの放送時期も発表",
+      "id": "d40bc237b04c",
+      "title": "「映画内でちゃんと完結してます」劇場版 薬屋のひとりごと 亡妃の秘宝 DOALさんの映画レビュー（感想・評価）",
       "summary": "",
-      "url": "https://ln-news.com/articles/127568",
-      "image": "https://assets.ln-news.com/images/medias/a231b1db1c514b6cb4dc3bffd328c9ff.jpg",
-      "leadSource": "ラノベニュースオンライン",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "sourceCount": 6,
-      "articleCount": 6,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "クール",
-        "転スラ",
-        "ティザービジュアル"
-      ],
-      "articles": [
-        {
-          "title": "『転スラ』第4期第3クールのティザービジュアル公開 第5クールまでの放送情報も（リアルサウンド）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11dDhRV1NTTUNNNXJMR29EODYxNDN2UXJwQzRqR0o0YzFiNm5zZmJGRlhQLWx1OF9nNm03WkZYNTlNN1ZlRFNXN3czX1hxRExyNVMwOGR2OVQ5UHFFME9rQ0N4anFKMUNNb3ItTDZRX2E0R1lFNEpkNHBJM2hiZUE?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-24T04:30:29.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【転スラ】TVアニメ第4期第3クールティザービジュアル＆放送情報解禁！ - https://www.ten-sura.com/",
-          "url": "https://www.ten-sura.com/news/anime/tensura/news/post/12167",
-          "source": "https://www.ten-sura.com/",
-          "publishedAt": "2026-12-23T03:04:27.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『転スラ 第4期』第3クールティザービジュアル解禁！2027年7月より2クール連続放送 | アニメニュース | アニメフリークス",
-          "url": "https://times.abema.tv/articles/-/10299737",
-          "source": "ABEMA TIMES",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ『転生したらスライムだった件 第4期』第3クールティザービジュアル解禁！公式リベンジ作品TVアニメ『転スラ クレイマンREVENGE』キービジュアル第1弾＆PV第1弾解禁",
-          "url": "https://spice.eplus.jp/articles/351459",
-          "source": "エンタメ特化型情報メディア スパイス",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アニメ『転スラ』第4期第3・4クールは2027年7月連続放送。KV公開",
-          "url": "https://dengekionline.com/article/202612/98292",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "b96dd4a3bc4f",
-      "title": "『TVアニメ「無職転生III ～異世界行ったら本気だす～」』よりロキシーの刺繍パーカー、添い寝Ver.クッションカバーにアクスタなどが登場！コミックマーケット109先行販売も決定！【株式会社コスパ】",
-      "summary": "",
-      "url": "https://animeanime.jp/release/prtimes/20261223/337008.html",
-      "image": "https://animeanime.jp/release/imgs/list/588367.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-23T07:16:50.000Z",
+      "url": "https://eiga.com/movie/104923/review/07364365/",
+      "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
+      "leadSource": "映画.com",
+      "publishedAt": "2026-12-26T00:06:49.000Z",
       "sourceCount": 5,
-      "articleCount": 6,
+      "articleCount": 5,
       "categories": [
         "anime",
-        "comic"
+        "book"
       ],
       "keywords": [
-        "無職転生",
-        "コスパ",
-        "ver"
+        "映画",
+        "薬屋",
+        "劇場版"
       ],
       "articles": [
         {
-          "title": "二次元コスパ『無職転生III ～異世界行ったら本気だす～』新グッズ｜ロキシーの刺繍パーカーや添い寝Ver.クッションカバー",
-          "url": "https://news.livedoor.com/article/detail/33133999/?from_page",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-23T05:07:15.000Z",
+          "title": "『薬屋のひとりごと 亡妃の秘宝』小説が早くも重版決定! 映画では描かれなかったエピソードも収録",
+          "url": "https://article.auone.jp/8c55f100-e9fd-47ed-9541-a2852b319da8",
+          "source": "au Webポータル",
+          "publishedAt": "2026-12-25T13:16:12.000Z",
           "isPR": false
         },
         {
-          "title": "【画像】二次元コスパ『無職転生III ～異世界行ったら本気だす～』新グッズ｜ロキシーの刺繍パーカーや添い寝Ver.クッションカバー 2/19 - ライブドアニュース",
-          "url": "https://news.livedoor.com/article/image_detail/33133999/?img_id",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-23T05:07:15.000Z",
+          "title": "『小説 薬屋のひとりごと 亡妃の秘宝』発売直後の反響で重版決定！ 映画に入りきらなかったエピソードも収録",
+          "url": "https://news.nicovideo.jp/watch/nw20178477?news_ref",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-25T12:00:23.000Z",
           "isPR": false
         },
         {
-          "title": "無職転生Ⅲの新グッズ、コミックマーケット109で先行販売",
-          "url": "https://news.dellows.jp/1818166/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-23T05:07:04.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『TVアニメ「無職転生Ⅲ ～異世界行ったら本気だす～」』よりロキシーの刺繍パーカー、添い寝Ver.クッションカバーにアクスタなどが登場！コミックマーケット109先行販売も決定！【株式会社コスパ】",
-          "url": "https://prtimes.com/main/html/rd/p/000001756.000099047.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-23T05:00:02.000Z",
-          "isPR": true
-        },
-        {
-          "title": "TVアニメ『Re:ゼロから始める異世界生活』新グッズ“シャウラ”の「Tシャツ」が二次元コスパから新たにラインナップ！【株式会社コスパ】",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1COUtHY1V0S0hPOWFWRUMyMkN4UHA4ZDlJN2dlM3RZZXoweEZ1cDJKM1FOSS1nSm1RbXFFb2prMGF4X1dDYklhZFZSMWpBeFZKRzVDYndJVlY4Zw?oc=5",
+          "title": "『薬屋のひとりごと』劇場版の小説が発売直後に重版決定 映画は10日間で興行収入21億円突破の大ヒット",
+          "url": "https://www.oricon.co.jp/news/2502574/full/",
           "source": "オリコンニュース",
-          "publishedAt": "2026-12-23T00:46:00.000Z",
+          "publishedAt": "2026-12-25T09:44:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "劇場版 陰の実力者になりたくて！ 残響編：映画・アニメ",
+          "url": "https://www.kadokawa.co.jp/product/video2772/",
+          "source": "KADOKAWAオフィシャルサイト",
+          "publishedAt": "2026-12-24T07:35:14.000Z",
           "isPR": false
         }
       ]
     },
     {
-      "id": "f2bd7b942c69",
-      "title": "『転生したらスライムだった件 第4期』第3・第4クールは2027年7月から連続放送 『クレイマンREVENGE』は4月開始",
+      "id": "5108ca8fee61",
+      "title": "TVアニメ『転生したらスライムだった件 クレイマンREVENGE』のキービジュアル第1弾とPV第1弾、メインキャストが公開",
       "summary": "",
-      "url": "https://www.at-s.com/media/articles/anime/tensura-season4-cour3-clayman-revenge-2027/",
-      "image": "https://assets.ln-news.com/images/medias/89773af4ac3b46ccad884d00c55d3a25.jpg",
-      "leadSource": "アットエス",
-      "publishedAt": "2026-12-25T12:43:18.000Z",
+      "url": "https://www.appbank.net/2026/12/26/entertainment/anime/3214482.php",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-0db5d5fcffe24509.jpg",
+      "leadSource": "AppBank",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
       "sourceCount": 5,
       "articleCount": 5,
       "categories": [
@@ -648,14 +771,21 @@
       "keywords": [
         "revenge",
         "クレイマン",
-        "クール"
+        "スライム"
       ],
       "articles": [
         {
+          "title": "『転生したらスライムだった件 第4期』第3・第4クールは2027年7月から連続放送 『クレイマンREVENGE』は4月開始",
+          "url": "https://www.at-s.com/media/articles/anime/tensura-season4-cour3-clayman-revenge-2027/",
+          "source": "アットエス",
+          "publishedAt": "2026-12-25T12:43:18.000Z",
+          "isPR": false
+        },
+        {
           "title": "「転スラ」第4期、第3～5クールの放送時期が決定 スピンオフ「クレイマンREVENGE」メインキャストも発表",
-          "url": "https://news.nicovideo.jp/watch/nw20173489?news_ref",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-12-24T11:03:40.000Z",
+          "url": "https://anime.eiga.com/news/128176/",
+          "source": "アニメハック",
+          "publishedAt": "2026-12-24T11:00:00.000Z",
           "isPR": false
         },
         {
@@ -667,16 +797,58 @@
         },
         {
           "title": "アニメ『転スラ』第4期第3クールティザービジュアル＆第5クールまでの放送情報解禁！ 『クレイマンREVENGE』のPV第1弾も公開",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FTVdBTkZPZGZXY1FuSkJaSXV5ck54QmJQS2ZOek05TG9ON0pMMFRkRDMwcTJjblZaUWlyOTN6WjRWRzA0dFN2WmMyanlQZw?oc=5",
+          "url": "https://www.pashplus.jp/anime/508592/",
           "source": "PASH! PLUS",
           "publishedAt": "2026-12-24T02:36:30.000Z",
           "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "a6c4035d6fd6",
+      "title": "TVアニメ『異世界マンチキン』、青木瑠璃子と古川慎が追加キャストに 配信情報と声優陣のYouTube番組11夜連続公開も発表",
+      "summary": "",
+      "url": "https://www.at-s.com/media/articles/anime/isekai-munchkin-additional-cast-streaming-youtube/",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1224manti3.jpg",
+      "leadSource": "アットエス",
+      "publishedAt": "2026-12-25T06:34:31.000Z",
+      "sourceCount": 5,
+      "articleCount": 5,
+      "categories": [
+        "anime"
+      ],
+      "keywords": [
+        "マンチキン",
+        "青木瑠璃子",
+        "古川慎"
+      ],
+      "articles": [
+        {
+          "title": "TVアニメ『異世界マンチキン』新たなキャラクター＆キャスト情報が公開！ セリーナ役は青木瑠璃子、ラング役は古川慎に決定",
+          "url": "https://eeo.today/media/2026/12/24/424815/",
+          "source": "eeo",
+          "publishedAt": "2026-12-24T09:05:59.000Z",
+          "isPR": false
         },
         {
-          "title": "『転スラ』第4期第3・4クールが2027年7月から連続放送！ 『クレイマンREVENGE』は4月スタート",
-          "url": "https://www.toy-people.com/jp/?p",
-          "source": "玩具人 TOY PEOPLE",
-          "publishedAt": "2026-12-23T20:46:23.000Z",
+          "title": "TVアニメ『異世界マンチキン』追加キャストに青木瑠璃子、古川慎決定！YouTubeオリジナル番組11夜連続公開決定",
+          "url": "https://spice.eplus.jp/articles/351502",
+          "source": "エンタメ特化型情報メディア スパイス",
+          "publishedAt": "2026-12-24T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「異世界マンチキン」に青木瑠璃子＆古川慎 オリジナル番組をYouTubeで11夜連続配信",
+          "url": "https://natalie.mu/comic/news/704611",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-24T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "冬アニメ『異世界マンチキン』追加声優に青木瑠璃子・古川慎",
+          "url": "https://www.animatetimes.com/news/details.php?id",
+          "source": "アニメイトタイムズ",
+          "publishedAt": "2026-12-24T09:00:00.000Z",
           "isPR": false
         }
       ]
@@ -685,12 +857,12 @@
       "id": "249554256f3f",
       "title": "「【画像】TVアニメ『異世界魔王と召喚少女の奴隷魔術ULT』2027年に放送開始！第2期振り返りPVを公開！第1弾キャラクター＆キャスト情報解禁、ロゼ役・古賀葵コメントも到着」の画像2/18 | SPICE - エンタメ特化型情報メディア…",
       "summary": "",
-      "url": "https://spice.eplus.jp/articles/351484/images/1450716",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LdFVBX0o3UHhSWFg2dERjcExMb1RtRktoelR0a2dkWThOTDhKbTdQWDl0bTBySmM3TkFhT1RpQXRZUUY2VTZhMHhvQ0xrWmtRMm1QSFg0UURQWlRqZ21tb0pfZw?oc=5",
       "image": "https://eeo.today/media/wp-content/uploads/2026/12/1223isekai1.jpg",
       "leadSource": "エンタメ特化型情報メディア スパイス",
       "publishedAt": "2026-12-23T09:51:31.000Z",
       "sourceCount": 4,
-      "articleCount": 6,
+      "articleCount": 7,
       "categories": [
         "anime",
         "other"
@@ -701,6 +873,13 @@
         "奴隷魔術"
       ],
       "articles": [
+        {
+          "title": "「5分で分かる 異世界魔王と召喚少女の奴隷魔術Ω」より [画像・動画ギャラリー 1/22]",
+          "url": "https://natalie.mu/comic/gallery/news/704419/3057569",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-23T09:05:58.000Z",
+          "isPR": false
+        },
         {
           "title": "「異世界魔王と召喚少女の奴隷魔術 ディアヴロライジング」より [画像・動画ギャラリー 2/22]",
           "url": "https://natalie.mu/comic/gallery/news/704419/3057570",
@@ -739,148 +918,6 @@
       ]
     },
     {
-      "id": "d8532c2a4e11",
-      "title": "無職転生Ⅲ ～異世界行ったら本気だす～ #1〜14【無料ビデオ1週間】",
-      "summary": "",
-      "url": "https://abema.tv/channels/special-plus-7/slots/9xmekNTJE6ytLP",
-      "image": "https://animeanime.jp/release/imgs/list/589120.jpg",
-      "leadSource": "ABEMA",
-      "publishedAt": "2026-12-25T07:03:50.000Z",
-      "sourceCount": 4,
-      "articleCount": 5,
-      "categories": [
-        "other",
-        "goods"
-      ],
-      "keywords": [
-        "無職転生",
-        "異世界行",
-        "本気"
-      ],
-      "articles": [
-        {
-          "title": "「無職転生～異世界行ったら本気だす～クロニクル・オブ・エコーズ」に[雅な佳人]ロキシーが12月29日に登場！シナリオイベント「ロキシーとマッキーラット」も同時開催",
-          "url": "https://www.gamer.ne.jp/news/202612250009/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-25T05:04:07.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『無職転生 〜異世界行ったら本気だす〜 クロニクル・オブ・エコーズ』期間限定★5キャラ「[雅な佳人] ロキシー」が登場！",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XN3hHUlFHSEFpSWt3TENxeW81QzVWMjI5ZEUxRXZuNHFXa1hBMFRYSGZfWWtXRGxvN3RyMEVLa2RVUWxlamRZNTdvekJxTzRZbno5R0FyenlYTnc?oc=5",
-          "source": "GameWith",
-          "publishedAt": "2026-12-25T02:24:19.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『無職転生 ～異世界行ったら本気だす～ クロニクル・オブ・エコーズ』、[雅な佳人] ロキシーが期間限定で登場＆シナリオイベント「ロキシーとマッキーラット」開催！",
-          "url": "https://animeanime.jp/release/prtimes/20261224/337517.html",
-          "source": "アニメ！アニメ！",
-          "publishedAt": "2026-12-24T11:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "Re:ゼロから始める異世界生活 #1〜25【無料ビデオ2週間】",
-          "url": "https://abema.tv/channels/special-plus-7/slots/9HhvuuGWZUoNib",
-          "source": "ABEMA",
-          "publishedAt": "2026-12-23T08:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "21becae08138",
-      "title": "CLLENNの女性向け異世界コミックレーベル・Edeluce創刊、2作のラブストーリーを配信",
-      "summary": "",
-      "url": "https://natalie.mu/comic/news/704329",
-      "image": "https://image.news.livedoor.com/newsimage/stf/6/2/623c4_1843_a4adb593ba6310a1c39679424ca8620c.jpg",
-      "leadSource": "ナタリー",
-      "publishedAt": "2026-12-23T06:48:00.000Z",
-      "sourceCount": 4,
-      "articleCount": 5,
-      "categories": [
-        "anime",
-        "comic"
-      ],
-      "keywords": [
-        "edeluce",
-        "女性向",
-        "創刊"
-      ],
-      "articles": [
-        {
-          "title": "【漫画】「気高く、自由に、新しい世界へ」 女性向け異世界レーベル「Edeluce」創刊 2作品が先行配信開始（リアルサウンド）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNGgxUlJNa1NWZnlCblRVbW5BVDZ1SjVBSkVldHN4RGo5SHFQeklZNjRIM2t2Qk9vNXRwQ0Zrcl9ORGFxaWMyeGZJbGhsOEhXbjhHZ20tZU5yLU84MUNrNkotRUk4QVNaOWJnYTNxQTh4Njc5eGlpeXh2ckV5bUk?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-23T01:01:15.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【試し読み】CLLENN、女性向け異世界コミックレーベル「Edeluce」創刊。「アルウェンの結婚」と「呪われ王女は天才治癒魔法使いさまのお気に入り」を先行配信開始",
-          "url": "https://news.livedoor.com/article/detail/33131110/",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-23T01:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "デジタルコミック出版社「CLLENN」女性向け異世界コミックレーベル「Edeluce」を創刊！",
-          "url": "https://news.infoseek.co.jp/article/prtimes_000000119_000124378/",
-          "source": "Infoseek",
-          "publishedAt": "2026-12-23T01:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【画像】【試し読み】CLLENN、女性向け異世界コミックレーベル「Edeluce」創刊。「アルウェンの結婚」と「呪われ王女は天才治癒魔法使いさまのお気に入り」を先行配信開始 1/28 - ライブドアニュース",
-          "url": "https://news.livedoor.com/article/image_detail/33131110/?img_id",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-23T01:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "56bf8257fb68",
-      "title": "転スラ＞テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも（MANTANWEB）",
-      "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/f8f2f3c340c178a681d84af5f750b9a1e4f47181",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000029-mantan-000-1-view.jpg?exp=10800",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "転スラ",
-        "revenge",
-        "クレイマン"
-      ],
-      "articles": [
-        {
-          "title": "「転スラ」スピンオフ「クレイマンREVENGE」PV第1弾公開、クレイマンが人生やり直し（動画あり）",
-          "url": "https://natalie.mu/comic/news/704291",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『転スラ』第4期、第3・第4クールは2027年7月より連続放送! 第5クールと『クレイマンREVENGE』は2028年4月",
-          "url": "https://news.mynavi.jp/article/20261223-5589017/",
-          "source": "マイナビニュース",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "転スラ：テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xaVlsTXFBRkZvRGFoT1JmZVE3VXVYMnotenl4eHlBVC0ycmNVNGxSMEdRdWlDU29rSVc0T09XbWgyd0Y4Z3hmMnh3Tm9EVDdSV3RONjAxMExORVJwRGJUNzBWUUtKWFpOdXdB?oc=5",
-          "source": "MANTAN WEB",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "4c13358931ee",
       "title": "『薬屋のひとりごと』『呪術廻戦』『Re:ゼロから始める異世界生活』など350作品以上、ABEMAで一挙放送 大晦日からは『金田一少年の事件簿』全148話も | アニメニュース | アニメフリークス",
       "summary": "",
@@ -888,7 +925,7 @@
       "image": "https://times-abema.ismcdn.jp/mwimgs/d/4/1200w/img_d4870408d87797eb6d5819899f8084d5736409.jpg",
       "leadSource": "ABEMA TIMES",
       "publishedAt": "2026-12-25T10:50:00.000Z",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "articleCount": 6,
       "categories": [
         "anime"
@@ -900,15 +937,8 @@
       ],
       "articles": [
         {
-          "title": "【ABEMA】アニメ350作品以上を無料放送する特別企画「年末年始 アニメ無料大放出祭」を開催…『薬屋のひとりごと』『呪術廻戦』『クレヨンしんちゃん』など",
-          "url": "https://times.abema.tv/visions/articles/-/10299075",
-          "source": "ABEMA TIMES",
-          "publishedAt": "2026-12-25T05:37:00.000Z",
-          "isPR": false
-        },
-        {
           "title": "ABEMA「年末年始 アニメ無料大放出祭」開催 『薬屋のひとりごと』『呪術廻戦』『リゼロ』など350作品以上を無料放送",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeDcxZmF2UGNENGczb0owekU0UnZCcTJzeTNESTUxUWlGZ0dRYVNfNWt6ejE4Z3FOLUZNa3MtUTIxY0x3M0h6dzBPRGtLcHZSNnFtSWo2NEFtRk5IRkZfUGpLVjJ5Zy1QbzFiZVdObmlTUzl3aTBKMDZnUktrcUU?oc=5",
+          "url": "https://www.at-s.com/media/articles/anime/abema-anime-daihoshutsusai-2026/",
           "source": "アットエス",
           "publishedAt": "2026-12-24T14:11:27.000Z",
           "isPR": false
@@ -928,6 +958,13 @@
           "isPR": false
         },
         {
+          "title": "『薬屋のひとりごと』『呪術廻戦』『リゼロ』など350作品以上がABEMAで年末年始に無料放送。大晦日からは『金田一少年の事件簿』の全話年越し無料一挙放送も実施",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0cnV1UURGWEVQOEVmZ09KclozQTA0blFTa19kMlVVcF9DMTlFYzRJalNvbUFHWEJKcmNYblB3NXFyRnBQTkhBRkNXcXNOM01BbmFOUkFnMmRMQlhBT0g3MHU0TXExNTBqU0E?oc=5",
+          "source": "ファミ通",
+          "publishedAt": "2026-12-23T12:50:00.000Z",
+          "isPR": false
+        },
+        {
           "title": "『Re:ゼロから始める異世界生活』TVアニメ第1期〜第4期全85話＆OVA2作品、12月23日よりABEMAで一挙放送",
           "url": "https://times.abema.tv/articles/-/10300087",
           "source": "ABEMA TIMES",
@@ -937,11 +974,147 @@
       ]
     },
     {
+      "id": "21becae08138",
+      "title": "CLLENNの女性向け異世界コミックレーベル・Edeluce創刊、2作のラブストーリーを配信",
+      "summary": "",
+      "url": "https://natalie.mu/comic/news/704329",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00010014-realsound-000-1-view.jpg?exp=10800",
+      "leadSource": "ナタリー",
+      "publishedAt": "2026-12-23T06:48:00.000Z",
+      "sourceCount": 4,
+      "articleCount": 5,
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "keywords": [
+        "edeluce",
+        "女性向",
+        "創刊"
+      ],
+      "articles": [
+        {
+          "title": "デジタルコミック出版社「CLLENN」女性向け異世界コミックレーベル「Edeluce」を創刊！",
+          "url": "https://news.nicovideo.jp/watch/nw20165912",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-23T03:30:33.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【漫画】「気高く、自由に、新しい世界へ」 女性向け異世界レーベル「Edeluce」創刊 2作品が先行配信開始（リアルサウンド）",
+          "url": "https://news.yahoo.co.jp/articles/ad35f5bfb3b6966ca2dd82b6c5de923718f3cf13",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-23T01:01:15.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【試し読み】CLLENN、女性向け異世界コミックレーベル「Edeluce」創刊。「アルウェンの結婚」と「呪われ王女は天才治癒魔法使いさまのお気に入り」を先行配信開始",
+          "url": "https://news.livedoor.com/article/detail/33131110/",
+          "source": "ライブドアニュース",
+          "publishedAt": "2026-12-23T01:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【画像】【試し読み】CLLENN、女性向け異世界コミックレーベル「Edeluce」創刊。「アルウェンの結婚」と「呪われ王女は天才治癒魔法使いさまのお気に入り」を先行配信開始 1/28 - ライブドアニュース",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Gek1qbk9ZRTM5WlRjSWowckM1SzZMLVdhcTNXMWNTYThPeUdmTFdUVFZQUmc0Q19Yd010YkNLYjd6LVRNVHc5Q0FEcGUwcmRpMmZaeFlWVkVhS2oxeU9tRTdielU0Y0NGM28wTDBUUVZRTWxDaThjakJBMks?oc=5",
+          "source": "ライブドアニュース",
+          "publishedAt": "2026-12-23T01:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "7754bb98dbd1",
+      "title": "＜薬屋のひとりごと＞ABEMAアニメ週間ランキング 12週連続首位独走 「追放された転生重騎士」11週ぶりトップ5入り",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/27d8681ab83780284c3f214ef6fe85aa0aa35dd9/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4xuoxJhDrcx0xX0OTliUL6eFi22UFEc0VB8GnQ5GYT8vULMpcwVU8lVdt-gF0l9K2u_ru_IjD1l8lIltVTkyS78IWaVkOGkdAeG25B5q6U_d3BphrZjc9AKC9SwDk2LgPA==",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T13:24:00.000Z",
+      "sourceCount": 4,
+      "articleCount": 4,
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "keywords": [
+        "追放",
+        "転生重騎士",
+        "薬屋"
+      ],
+      "articles": [
+        {
+          "title": "『薬屋のひとりごと』が初週から12週連続1位、『追放された転生重騎士はゲーム知識で無双する』が11週ぶりTOP5入り！12月14日週アニメ週間ランキング発表 | アニメニュース | アニメフリークス",
+          "url": "https://times.abema.tv/articles/-/10300070",
+          "source": "ABEMA TIMES",
+          "publishedAt": "2026-12-25T09:45:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ABEMAアニメ週間ランキング、『薬屋のひとりごと』が12週連続1位 『追放された転生重騎士』が11週ぶりTOP5入り",
+          "url": "https://www.at-s.com/media/articles/anime/abema-anime-weekly-ranking-20261214/",
+          "source": "アットエス",
+          "publishedAt": "2026-12-25T03:38:11.000Z",
+          "isPR": false
+        },
+        {
+          "title": "TVアニメ「追放された転生重騎士はゲーム知識で無双する」第2クールメインPV [画像・動画ギャラリー 3/3]",
+          "url": "https://natalie.mu/comic/gallery/news/704362/media/142302",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-24T23:03:47.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "e1e0d46625d8",
+      "title": "『無職転生 〜異世界行ったら本気だす〜 クロニクル・オブ・エコーズ』期間限定★5キャラ「[雅な佳人] ロキシー」が登場！",
+      "summary": "",
+      "url": "https://gamewith.jp/gamedb/15536/articles/67948",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/15536/rectangle/67948.png?t=1798165465",
+      "leadSource": "GameWith",
+      "publishedAt": "2026-12-25T02:24:19.000Z",
+      "sourceCount": 3,
+      "articleCount": 4,
+      "categories": [
+        "other",
+        "goods"
+      ],
+      "keywords": [
+        "無職転生",
+        "ロキシー",
+        "異世界行"
+      ],
+      "articles": [
+        {
+          "title": "『無職転生 ～異世界行ったら本気だす～ クロニクル・オブ・エコーズ』、[雅な佳人] ロキシーが期間限定で登場＆シナリオイベント「ロキシーとマッキーラット」開催！",
+          "url": "https://animeanime.jp/release/prtimes/20261224/337517.html",
+          "source": "アニメ！アニメ！",
+          "publishedAt": "2026-12-24T11:30:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『TVアニメ「無職転生III ～異世界行ったら本気だす～」』よりロキシーの刺繍パーカー、添い寝Ver.クッションカバーにアクスタなどが登場！コミックマーケット109先行販売も決定！【株式会社コスパ】",
+          "url": "https://animeanime.jp/release/prtimes/20261223/337008.html",
+          "source": "アニメ！アニメ！",
+          "publishedAt": "2026-12-23T07:16:50.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『TVアニメ「無職転生Ⅲ ～異世界行ったら本気だす～」』よりロキシーの刺繍パーカー、添い寝Ver.クッションカバーにアクスタなどが登場！コミックマーケット109先行販売も決定！【株式会社コスパ】",
+          "url": "https://prtimes.com/main/html/rd/p/000001756.000099047.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-23T05:00:02.000Z",
+          "isPR": true
+        }
+      ]
+    },
+    {
       "id": "f6713822bad9",
       "title": "異世界道楽に飽きたら、2027年1月にテレビアニメ放送へ",
       "summary": "",
-      "url": "https://news.dellows.jp/1870932/",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1870932_1.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVb0xKR1VFaHptelVpVGFjdWdZU2FQX3FDVTNHYkFJYjZodjctdFpLa2Q2UzJySEFXb3Jvc1FoRjdKajBhQ2s4?oc=5",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-mantan-000-1-view.jpg?exp=10800",
       "leadSource": "Dellows News",
       "publishedAt": "2026-12-25T11:47:25.000Z",
       "sourceCount": 3,
@@ -964,93 +1137,140 @@
         },
         {
           "title": "アニメ「転生したら剣でした」第3期制作決定、記念イラストに謎の人物（動画あり）",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1NkROWjRGOU5SZ2hJQXZ6d19EQWlELUZZYkFrMkVWMUZJWm8xNG9RU1NOaW1zbzVBV1poTTRfalhacnJ4WDFlaWFkQXk?oc=5",
+          "url": "https://natalie.mu/comic/news/704451",
           "source": "ナタリー",
           "publishedAt": "2026-12-23T15:30:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "696c38cb1ba5",
-      "title": "TVアニメ『異世界マンチキン』新たなキャラクター＆キャスト情報が公開！ セリーナ役は青木瑠璃子、ラング役は古川慎に決定",
-      "summary": "",
-      "url": "https://eeo.today/media/2026/12/24/424815/",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1224manti3.jpg",
-      "leadSource": "eeo",
-      "publishedAt": "2026-12-24T09:05:59.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "anime",
-        "comic"
-      ],
-      "keywords": [
-        "マンチキン",
-        "青木瑠璃子",
-        "古川慎"
-      ],
-      "articles": [
-        {
-          "title": "「異世界マンチキン」に青木瑠璃子＆古川慎 オリジナル番組をYouTubeで11夜連続配信（コミックナタリー）",
-          "url": "https://news.yahoo.co.jp/articles/be55f555bd5b36390878a35774902c8c426c659f",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-24T09:01:15.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ『異世界マンチキン』追加キャストに青木瑠璃子、古川慎決定！YouTubeオリジナル番組11夜連続公開決定",
-          "url": "https://spice.eplus.jp/articles/351502",
-          "source": "エンタメ特化型情報メディア スパイス",
-          "publishedAt": "2026-12-24T09:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "9de935600c74",
-      "title": "“分割5クール”超特大企画の『転スラ』第4期、3＋4クールは27年後半に連続放送 最終クールは再来年に (オタク総研)",
-      "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/24054e7f4344467bdd721064f1728c2a5f066853/images/000",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4206uxXKp0tfa9MZQLTZFyNsJWC1v2fGXG4J1e-5s1HA5jK0nTw9GpPs0clL5BNIRPQH13HXYk8qbBsE2njvszMSpX7R6ze5rdNPJMeqUGsczY0EViTk7HMvjreLMRy5yQ==",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T11:44:00.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "anime"
-      ],
-      "keywords": [
-        "転スラ",
-        "クール",
-        "来年"
-      ],
-      "articles": [
-        {
-          "title": "「転スラ」4期、来年7月から第3・4クール連続放送 第5クールは2028年4月",
-          "url": "https://natalie.mu/comic/news/704284",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『転スラ』第4期の続編は来年7月から連続2クール放送 第5クールは2028年4月放送",
-          "url": "https://www.sanyonews.jp/article/2043062?rct",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-23T03:00:00.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-25T15:05:39.673Z",
-    "previousCount": 181,
-    "newCount": 9
+    "previousAt": "2026-12-25T20:31:49.860Z",
+    "previousCount": 130,
+    "newCount": 50
   },
-  "updateGapMin": 334,
-  "nextUpdateAt": "2026-12-26T02:05:49.860Z",
+  "updateGapMin": 326,
+  "nextUpdateAt": "2026-12-26T05:58:58.808Z",
   "items": [
+    {
+      "id": "43d3ad9823b8",
+      "title": "「激泣きした」『劇場版 薬屋のひとりごと』新PV解禁に涙腺崩壊…沐清と2人の母が紡ぐ「親子の絆」に迫る",
+      "url": "https://news.mynavi.jp/article/20261226-5602631/",
+      "host": "news.mynavi.jp",
+      "source": "マイナビニュース",
+      "summary": "",
+      "publishedAt": "2026-12-26T00:09:48.000Z",
+      "image": "https://news.mynavi.jp/article/20261226-5602631/index_images/index.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d40bc237b04c",
+      "title": "「映画内でちゃんと完結してます」劇場版 薬屋のひとりごと 亡妃の秘宝 DOALさんの映画レビュー（感想・評価）",
+      "url": "https://eiga.com/movie/104923/review/07364365/",
+      "host": "eiga.com",
+      "source": "映画.com",
+      "summary": "",
+      "publishedAt": "2026-12-26T00:06:49.000Z",
+      "image": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "eecf71fa228d",
+      "title": "【まおりゅう】ガチャはどれを引くべき？【転スラ】",
+      "url": "https://appmedia.jp/ten-sura-m/27053896",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:58:24.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2023/03/145410_zm20o.webp",
+      "categories": [
+        "game"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "0f37b66f127f",
+      "title": "【まおりゅう】最強戦闘キャラランキング｜最新Tier表【転スラ】",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02NWlZOERiR0pmMHVHV1ozbXMwcXFONWlOcHdUYmVEQVRRQ2t2WlJOYk5qcUdfZmhLTmF2UG41Y2NZdW1aZEc5cTZiZXlUeFhS?oc=5",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:33:34.000Z",
+      "image": "",
+      "categories": [
+        "web"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "daea2b931feb",
+      "title": "アニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』第2クールキービジュアルが公開",
+      "url": "https://ln-news.com/articles/127576",
+      "host": "ln-news.com",
+      "source": "ラノベニュースオンライン",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "image": "https://assets.ln-news.com/images/medias/b6941b76159b4cfe880eafdcc46ab06b.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "5108ca8fee61",
+      "title": "TVアニメ『転生したらスライムだった件 クレイマンREVENGE』のキービジュアル第1弾とPV第1弾、メインキャストが公開",
+      "url": "https://www.appbank.net/2026/12/26/entertainment/anime/3214482.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-0db5d5fcffe24509.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "953bcea24932",
       "title": "【まおりゅう】シャドウ[陰の実力者]の評価とスキル｜陰実コラボ【転スラ】",
@@ -1058,7 +1278,7 @@
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-25T19:28:00.000Z",
+      "publishedAt": "2026-12-25T22:25:30.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/181747_rw8ec.webp",
       "categories": [
         "goods"
@@ -1070,7 +1290,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a7d9624edb89",
@@ -1079,7 +1299,7 @@
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-25T19:01:46.000Z",
+      "publishedAt": "2026-12-25T22:03:32.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2023/03/125103_trvek.webp",
       "categories": [
         "web"
@@ -1093,78 +1313,19 @@
       "isNew": false
     },
     {
-      "id": "eecf71fa228d",
-      "title": "【まおりゅう】ガチャはどれを引くべき？【転スラ】",
-      "url": "https://appmedia.jp/ten-sura-m/27053896",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
+      "id": "f850c290d48a",
+      "title": "『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、なぜか学院で孤高の英雄になってしまった』のコミカライズ連載が開始",
+      "url": "https://ln-news.com/articles/127547",
+      "host": "ln-news.com",
+      "source": "ラノベニュースオンライン",
       "summary": "",
-      "publishedAt": "2026-12-25T17:55:31.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2023/03/145410_zm20o.webp",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "image": "https://assets.ln-news.com/images/medias/72f177454ca64a88b4593b1adbffd432.jpg",
       "categories": [
+        "comic",
         "game"
       ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "0f37b66f127f",
-      "title": "【まおりゅう】最強戦闘キャラランキング｜最新Tier表【転スラ】",
-      "url": "https://appmedia.jp/ten-sura-m/27054868",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-25T17:31:25.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2023/03/125202_3l6dn.webp",
-      "categories": [
-        "web"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "048856b88e3c",
-      "title": "異世界・ファンタジーアニメ4チャンネル | 無料で放送中の番組や配信中の話題作が見放題",
-      "url": "https://abema.tv/now-on-air/isekai-anime-4",
-      "host": "abema.tv",
-      "source": "ABEMA",
-      "summary": "",
-      "publishedAt": "2026-12-25T16:14:20.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
       "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0186bceb4214",
-      "title": "伏瀬先生・もりょ先生・みっつばー先生直筆サイン入りシールをランダムで封入「リムルからのお年玉フェア開催」開催！『転生したらスライムだった件 とある時空の物語１７.（下）』2027年1月15日発売！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000002919_000048095/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-25T15:45:20.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "categories": [
-        "other"
-      ],
-      "works": [
-        "tensura"
-      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
@@ -1191,9 +1352,51 @@
       "isNew": false
     },
     {
+      "id": "7754bb98dbd1",
+      "title": "＜薬屋のひとりごと＞ABEMAアニメ週間ランキング 12週連続首位独走 「追放された転生重騎士」11週ぶりトップ5入り",
+      "url": "https://news.yahoo.co.jp/articles/27d8681ab83780284c3f214ef6fe85aa0aa35dd9/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T13:24:00.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4xuoxJhDrcx0xX0OTliUL6eFi22UFEc0VB8GnQ5GYT8vULMpcwVU8lVdt-gF0l9K2u_ru_IjD1l8lIltVTkyS78IWaVkOGkdAeG25B5q6U_d3BphrZjc9AKC9SwDk2LgPA==",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "24052e87f97d",
+      "title": "『薬屋のひとりごと 亡妃の秘宝』小説が早くも重版決定! 映画では描かれなかったエピソードも収録",
+      "url": "https://article.auone.jp/8c55f100-e9fd-47ed-9541-a2852b319da8",
+      "host": "article.auone.jp",
+      "source": "au Webポータル",
+      "summary": "",
+      "publishedAt": "2026-12-25T13:16:12.000Z",
+      "image": "https://portal.auone.jp/media/thumbnails/2026/12/25/https___news_mynavi_jp_article_20261225-5602217__w1200.webp",
+      "categories": [
+        "book",
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "0ed284ea600d",
       "title": "『転生したらスライムだった件』TVアニメ第1期～第4期全96話＆スピンオフ・OAD、12月27日よりABEMAで一挙放送",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hY1N1RnZZWVFfWkRwdndtSFcyRGZOVHM3SXNQV2FnTnloM0F6U3JFWU1DSWllSWR1UjZsMlJjN2wtLVFhQkhWdWFkYnlfMUhjVkY5QQ?oc=5",
+      "url": "https://news.nicovideo.jp/watch/nw20178700",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -1206,7 +1409,7 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1231,6 +1434,27 @@
       "isNew": false
     },
     {
+      "id": "928f613a5290",
+      "title": "『小説 薬屋のひとりごと 亡妃の秘宝』発売直後の反響で重版決定！ 映画に入りきらなかったエピソードも収録",
+      "url": "https://news.nicovideo.jp/watch/nw20178477?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T12:00:23.000Z",
+      "image": "",
+      "categories": [
+        "book",
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "deea23b44310",
       "title": "『まおりゅう』×『陰実』コラボPart.2にてシャドウ登場【転スラ】",
       "url": "https://dengekionline.com/article/202612/98573",
@@ -1253,14 +1477,54 @@
     {
       "id": "f6713822bad9",
       "title": "異世界道楽に飽きたら、2027年1月にテレビアニメ放送へ",
-      "url": "https://news.dellows.jp/1870932/",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVb0xKR1VFaHptelVpVGFjdWdZU2FQX3FDVTNHYkFJYjZodjctdFpLa2Q2UzJySEFXb3Jvc1FoRjdKajBhQ2s4?oc=5",
       "host": "news.dellows.jp",
       "source": "Dellows News",
       "summary": "",
       "publishedAt": "2026-12-25T11:47:25.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1870932_1.jpg",
+      "image": "",
       "categories": [
         "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "194ad902ee3f",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』若晴、銀山、沐清に焦点を当てた公開後PVが解禁！ Spotifyとのコラボ POPUP イベントも決定",
+      "url": "https://www.pashplus.jp/anime/508856/",
+      "host": "pashplus.jp",
+      "source": "PASH! PLUS",
+      "summary": "",
+      "publishedAt": "2026-12-25T11:40:35.000Z",
+      "image": "https://www.pashplus.jp/wp-content/uploads/02-2586.jpg",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d1902efb66d1",
+      "title": "「小説家になろう」黎明からの名作、２か月連続刊行！！ GCノベルズ新作『テレポーター ～出来損ないの魔法使いは、いずれ神域へと至る～ ２』12月25日発売！",
+      "url": "https://www.asahi.com/and/pressrelease/17059386",
+      "host": "asahi.com",
+      "source": "朝日新聞",
+      "summary": "",
+      "publishedAt": "2026-12-25T11:35:25.000Z",
+      "image": "",
+      "categories": [
+        "book",
+        "web"
       ],
       "works": [],
       "isPR": false,
@@ -1326,6 +1590,88 @@
       "isNew": false
     },
     {
+      "id": "d217c693456e",
+      "title": "「壬氏さまの七星士感が凄くて震える」「サプライズありがとうございます」『ふしぎ遊戯』の作者が描いた『薬屋のひとりごと』壬氏が眼福すぎる | アニメニュース | アニメフリークス",
+      "url": "https://times.abema.tv/articles/-/10300869",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-25T10:03:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/3/f/1200w/img_3fc475fb859abcaa6178d030b2e9c1c555671.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "2ecc59ac8490",
+      "title": "【入場特典リスト 12月最新版】「薬屋のひとりごと」全3種の小冊子配布、原作者書き下ろし短編収録 「映画ちいかわ」新特典は？",
+      "url": "https://anime.eiga.com/news/column/tokuten_list/128198/",
+      "host": "anime.eiga.com",
+      "source": "アニメハック",
+      "summary": "",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "image": "https://media.eiga.com/images/anime/news/128198/photo/d79ace71e0633e45/640.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d5337bc2ab50",
+      "title": "『薬屋のひとりごと』が初週から12週連続1位、『追放された転生重騎士はゲーム知識で無双する』が11週ぶりTOP5入り！12月14日週アニメ週間ランキング発表 | アニメニュース | アニメフリークス",
+      "url": "https://times.abema.tv/articles/-/10300070",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:45:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/1/d/1200w/img_1d3a752d8bdabe56ca5d07dafe6686fd584473.jpg",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "56cd7fc6f83f",
+      "title": "『薬屋のひとりごと』劇場版の小説が発売直後に重版決定 映画は10日間で興行収入21億円突破の大ヒット",
+      "url": "https://www.oricon.co.jp/news/2502574/full/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:44:00.000Z",
+      "image": "https://contents.oricon.co.jp/upimg/news/2503000/2502574/20261225_181842_p_o_12464496.jpg",
+      "categories": [
+        "anime",
+        "book"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "7c4834583008",
       "title": "『転スラ』作者直筆サイン入りのお年玉が当たる？ かなで文庫版の最新刊が1月に刊行 (2026年12月25日掲載)",
       "url": "https://news.livedoor.com/topics/detail/33155956/",
@@ -1344,6 +1690,68 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "54306d013b61",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：小説も大反響 発売後即重版",
+      "url": "https://mantan-web.jp/article/20261225dog00m200059000a.html",
+      "host": "mantan-web.jp",
+      "source": "MANTAN WEB",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:12:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/25/20261225dog00m200059000a/001.jpg",
+      "categories": [
+        "book",
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "cb35beecd92c",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝＞小説も大反響 発売後即重版 (MANTANWEB)",
+      "url": "https://news.yahoo.co.jp/articles/4ad3d5486040fedf7d5ae8c76a2c8acf3cb40861/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:12:00.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4-4QDtzZpKg7OkSwv245Wy-ZeWYhAlYUaV0Z2Otm_OQUBXtlExa87qvOgENs9mqD_YCoL9ZmMlLkMjimg_y6k-EWR73vDzAMmqmIA3keLk1FWwxj_sZvTxzPI5UYbhcozg==",
+      "categories": [
+        "book",
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "40b9a2b95600",
+      "title": "『薬屋のひとりごと』壬氏を『ふしぎ遊戯』渡瀬悠宇先生が描く 「お美しすぎる」と反響（1/2 ページ）",
+      "url": "https://magmix.jp/post/392571",
+      "host": "magmix.jp",
+      "source": "マグミクス",
+      "summary": "",
+      "publishedAt": "2026-12-25T09:10:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "8bdad10a76fc",
@@ -1366,25 +1774,22 @@
       "isNew": false
     },
     {
-      "id": "e58603e90a9a",
-      "title": "【モンスト】リセマラ・ガチャ当たりランキング｜無職転生第1弾を反映【11/30更新】",
-      "url": "https://appmedia.jp/monst/7973",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
+      "id": "c25913e28d02",
+      "title": "U-NEXT、冬アニメ配信ラインナップを発表！『ひらやすみ』『異世界転生騒動記』など独占・地上波先行配信をチェック",
+      "url": "https://gamebiz.jp/news/437266",
+      "host": "gamebiz.jp",
+      "source": "gamebiz【ゲームビズ】",
       "summary": "",
-      "publishedAt": "2026-12-25T08:48:46.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2015/07/182752_7xay5.png",
+      "publishedAt": "2026-12-25T08:38:00.000Z",
+      "image": "https://i3.gamebiz.jp/media/606d2135-f581-46a4-826f-01716e7cbcd8.png",
       "categories": [
-        "game",
-        "web"
+        "anime"
       ],
-      "works": [
-        "mushoku"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "d4d3ad55774a",
@@ -1425,24 +1830,24 @@
       "isNew": false
     },
     {
-      "id": "d8532c2a4e11",
-      "title": "無職転生Ⅲ ～異世界行ったら本気だす～ #1〜14【無料ビデオ1週間】",
-      "url": "https://abema.tv/channels/special-plus-7/slots/9xmekNTJE6ytLP",
-      "host": "abema.tv",
-      "source": "ABEMA",
+      "id": "ac3667ec522b",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』|ytvウェブマガジン",
+      "url": "https://www.ytv.co.jp/webmagazine/movie/946_muljxjrmfrprd33a.html",
+      "host": "ytv.co.jp",
+      "source": "読売テレビ",
       "summary": "",
-      "publishedAt": "2026-12-25T07:03:50.000Z",
-      "image": "",
+      "publishedAt": "2026-12-25T07:12:21.000Z",
+      "image": "https://www.ytv.co.jp/webmagazine//webmagazine/movie/images/main/946_muljxjrmfrprd33a_main_5vscdn9p126kxi6jpc7vaaeeojcq4c.jpg",
       "categories": [
-        "other"
+        "anime"
       ],
       "works": [
-        "mushoku"
+        "kusuriya"
       ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "9eda0da17664",
@@ -1465,12 +1870,12 @@
     {
       "id": "4b263c2f5322",
       "title": "『転生したらスライムだった件 魔王と竜の建国譚』×『陰の実力者になりたくて！』コラボに新キャラクター「シャドウ」が登場！",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNWhVTlROQUFmTDFkeElpWG1FT1R2dmdLZWRraHpockhrblh5SWtzRlE3eXVfSEJpc0l5MldSaFFoRkNLTldyRTlBMXpCV2xoZmwwUGphTUt3dw?oc=5",
+      "url": "https://gamewith.jp/gamedb/6668/articles/67973",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-25T06:46:40.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/6668/rectangle/67973.png?t=1798182097",
       "categories": [
         "goods"
       ],
@@ -1479,29 +1884,27 @@
         "kagejitsu"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
     {
-      "id": "1e9aef943e41",
-      "title": "【ABEMA】アニメ350作品以上を無料放送する特別企画「年末年始 アニメ無料大放出祭」を開催…『薬屋のひとりごと』『呪術廻戦』『クレヨンしんちゃん』など",
-      "url": "https://times.abema.tv/visions/articles/-/10299075",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
+      "id": "a6c4035d6fd6",
+      "title": "TVアニメ『異世界マンチキン』、青木瑠璃子と古川慎が追加キャストに 配信情報と声優陣のYouTube番組11夜連続公開も発表",
+      "url": "https://www.at-s.com/media/articles/anime/isekai-munchkin-additional-cast-streaming-youtube/",
+      "host": "at-s.com",
+      "source": "アットエス",
       "summary": "",
-      "publishedAt": "2026-12-25T05:37:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/6/9/-/img_69d53bbf24621e3123cc427072a10aa2443679.jpg",
+      "publishedAt": "2026-12-25T06:34:31.000Z",
+      "image": "",
       "categories": [
         "anime"
       ],
-      "works": [
-        "kusuriya"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "cc978f869f3b",
@@ -1517,26 +1920,6 @@
       ],
       "works": [
         "tenken"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cd1ae87e9a92",
-      "title": "「無職転生～異世界行ったら本気だす～クロニクル・オブ・エコーズ」に[雅な佳人]ロキシーが12月29日に登場！シナリオイベント「ロキシーとマッキーラット」も同時開催",
-      "url": "https://www.gamer.ne.jp/news/202612250009/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-25T05:04:07.000Z",
-      "image": "",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "mushoku"
       ],
       "isPR": false,
       "viaGoogle": false,
@@ -1603,6 +1986,48 @@
       "isNew": false
     },
     {
+      "id": "70ccac3c8bcb",
+      "title": "ABEMAアニメ週間ランキング、『薬屋のひとりごと』が12週連続1位 『追放された転生重騎士』が11週ぶりTOP5入り",
+      "url": "https://www.at-s.com/media/articles/anime/abema-anime-weekly-ranking-20261214/",
+      "host": "at-s.com",
+      "source": "アットエス",
+      "summary": "",
+      "publishedAt": "2026-12-25T03:38:11.000Z",
+      "image": "",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ee25173e91bd",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開後PV到着 SpotifyとのコラボPOPUPイベント開催決定 (クランクイン！)",
+      "url": "https://news.yahoo.co.jp/articles/194841db3d4fad8259e5d08741b04f554e50a13e/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T03:15:00.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ42SKdLayUXPRmYdLYXsd712X1IHpAcN77hdR8MegLbtgs7AyXU4d-wuFHWNDC1HJU4Krmaz_OzgEbEqa-p0bvNcrhMWuhX9IANPIS88B4tip",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "ad974bd8a2f3",
       "title": "第五回一二三書房Web小説大賞『コミカライズ賞』受賞作！『サラリーマン、異世界で飯を食べる』コミック1巻が本日発売",
       "url": "https://prtimes.com/main/html/rd/p/000001278.000021592.html",
@@ -1662,12 +2087,12 @@
     {
       "id": "e1e0d46625d8",
       "title": "『無職転生 〜異世界行ったら本気だす〜 クロニクル・オブ・エコーズ』期間限定★5キャラ「[雅な佳人] ロキシー」が登場！",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XN3hHUlFHSEFpSWt3TENxeW81QzVWMjI5ZEUxRXZuNHFXa1hBMFRYSGZfWWtXRGxvN3RyMEVLa2RVUWxlamRZNTdvekJxTzRZbno5R0FyenlYTnc?oc=5",
+      "url": "https://gamewith.jp/gamedb/15536/articles/67948",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-25T02:24:19.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/15536/rectangle/67948.png?t=1798165465",
       "categories": [
         "other"
       ],
@@ -1675,9 +2100,30 @@
         "mushoku"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f24ca81f3d18",
+      "title": "『劇場版 薬屋のひとりごと』新たな映像解禁 Spotifyとのコラボも決定",
+      "url": "https://lp.p.pia.jp/article/news/530459/index.html?detail",
+      "host": "lp.p.pia.jp",
+      "source": "ぴあエンタメ情報",
+      "summary": "",
+      "publishedAt": "2026-12-25T02:20:00.000Z",
+      "image": "https://lp.p.pia.jp/shared/materials/b23ba022-eef4-4b21-b28e-48b66323dda4/origin.jpg",
+      "categories": [
+        "anime",
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "905537ba9ad4",
@@ -1699,6 +2145,46 @@
       "isNew": false
     },
     {
+      "id": "237574caa188",
+      "title": "『ふしぎ遊戯』作者が描く『薬屋のひとりごと』壬氏にネット騒然「星宿思い出す」「美の暴力すぎる」 2作品の美男子に共通点?",
+      "url": "https://www.oricon.co.jp/news/2502239/photo/2/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T02:15:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "3e15b8afe5d3",
+      "title": "米津玄師『薬屋のひとりごと』と響き合う「春が灯り」 人々の思いを優しくすくい上げ、大切な誰かへの願いを灯す一曲",
+      "url": "https://news.yahoo.co.jp/articles/553e429b34b2926d1b39c4761e7b8818c1792621",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-25T01:51:10.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00010016-realsound-000-1-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "d36cfc9a71c6",
       "title": "電子書店でも大人気! 異世界ファンタジーコミック大ヒットシリーズ続巻 他「グラストCOMICS」 新刊7作品 購入特典付きで12月25日(金)発売！",
       "url": "https://prtimes.com/main/html/rd/p/000002341.000000607.html",
@@ -1716,6 +2202,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b3d6ef6b7e24",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝＞“親から子へ託された深い愛”と“秘密” 心揺さぶられるPV公開 (MANTANWEB)",
+      "url": "https://news.yahoo.co.jp/articles/fd5fa9f8a689371658b74dac5da74601a2a4d7d7/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T23:04:00.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ44g4ahXenzbWGK6H6ignLu_Ym739USk-iskr2pNlONUsyFF6a04cDGL2M6ehSal6WcK87Z1kKfP3Jq1nc9lXj-kzkAorIdH744AOVo9fIVpcQe3E8K3SBLRWow7wapIyfg==",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "6ed8675786fa",
@@ -1757,6 +2263,106 @@
       "isNew": false
     },
     {
+      "id": "6585f88dbb69",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：“親から子へ託された深い愛”と“秘密” 心揺さぶられるPV公開",
+      "url": "https://mantan-web.jp/article/20261224dog00m200119000a.html",
+      "host": "mantan-web.jp",
+      "source": "MANTAN WEB",
+      "summary": "",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/24/20261224dog00m200119000a/001.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "b67ec0f7f4fa",
+      "title": "劇場版『薬屋のひとりごと』公開後PV解禁 「あの日、2人が隠した秘密は──」切ない親子の絆描く",
+      "url": "https://www.oricon.co.jp/news/2502275/full/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "image": "https://contents.oricon.co.jp/upimg/news/2503000/2502275/20261224_214603_p_o_69239658.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "5ea161664399",
+      "title": "関連動画 | 劇場版『薬屋のひとりごと』公開後PV解禁 「あの日、2人が隠した秘密は──」切ない親子の絆描く",
+      "url": "https://www.oricon.co.jp/news/2502275/embed/video/?anc",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "0659e9516164",
+      "title": "『薬屋のひとりごと』がSpotifyとコラボ、渋谷に「猫猫の音薬局」開局 “症状”に合わせて楽曲を“処方”",
+      "url": "https://www.oricon.co.jp/news/2502283/photo/3/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "image": "",
+      "categories": [
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "fe90d89fc719",
+      "title": "『薬屋のひとりごと』猫猫の壬氏LOVEは「2ミリぐらい」 悠木碧＆大塚剛央が名コンビの歩みを振り返り！【インタビュー前編】",
+      "url": "https://news.yahoo.co.jp/articles/93025b2eff8f30f8c5fd104ea70c48552be7647e/images/002",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T22:52:58.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4xuCjvqxB7kIKyMibmO5CVgIQE7q6fv4Kx2wWAWx6-taYon2-h9_zZnyDg-b1-PE-mU3DJE6D9AjZnuT9X5pKfg-1Vs_4oXrrzCpIiL5XlSe",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "544bfcd56eb8",
       "title": "『転スラ』リムル奮闘！シオンは能力進化 第95話あらすじ＆場面カット公開",
       "url": "https://www.sanyonews.jp/article/1989093?kw",
@@ -1775,26 +2381,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "6058841447db",
-      "title": "画像ページ (4/10) 【Kindleで実質半額】『チ。』『ニセモノの錬金術師』『本好きの下剋上』が50％ポイント還元【漫画セール情報】",
-      "url": "https://www.famitsu.com/article/images/202612/97365/964717",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-24T19:51:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97365/a799bad5a3b514f096e69bbc4a7896cd9.jpg?x=1280",
-      "categories": [
-        "comic"
-      ],
-      "works": [
-        "honzuki"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "549df7908e09",
@@ -1875,9 +2461,29 @@
       "isNew": false
     },
     {
+      "id": "1f7b7a701f62",
+      "title": "京急「薬屋のひとりごと」コラボSNS企画延期 京成線の脱線事故受け フリーパス・駅名看板は予定通り（スポニチアネックス）",
+      "url": "https://news.yahoo.co.jp/articles/a41e0c50b31b3aa072a522289d41084a7b530d43",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T14:26:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000125-spnannex-000-25-view.jpg?exp=10800",
+      "categories": [
+        "goods"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b3bc29601155",
       "title": "ABEMA「年末年始 アニメ無料大放出祭」開催 『薬屋のひとりごと』『呪術廻戦』『リゼロ』など350作品以上を無料放送",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeDcxZmF2UGNENGczb0owekU0UnZCcTJzeTNESTUxUWlGZ0dRYVNfNWt6ejE4Z3FOLUZNa3MtUTIxY0x3M0h6dzBPRGtLcHZSNnFtSWo2NEFtRk5IRkZfUGpLVjJ5Zy1QbzFiZVdObmlTUzl3aTBKMDZnUktrcUU?oc=5",
+      "url": "https://www.at-s.com/media/articles/anime/abema-anime-daihoshutsusai-2026/",
       "host": "at-s.com",
       "source": "アットエス",
       "summary": "",
@@ -1891,7 +2497,7 @@
         "kusuriya"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1993,14 +2599,34 @@
       "isNew": false
     },
     {
+      "id": "c2e1ac6233c1",
+      "title": "『転生したら剣でした』アニメ第3期制作決定 初アニメ化から4年、第2期の終了直後に発表",
+      "url": "https://0115765.com/archives/219190",
+      "host": "0115765.com",
+      "source": "オタク総研",
+      "summary": "",
+      "publishedAt": "2026-12-24T11:00:41.000Z",
+      "image": "https://0115765.com/wp-content/uploads/2026/12/og-image-219190-1798058546-1024x576.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tenken"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "faa521e40623",
       "title": "「転スラ」第4期、第3～5クールの放送時期が決定 スピンオフ「クレイマンREVENGE」メインキャストも発表",
-      "url": "https://news.nicovideo.jp/watch/nw20173489?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "url": "https://anime.eiga.com/news/128176/",
+      "host": "anime.eiga.com",
+      "source": "アニメハック",
       "summary": "",
-      "publishedAt": "2026-12-24T11:03:40.000Z",
-      "image": "",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "image": "https://media.eiga.com/images/anime/news/128176/photo/94cf16bddbfa5941/640.jpg",
       "categories": [
         "anime"
       ],
@@ -2091,26 +2717,24 @@
       "isNew": false
     },
     {
-      "id": "b3da4b49d77d",
-      "title": "『薬屋のひとりごと』『無職転生III』『Dr.STONE SCIENCE FUTURE』…2026年のナンバーワンアニメはどれだ!? みんなで決めるアニメランキングへの投票を受付中",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wOGY1bGx4QjNjUUc3dzgwaURGUnNyd2RVYThHOHB1ajFjdWRJNGU2YjRJRzdXSHRXeDVIYkF2VGgxQy1kWXdHV0YtZkdYQQ?oc=5",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
+      "id": "2e5163e3307b",
+      "title": "「転生したら剣でした」第3期が製作決定 バルボラ編の開幕告げるCM公開 : ニュース",
+      "url": "https://anime.eiga.com/news/128192/",
+      "host": "anime.eiga.com",
+      "source": "アニメハック",
       "summary": "",
-      "publishedAt": "2026-12-24T09:43:31.000Z",
-      "image": "",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "image": "https://media.eiga.com/images/anime/news/128192/photo/942809179321ffe0/640.jpg",
       "categories": [
-        "anime",
-        "web"
+        "anime"
       ],
       "works": [
-        "mushoku",
-        "kusuriya"
+        "tenken"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "696c38cb1ba5",
@@ -2131,17 +2755,16 @@
       "isNew": false
     },
     {
-      "id": "6a15d6755fbf",
-      "title": "「異世界マンチキン」に青木瑠璃子＆古川慎 オリジナル番組をYouTubeで11夜連続配信（コミックナタリー）",
-      "url": "https://news.yahoo.co.jp/articles/be55f555bd5b36390878a35774902c8c426c659f",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "e72ff45d5404",
+      "title": "TVアニメ『異世界マンチキン』追加キャストに青木瑠璃子、古川慎決定！YouTubeオリジナル番組11夜連続公開決定",
+      "url": "https://spice.eplus.jp/articles/351502",
+      "host": "spice.eplus.jp",
+      "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
-      "publishedAt": "2026-12-24T09:01:15.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000143-nataliec-000-1-view.jpg?exp=10800",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "image": "https://spice.eplus.jp/images/AgMCkNRPuU8FpUOzGDrqmsW1XM2MFCczB9LfmOqrOwpdUW9h2P6lcFW4fuOygj7b",
       "categories": [
-        "anime",
-        "comic"
+        "anime"
       ],
       "works": [],
       "isPR": false,
@@ -2150,11 +2773,11 @@
       "isNew": false
     },
     {
-      "id": "e72ff45d5404",
-      "title": "TVアニメ『異世界マンチキン』追加キャストに青木瑠璃子、古川慎決定！YouTubeオリジナル番組11夜連続公開決定",
-      "url": "https://spice.eplus.jp/articles/351502",
-      "host": "spice.eplus.jp",
-      "source": "エンタメ特化型情報メディア スパイス",
+      "id": "6a15d6755fbf",
+      "title": "「異世界マンチキン」に青木瑠璃子＆古川慎 オリジナル番組をYouTubeで11夜連続配信",
+      "url": "https://natalie.mu/comic/news/704611",
+      "host": "natalie.mu",
+      "source": "ナタリー",
       "summary": "",
       "publishedAt": "2026-12-24T09:00:00.000Z",
       "image": "",
@@ -2166,6 +2789,24 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "1e5bbd4800ae",
+      "title": "冬アニメ『異世界マンチキン』追加声優に青木瑠璃子・古川慎",
+      "url": "https://www.animatetimes.com/news/details.php?id",
+      "host": "animatetimes.com",
+      "source": "アニメイトタイムズ",
+      "summary": "",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "image": "https://www.animatetimes.com/img/ogimage.png",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "65e79aafee2f",
@@ -2227,12 +2868,12 @@
     {
       "id": "ff74b911b3b3",
       "title": "劇場版 陰の実力者になりたくて！ 残響編：映画・アニメ",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVlIzZlpubkd1QnlqcjUyTGVId3kxODFGSm50SVZLNkhSZFhOV2VEQktYVzBpeHZmUk1fSUVVN3g0TkFtTWIxTEpqeFFCeVlKM0VMR3pRbS0?oc=5",
+      "url": "https://www.kadokawa.co.jp/product/video2772/",
       "host": "kadokawa.co.jp",
       "source": "KADOKAWAオフィシャルサイト",
       "summary": "",
       "publishedAt": "2026-12-24T07:35:14.000Z",
-      "image": "",
+      "image": "https://static.kadokawa.co.jp/assets/images/202612/o/9ea220fc3ea4eb8f124616095a238762.jpg",
       "categories": [
         "anime"
       ],
@@ -2240,9 +2881,27 @@
         "kagejitsu"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "f16fd4ef365c",
+      "title": "アニメギルド＞『異世界転生騒動記』｜アニメ・キッズ",
+      "url": "https://www.bsfuji.tv/soudouki/pub/index.html",
+      "host": "bsfuji.tv",
+      "source": "BSフジ",
+      "summary": "",
+      "publishedAt": "2026-12-24T07:26:31.000Z",
+      "image": "https://www.bsfuji.tv/top/index/img/sns_img.png",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "170a6a498383",
@@ -2307,12 +2966,12 @@
     {
       "id": "1fb1a35b1cef",
       "title": "【DbD】「陰の実力者」の性能と効果解説【デッドバイデイライト】",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yOWdFWUM3ZUJwSG9LcHpnX1pQT1dLSUExb1g3V3gwYUo1S1VENU13dTVsS0d2TnljcXpDV3MzZk9ISUppSE1oUnNHUWJIdkJESTJpUkRfUk12NERBYUk2VThB?oc=5",
+      "url": "https://kamigame.jp/dbd/page/250719165885761483.html",
       "host": "kamigame.jp",
       "source": "神ゲー攻略",
       "summary": "",
       "publishedAt": "2026-12-24T04:31:03.000Z",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/A8e5d-fqNVK4a9xM6GAyIU0G_NGsOscpWO16tHP5OuuU7TZGUvH2_lqL3jRSKr5BOF4ebwTsHSod9WeCHsvXVE30zxesydrsOowiQg5mZuPHOQ=s0",
       "categories": [
         "goods"
       ],
@@ -2320,19 +2979,19 @@
         "kagejitsu"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e08615efc20e",
       "title": "『転スラ』第4期第3クールのティザービジュアル公開 第5クールまでの放送情報も（リアルサウンド）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11dDhRV1NTTUNNNXJMR29EODYxNDN2UXJwQzRqR0o0YzFiNm5zZmJGRlhQLWx1OF9nNm03WkZYNTlNN1ZlRFNXN3czX1hxRExyNVMwOGR2OVQ5UHFFME9rQ0N4anFKMUNNb3ItTDZRX2E0R1lFNEpkNHBJM2hiZUE?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/2eea75bd9cd0b8806163c1a327559f6473b779b4",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-24T04:30:29.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010034-realsound-000-1-view.jpg?exp=10800",
       "categories": [
         "anime"
       ],
@@ -2340,28 +2999,49 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
     {
-      "id": "d1902efb66d1",
-      "title": "「小説家になろう」黎明からの名作、２か月連続刊行！！ GCノベルズ新作『テレポーター ～出来損ないの魔法使いは、いずれ神域へと至る～ ２』12月25日発売！",
-      "url": "https://www.asahi.com/and/pressrelease/17059386",
-      "host": "asahi.com",
-      "source": "朝日新聞",
+      "id": "53d6845df148",
+      "title": "芦田愛菜主演『薬屋のひとりごと』“イケメン宦官の側近”役に注目「いい枯れ具合」「合うと思う」（マグミクス）",
+      "url": "https://news.yahoo.co.jp/articles/6ae06a4cbe328d19d6424696b320de8b005e0948",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-24T04:22:53.000Z",
-      "image": "",
+      "publishedAt": "2026-12-24T04:17:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00392308-magmix-000-26-view.jpg?exp=10800",
       "categories": [
-        "book",
-        "web"
+        "other"
       ],
-      "works": [],
+      "works": [
+        "kusuriya"
+      ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "5ec327706bca",
+      "title": "実写版『薬屋のひとりごと』猫猫が仕えた“妃”たちキャストに注目「雰囲気がぽい」「適任かな」（マグミクス）",
+      "url": "https://news.yahoo.co.jp/articles/2470a31ecbccff92c49e2e664548cc77b297204b",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T04:13:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00391818-magmix-000-25-view.jpg?exp=10800",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "7138123603a7",
@@ -2400,14 +3080,52 @@
       "isNew": false
     },
     {
+      "id": "15cc8d38a134",
+      "title": "アニメ『刃牙道』×アニメ『バキ外伝 烈海王は異世界転生しても一向にかまわんッッ』合同記者会見ッッ！",
+      "url": "https://t.co/P8O31Q9rGo",
+      "host": "t.co",
+      "source": "Howl.link",
+      "summary": "",
+      "publishedAt": "2026-12-24T03:00:36.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "c29b9ca99316",
+      "title": "MFブックス×コンテンツプリントサービス「無職転生」の新規商品を2026年12月24日（木）より販売開始！",
+      "url": "https://news.nicovideo.jp/watch/nw20170927?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-24T02:45:23.000Z",
+      "image": "",
+      "categories": [
+        "book"
+      ],
+      "works": [
+        "mushoku"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "1db82d36edd4",
       "title": "アニメ『転スラ』第4期第3クールティザービジュアル＆第5クールまでの放送情報解禁！ 『クレイマンREVENGE』のPV第1弾も公開",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FTVdBTkZPZGZXY1FuSkJaSXV5ck54QmJQS2ZOek05TG9ON0pMMFRkRDMwcTJjblZaUWlyOTN6WjRWRzA0dFN2WmMyanlQZw?oc=5",
+      "url": "https://www.pashplus.jp/anime/508592/",
       "host": "pashplus.jp",
       "source": "PASH! PLUS",
       "summary": "",
       "publishedAt": "2026-12-24T02:36:30.000Z",
-      "image": "",
+      "image": "https://www.pashplus.jp/wp-content/uploads/c5ebed73a902c00afc803d3a5bafcdc0.jpg",
       "categories": [
         "anime"
       ],
@@ -2415,9 +3133,29 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "46ca8bb793fa",
+      "title": "『転スラ』魔王レオン動く！グランベルの軍勢も攻め入る 第89話あらすじ＆場面カット解禁",
+      "url": "https://www.sanyonews.jp/article/1962182?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-24T01:41:44.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/2/2/b/9/22b9c923dbfb3d78eddefbc250b30004_1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "d791f0def4ab",
@@ -2458,46 +3196,6 @@
       "isNew": false
     },
     {
-      "id": "4870d15384fb",
-      "title": "MFブックス×コンテンツプリントサービス『無職転生』新規商品追加",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44bDN4M2xCMGNwSUJKSndtZzY1Yk1vVkxXUlZFYXVnSnJTT1h3RjFCZk9sdjl5QjY1a3BfRXBycFpKaVV0bk5iQTQ2VjN6dHNCa1hEYWswV1RmUDFPSkZHUEdDdFk3ZTRaOVk4?oc=5",
-      "host": "animatetimes.com",
-      "source": "アニメイトタイムズ",
-      "summary": "",
-      "publishedAt": "2026-12-24T01:00:00.000Z",
-      "image": "",
-      "categories": [
-        "book"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c29b9ca99316",
-      "title": "MFブックス×コンテンツプリントサービス「無職転生」の新規商品を2026年12月24日（木）より販売開始！",
-      "url": "https://www.sankei.com/pressrelease/prtimes/UPMDJDUDCBKMBG2X6M7XKVLJ5U/",
-      "host": "sankei.com",
-      "source": "産経ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-24T01:00:00.000Z",
-      "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2F7TGOU5LAFROHHCSJXWPZFL4BRE?auth=90f10d146cd600fe4fb94ca04b4c3c80987ee9fc132a091e75d5497c6de2e4c7&quality=50&smart=true&width=1200&height=675",
-      "categories": [
-        "book"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "4519cddd4169",
       "title": "『リゼロ』全85話＆OVA2作品がABEMAで無料配信中【Re:ゼロから始める異世界生活】",
       "url": "https://dengekionline.com/article/202612/98350",
@@ -2520,12 +3218,12 @@
     {
       "id": "0b6d58394522",
       "title": "【スタレゾ】『転生したらスライムだった件』コラボ情報まとめ【ブループロトコル：スターレゾナンス】",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02czR4NzY3ZlY3RUcwRmVjWTc2dkFPN1JPMGJnVU5PdEVZaDN3dGRaVXNBWDFCS0FDd0F4c3Y1bzY5dVVkR2c?oc=5",
+      "url": "https://gamewith.jp/bpsr/594064",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-23T23:07:34.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/594064.png?date=1798062871",
       "categories": [
         "goods"
       ],
@@ -2533,9 +3231,51 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b3da4b49d77d",
+      "title": "『薬屋のひとりごと』『無職転生III』『Dr.STONE SCIENCE FUTURE』…2026年のナンバーワンアニメはどれだ!? みんなで決めるアニメランキングへの投票を受付中",
+      "url": "http://www.excite.co.jp/news/article/pashplus_EXCITE_508666/",
+      "host": "excite.co.jp",
+      "source": "Excite エキサイト",
+      "summary": "",
+      "publishedAt": "2026-12-23T22:34:19.000Z",
+      "image": "https://s.eximg.jp/exnews/feed/pashplus/dc/pashplus_EXCITE_508666/pashplus_EXCITE_508666_1.jpg",
+      "categories": [
+        "anime",
+        "web"
+      ],
+      "works": [
+        "mushoku",
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "4f10b34ec6a5",
+      "title": "『ホタルの嫁入り』作者が『薬屋のひとりごと』を描いたら…「やばい上手すぎ」「猫猫がめちゃくちゃ綺麗」海外からも絶賛の声",
+      "url": "https://news.yahoo.co.jp/articles/21f67619f799409bf44be6743be77a22c02966a1",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T22:05:01.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-10062832-bfj-000-2-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f9c0a7eac1cd",
@@ -2558,34 +3298,14 @@
       "isNew": false
     },
     {
-      "id": "991aef7c7130",
-      "title": "劇場版 陰の実力者になりたくて！ 残響編",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxdFAzV2RfOVlsTEozNXNkMTlJYVM1VnR2WmNESTlHdmR2UGhVcGN2UHhFZ2d6UW5OQ0VtYUZ5bjB6M1NuSTFLd2xmbzFKU3VmNDE1TXBZZmpScWhSbXRv?oc=5",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-23T16:33:42.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "kagejitsu"
-      ],
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "fc2e4124eb4b",
       "title": "TVアニメ『転生したら剣でした』第三期制作決定！第三期制作決定イラスト＆制作決定CMを公開！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95WHZmSENPZ2ZWMG92MWhad3AwZTBDcHNhQjVwSDNlOTdGb3dGbEdodTlhV0d4UE1WeHhrS0xERWV5RFFRVDFSaVppUnVtMmRWN1VLRVVwQk9HYWVjR0JGQVRlNEVzLVlNdkZ3?oc=5",
+      "url": "https://prtimes.com/main/html/rd/p/000002921.000048095.html",
       "host": "prtimes.com",
       "source": "PR TIMES",
       "summary": "",
       "publishedAt": "2026-12-23T15:30:02.000Z",
-      "image": "",
+      "image": "https://prcdn.freetls.fastly.net/release_image/48095/2921/48095-2921-66696dc0adbb3a7275c242707306ed2f-1316x740.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "categories": [
         "anime"
       ],
@@ -2593,9 +3313,9 @@
         "tenken"
       ],
       "isPR": true,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dc82d3c0aa21",
@@ -2620,7 +3340,7 @@
     {
       "id": "4742aee5d7ad",
       "title": "アニメ「転生したら剣でした」第3期制作決定、記念イラストに謎の人物（動画あり）",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1NkROWjRGOU5SZ2hJQXZ6d19EQWlELUZZYkFrMkVWMUZJWm8xNG9RU1NOaW1zbzVBV1poTTRfalhacnJ4WDFlaWFkQXk?oc=5",
+      "url": "https://natalie.mu/comic/news/704451",
       "host": "natalie.mu",
       "source": "ナタリー",
       "summary": "",
@@ -2633,19 +3353,19 @@
         "tenken"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "f6767d06edd4",
       "title": "画像ページ (1/10) 【Kindleで実質半額】『メダリスト』『異世界居酒屋「のぶ」』『陰の実力者になりたくて！』『幼女戦記』が50％ポイント還元【漫画セール情報】",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yYlZCbmZicTFuRWpxU2ZqMUM2bGpZd2RKd0F2cDUtNFBxb1NXajNudUxUNlduNmpIUU9jcU55di1SSFVLVExNZFg1LUFsY2xNV3VvTzVHM09JMkhMV1N4MDJxamcyRFRPZlE?oc=5",
+      "url": "https://www.famitsu.com/article/images/202612/97786/968657",
       "host": "famitsu.com",
       "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-23T15:02:00.000Z",
-      "image": "",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97786/af3ccdd27d2000e3f9255a7e3e2c48800.jpg?x=1280",
       "categories": [
         "comic"
       ],
@@ -2653,7 +3373,7 @@
         "kagejitsu"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2698,6 +3418,83 @@
       "isNew": false
     },
     {
+      "id": "ca34e1e23418",
+      "title": "アニメ『異世界魔王と召喚少女の奴隷魔術ULT』あらすじ・声優キャスト解説！第3期は2027年放送、水中雅章ら続投",
+      "url": "https://ciatr.jp/topics/341259",
+      "host": "ciatr.jp",
+      "source": "ciatr[シアター]",
+      "summary": "",
+      "publishedAt": "2026-12-23T12:57:12.000Z",
+      "image": "https://images.ciatr.jp/2026/12/w_828/pE6LXa0bUsm33Y4gKHfbGUDgJ7iC0asAUc8HA4ZJ.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d9f85e2754c5",
+      "title": "『薬屋のひとりごと』『呪術廻戦』『リゼロ』など350作品以上がABEMAで年末年始に無料放送。大晦日からは『金田一少年の事件簿』の全話年越し無料一挙放送も実施",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0cnV1UURGWEVQOEVmZ09KclozQTA0blFTa19kMlVVcF9DMTlFYzRJalNvbUFHWEJKcmNYblB3NXFyRnBQTkhBRkNXcXNOM01BbmFOUkFnMmRMQlhBT0g3MHU0TXExNTBqU0E?oc=5",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-23T12:50:00.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "rezero",
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "b788a84abd47",
+      "title": "世界最高の暗殺者、異世界貴族に転生する",
+      "url": "https://tver.jp/episodes/ept91qzhai",
+      "host": "tver.jp",
+      "source": "TVer",
+      "summary": "",
+      "publishedAt": "2026-12-23T12:19:45.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "14b163e608a4",
+      "title": "TVアニメ『転生したらスライムだった件 第4期』第4期第3クールティザービジュアル＆第5クールまでの放送情報解禁！",
+      "url": "https://news.nicovideo.jp/watch/nw20168409?from",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T12:15:20.000Z",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "48b5ab7a171b",
       "title": "『Re:ゼロから始める異世界生活』TVアニメ第1期〜第4期全85話＆OVA2作品、12月23日よりABEMAで一挙放送",
       "url": "https://times.abema.tv/articles/-/10300087",
@@ -2719,13 +3516,13 @@
     },
     {
       "id": "9de935600c74",
-      "title": "“分割5クール”超特大企画の『転スラ』第4期、3＋4クールは27年後半に連続放送 最終クールは再来年に (オタク総研)",
-      "url": "https://news.yahoo.co.jp/articles/24054e7f4344467bdd721064f1728c2a5f066853/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "title": "“分割5クール”超特大企画の『転スラ』第4期、3＋4クールは27年後半に連続放送 最終クールは再来年に",
+      "url": "https://news.infoseek.co.jp/article/otakulab_219087/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-23T11:44:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4206uxXKp0tfa9MZQLTZFyNsJWC1v2fGXG4J1e-5s1HA5jK0nTw9GpPs0clL5BNIRPQH13HXYk8qbBsE2njvszMSpX7R6ze5rdNPJMeqUGsczY0EViTk7HMvjreLMRy5yQ==",
+      "publishedAt": "2026-12-23T11:43:48.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/otakulab/otakulab_219087_0-enlarge.jpg",
       "categories": [
         "anime"
       ],
@@ -2738,72 +3535,47 @@
       "isNew": false
     },
     {
-      "id": "01e764e68ee8",
-      "title": "【モンスト】フィッツは買うべき？｜無職転生コラボ",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587659",
-      "host": "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp",
-      "source": "GameWith",
+      "id": "ddedc8207207",
+      "title": "猫猫が妖艶な舌なめずり！壬氏への反撃キスに「艶っぽくて美しい」「『これ、毒です』を連想させる」アニメ『薬屋のひとりごと』第60話（ABEMA TIMES）",
+      "url": "https://news.yahoo.co.jp/articles/578b31e5bf363f59e5c0bbebe7110a6dfab1c2f2",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-23T09:55:29.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587659.png?date=1794485079",
+      "publishedAt": "2026-12-23T10:21:16.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-10299732-abemad-000-1-view.jpg?exp=10800",
       "categories": [
-        "game",
-        "goods"
+        "anime"
       ],
       "works": [
-        "mushoku"
+        "kusuriya"
       ],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "d32704a38a90",
-      "title": "【モンスト】無職転生コラボの当たりキャラ｜ガチャは引くべき？",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587661",
-      "host": "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp",
-      "source": "GameWith",
+      "id": "2429ef587724",
+      "title": "TVアニメ「世界最高の暗殺者、異世界貴族に転生する Season2」二次利用ガイドラインに関するお知らせ Notice Regarding the Secondary Use Guidelines for the TV Anime",
+      "url": "https://t.co/uXRtpkjZsA",
+      "host": "t.co",
+      "source": "Howl.link",
       "summary": "",
-      "publishedAt": "2026-12-23T09:55:02.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/587661.png?date=1794487648",
-      "categories": [
-        "game",
-        "goods"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "af52b9aef2cc",
-      "title": "【モンスト】無職転生コラボの評価とイベントまとめ",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/587568",
-      "host": "xn--eckwa2aa3a9c8j8bve9d.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-23T09:54:42.000Z",
+      "publishedAt": "2026-12-23T10:01:20.000Z",
       "image": "",
       "categories": [
-        "goods",
-        "game"
+        "anime"
       ],
-      "works": [
-        "mushoku"
-      ],
+      "works": [],
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "249554256f3f",
       "title": "「【画像】TVアニメ『異世界魔王と召喚少女の奴隷魔術ULT』2027年に放送開始！第2期振り返りPVを公開！第1弾キャラクター＆キャスト情報解禁、ロゼ役・古賀葵コメントも到着」の画像2/18 | SPICE - エンタメ特化型情報メディア…",
-      "url": "https://spice.eplus.jp/articles/351484/images/1450716",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LdFVBX0o3UHhSWFg2dERjcExMb1RtRktoelR0a2dkWThOTDhKbTdQWDl0bTBySmM3TkFhT1RpQXRZUUY2VTZhMHhvQ0xrWmtRMm1QSFg0UURQWlRqZ21tb0pfZw?oc=5",
       "host": "spice.eplus.jp",
       "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
@@ -2814,7 +3586,7 @@
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2836,6 +3608,24 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "feba1274fdc3",
+      "title": "「5分で分かる 異世界魔王と召喚少女の奴隷魔術Ω」より [画像・動画ギャラリー 1/22]",
+      "url": "https://natalie.mu/comic/gallery/news/704419/3057569",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-23T09:05:58.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -2854,7 +3644,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "582136690802",
@@ -2877,18 +3667,18 @@
     {
       "id": "07f87d806333",
       "title": "「前向きな女の子よりも、自己肯定感の低い子の方が好き」。異世界ものからキャラクター文芸まで、作家・マチバリが不遇のヒロインを描き続ける理由【インタビュー】（ダ・ヴィンチWeb）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vY0ZiRUc5NUQ4WThzQ2ppdVplTG5FU2Q5ampHR2V0YTdyX01ueWRuVi1VWF9jSVpRRmxGd0hQSUY5X2tvNnJlZDEybm5jaGNNNDAxQ3B6ZkpXZzdQek1DMVo2SThIblVVcGI4WkRWZWF0STZ0VG1yZGk2ekRMcEE?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/079813dc41c2015a83ea44be6e0c7b90aa6a259f",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-23T09:00:00.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01469030-davincin-000-1-view.jpg?exp=10800",
       "categories": [
         "other"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2900,7 +3690,7 @@
       "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
       "publishedAt": "2026-12-23T09:00:00.000Z",
-      "image": "",
+      "image": "https://spice.eplus.jp/images/W6Nv3TfPne5ME8ZD8noVYKd3Pk5jf0p2ZrCQL37Gk1vsCJZOfQ2XbFCGfj4Fnag9",
       "categories": [
         "anime"
       ],
@@ -2948,41 +3738,20 @@
       "isNew": false
     },
     {
-      "id": "e6d17e874fbc",
-      "title": "転スラ4期はどこまで？原作小説・漫画の続き巻数を整理",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80NjF5bGVFNEg3UFFNRV82ZXBKcFB2QkpBekwySGpkbDRHc184STlkNDJNTVR5ZUNhb094SlJPbFMxd1o0SGczZGV6TnliRXlsZTRBdmZLbDg3VThNR203dGo2Zw?oc=5",
-      "host": "anisaki.hatenadiary.com",
-      "source": "はてなブログ",
-      "summary": "",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime",
-        "comic"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "62c69dc524a9",
       "title": "「異世界かるてっと３」アニメの配信はどこで見れる？無料で見る方法や全何話かも調査",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNmlNbHUyd3I4QUJ5blJQQ2lPSWNTZlZjT3VGQUhoSlZaRk1NcUx4OVV2MWlUakl6eVNkNFFDbHF4SzYzWndjZkxXLTdiOGtiaDR0OTlYUG1sd1dOVjc1V0hn?oc=5",
+      "url": "https://animeanime.jp/article/2026/11/28/105160.html",
       "host": "animeanime.jp",
       "source": "アニメ！アニメ！",
       "summary": "",
       "publishedAt": "2026-12-23T08:00:00.000Z",
-      "image": "",
+      "image": "https://animeanime.jp/imgs/ogp_f/961296.jpg",
       "categories": [
         "anime"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3007,7 +3776,7 @@
     {
       "id": "dbfbb085b709",
       "title": "Re:ゼロから始める異世界生活 #1〜25【無料ビデオ2週間】",
-      "url": "https://abema.tv/channels/special-plus-7/slots/9HhvuuGWZUoNib",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMjZaS0pDTjlOX2dMTjhia0o4aXBWQ0EtX0pDRGpzRFBld3ZnTXpPa1NKRUF6UzJvQ0d5RXd5cFJKczNBUGxEdEg0d1hDektZX3U3QUJiNEgyTm53NFotaWE5TDZ0dUF3b295eVBB?oc=5",
       "host": "abema.tv",
       "source": "ABEMA",
       "summary": "",
@@ -3020,7 +3789,7 @@
         "rezero"
       ],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3085,14 +3854,34 @@
       "isNew": false
     },
     {
+      "id": "0309774ef584",
+      "title": "『薬屋のひとりごと』第3期で変化した猫猫と壬氏の距離を振り返る - 第1クール最終話では壬氏の大胆な行動に猫猫がまさかの“反撃”も",
+      "url": "https://news.yahoo.co.jp/articles/7ec9dac4d7726a123b300e1a1f13c6c33594cb91",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T06:46:02.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000009-mynavin-000-1-view.jpg?exp=10800",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "kusuriya"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "efb03082c2ec",
       "title": "「沖縄アニメーションフェスティバル2027​」転スラ×転クレステージにアルヴァロ役新垣樽助さん出演決定！ - https://www.ten-sura.com/",
-      "url": "https://www.ten-sura.com/news/anime/tensura/news/post/12184",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xNXB0anJIV0xudVpwRzRBcm9kVEY2TEE4YkJQZ3NkRkVhdUtpdTBxOC1GZzNES3hESnZJR1k0d2NlQzNwbFBVMFlXaDFGQUV6S2MxX2RLTk9OTGgtZkhCSE50bk1wTWhEN2d3?oc=5",
       "host": "ten-sura.com",
       "source": "https://www.ten-sura.com/",
       "summary": "",
       "publishedAt": "2026-12-23T05:35:21.000Z",
-      "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/ogp.jpg",
+      "image": "",
       "categories": [
         "anime",
         "goods"
@@ -3101,68 +3890,7 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cd03765d8a7b",
-      "title": "二次元コスパ『無職転生III ～異世界行ったら本気だす～』新グッズ｜ロキシーの刺繍パーカーや添い寝Ver.クッションカバー",
-      "url": "https://news.livedoor.com/article/detail/33133999/?from_page",
-      "host": "news.livedoor.com",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-23T05:07:15.000Z",
-      "image": "https://image.news.livedoor.com/newsimage/stf/9/d/9da17_1604_e9a1421a_e1bd5019.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "773a9fc5b2a7",
-      "title": "【画像】二次元コスパ『無職転生III ～異世界行ったら本気だす～』新グッズ｜ロキシーの刺繍パーカーや添い寝Ver.クッションカバー 2/19 - ライブドアニュース",
-      "url": "https://news.livedoor.com/article/image_detail/33133999/?img_id",
-      "host": "news.livedoor.com",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-23T05:07:15.000Z",
-      "image": "https://image.news.livedoor.com/newsimage/stf/9/d/9da17_1604_e9a1421a_e1bd5019.jpg",
-      "categories": [
-        "goods"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1d9edc0966c0",
-      "title": "無職転生Ⅲの新グッズ、コミックマーケット109で先行販売",
-      "url": "https://news.dellows.jp/1818166/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-23T05:07:04.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1818166_1.jpg",
-      "categories": [
-        "comic",
-        "goods"
-      ],
-      "works": [
-        "mushoku"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3208,6 +3936,66 @@
       "isNew": false
     },
     {
+      "id": "56bf8257fb68",
+      "title": "転スラ＞テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも (MANTANWEB)",
+      "url": "https://news.yahoo.co.jp/articles/f8f2f3c340c178a681d84af5f750b9a1e4f47181/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:39:07.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4360qnViCyKtJNxPtHJqo--U6G-gebv1UhWmPIS7N8IdvnryliD4HtdkHmjeF3YizkWPYxtAf89N-GoSuxNP0S_WYfbTBei4uGCgb44-4d-MQ6mveQgCagoGcugQp-_bnw==",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "45cbb21a9200",
+      "title": "「転スラ」スピンオフ「クレイマンREVENGE」PV第1弾公開、クレイマンが人生やり直し (コミックナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/af3860be8eb3c79beef7be64f3fbcad906abc162/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:32:48.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ47gLTV0ciMFEUiGBXhVWdKW5u7o4QDNiDPrHoYnQCXtwjCw_QMUbIS-6wU8nlbUqWQAZSTQJRluc-0vKgJ3VZW4zmIlliGsfIsfxui8Fyhj0xKhMOqizacaLT3WNctN2HQ==",
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "f58f01c57482",
+      "title": "デジタルコミック出版社「CLLENN」女性向け異世界コミックレーベル「Edeluce」を創刊！",
+      "url": "https://news.nicovideo.jp/watch/nw20165912",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:30:33.000Z",
+      "image": "",
+      "categories": [
+        "anime",
+        "comic"
+      ],
+      "works": [],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "4eaa94d3d7b3",
       "title": "異世界から戻ったら入管に収容！？『異世界帰りのレイス』(さいきまこ/押花百栞)が、コミックDAYSで12月23日より連載配信スタート！",
       "url": "https://animeanime.jp/release/prtimes/20261223/336950.html",
@@ -3225,6 +4013,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ae29570ff42a",
+      "title": "TVアニメ『転生したらスライムだった件 第4期』第3クールティザービジュアルが公開！",
+      "url": "https://eeo.today/media/2026/12/23/424364/",
+      "host": "eeo.today",
+      "source": "eeo",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:12:46.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1223tensura1.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4c4e7d18e988",
@@ -3247,14 +4055,54 @@
       "isNew": false
     },
     {
-      "id": "56bf8257fb68",
-      "title": "転スラ＞テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも（MANTANWEB）",
-      "url": "https://news.yahoo.co.jp/articles/f8f2f3c340c178a681d84af5f750b9a1e4f47181",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "c78db6811180",
+      "title": "『転スラ』第4期の続編は来年7月から連続2クール放送 第5クールは2028年4月放送",
+      "url": "https://mainichi.jp/articles/20261223/orc/00m/200/106000c",
+      "host": "mainichi.jp",
+      "source": "毎日新聞",
       "summary": "",
       "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000029-mantan-000-1-view.jpg?exp=10800",
+      "image": "",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8ee7838efa40",
+      "title": "『転スラ 第4期』第3クールティザービジュアル解禁！2027年7月より2クール連続放送",
+      "url": "https://news.infoseek.co.jp/article/abematimes_10299737/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10299737_0-enlarge.jpg",
+      "categories": [
+        "anime"
+      ],
+      "works": [
+        "tensura"
+      ],
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "4cd2dc808676",
+      "title": "転スラ：テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも",
+      "url": "https://mantan-web.jp/article/20261222dog00m200057000a.html",
+      "host": "mantan-web.jp",
+      "source": "MANTAN WEB",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/22/20261222dog00m200057000a/001.jpg",
       "categories": [
         "anime"
       ],
@@ -3275,66 +4123,6 @@
       "summary": "",
       "publishedAt": "2026-12-23T03:00:00.000Z",
       "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c78db6811180",
-      "title": "『転スラ』第4期の続編は来年7月から連続2クール放送 第5クールは2028年4月放送",
-      "url": "https://www.sanyonews.jp/article/2043062?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/e/7/9/1/e791a9e75e07c96533da4c8198f93616_1.jpg",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "45cbb21a9200",
-      "title": "「転スラ」スピンオフ「クレイマンREVENGE」PV第1弾公開、クレイマンが人生やり直し（動画あり）",
-      "url": "https://natalie.mu/comic/news/704291",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "",
-      "categories": [
-        "anime"
-      ],
-      "works": [
-        "tensura"
-      ],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8ee7838efa40",
-      "title": "『転スラ 第4期』第3クールティザービジュアル解禁！2027年7月より2クール連続放送 | アニメニュース | アニメフリークス",
-      "url": "https://times.abema.tv/articles/-/10299737",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/6/b/1200w/img_6b0215383616f295ce0dbaa28398f04c1281896.jpg",
       "categories": [
         "anime"
       ],
@@ -3374,7 +4162,7 @@
       "source": "エンタメ特化型情報メディア スパイス",
       "summary": "",
       "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "",
+      "image": "https://spice.eplus.jp/images/QQUXQLPfMLNrihG3Doh9atBYfQyMwYks2jDkfoc42RdDx7Fqouqk4ntMqSQaumjd",
       "categories": [
         "anime"
       ],
@@ -3407,14 +4195,14 @@
       "isNew": false
     },
     {
-      "id": "4cd2dc808676",
-      "title": "転スラ：テレビアニメ第4期 第3、4クールが2027年7月から連続放送 第5クールは2028年4月スタート スピンオフ「クレイマンREVENGE」PVも",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xaVlsTXFBRkZvRGFoT1JmZVE3VXVYMnotenl4eHlBVC0ycmNVNGxSMEdRdWlDU29rSVc0T09XbWgyd0Y4Z3hmMnh3Tm9EVDdSV3RONjAxMExORVJwRGJUNzBWUUtKWFpOdXdB?oc=5",
-      "host": "mantan-web.jp",
-      "source": "MANTAN WEB",
+      "id": "2ed7005cbef4",
+      "title": "アニメ『転クレ』『転スラ』2期KVオマージュビジュアル＆PV第1弾が公開【クレイマンREVENGE】",
+      "url": "https://dengekionline.com/article/202612/98293",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-12-23T03:00:00.000Z",
-      "image": "",
+      "image": "https://cimg.kgl-systems.io/camion/files/98293/ogp_Vevp.jpg?x=1280",
       "categories": [
         "anime"
       ],
@@ -3422,9 +4210,9 @@
         "tensura"
       ],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "3ad1f5da1179",
@@ -3448,19 +4236,19 @@
     {
       "id": "6bb4308ea037",
       "title": "【漫画】「気高く、自由に、新しい世界へ」 女性向け異世界レーベル「Edeluce」創刊 2作品が先行配信開始（リアルサウンド）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNGgxUlJNa1NWZnlCblRVbW5BVDZ1SjVBSkVldHN4RGo5SHFQeklZNjRIM2t2Qk9vNXRwQ0Zrcl9ORGFxaWMyeGZJbGhsOEhXbjhHZ20tZU5yLU84MUNrNkotRUk4QVNaOWJnYTNxQTh4Njc5eGlpeXh2ckV5bUk?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/ad35f5bfb3b6966ca2dd82b6c5de923718f3cf13",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-23T01:01:15.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00010014-realsound-000-1-view.jpg?exp=10800",
       "categories": [
         "anime",
         "comic"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3484,47 +4272,28 @@
       "isNew": false
     },
     {
-      "id": "f58f01c57482",
-      "title": "デジタルコミック出版社「CLLENN」女性向け異世界コミックレーベル「Edeluce」を創刊！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000000119_000124378/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-23T01:00:00.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "categories": [
-        "anime",
-        "comic"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "c3c7b8c08020",
       "title": "【画像】【試し読み】CLLENN、女性向け異世界コミックレーベル「Edeluce」創刊。「アルウェンの結婚」と「呪われ王女は天才治癒魔法使いさまのお気に入り」を先行配信開始 1/28 - ライブドアニュース",
-      "url": "https://news.livedoor.com/article/image_detail/33131110/?img_id",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Gek1qbk9ZRTM5WlRjSWowckM1SzZMLVdhcTNXMWNTYThPeUdmTFdUVFZQUmc0Q19Yd010YkNLYjd6LVRNVHc5Q0FEcGUwcmRpMmZaeFlWVkVhS2oxeU9tRTdielU0Y0NGM28wTDBUUVZRTWxDaThjakJBMks?oc=5",
       "host": "news.livedoor.com",
       "source": "ライブドアニュース",
       "summary": "",
       "publishedAt": "2026-12-23T01:00:00.000Z",
-      "image": "https://image.news.livedoor.com/newsimage/stf/6/2/623c4_1843_a4adb593ba6310a1c39679424ca8620c.jpg",
+      "image": "",
       "categories": [
         "anime",
         "comic"
       ],
       "works": [],
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "fb14bf6afdeb",
       "title": "TVアニメ『Re:ゼロから始める異世界生活』新グッズ“シャウラ”の「Tシャツ」が二次元コスパから新たにラインナップ！【株式会社コスパ】",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1COUtHY1V0S0hPOWFWRUMyMkN4UHA4ZDlJN2dlM3RZZXoweEZ1cDJKM1FOSS1nSm1RbXFFb2prMGF4X1dDYklhZFZSMWpBeFZKRzVDYndJVlY4Zw?oc=5",
+      "url": "https://www.oricon.co.jp/pressrelease/3147205/",
       "host": "oricon.co.jp",
       "source": "オリコンニュース",
       "summary": "",
@@ -3533,26 +4302,6 @@
       "categories": [
         "anime",
         "goods"
-      ],
-      "works": [
-        "rezero"
-      ],
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cec29e721839",
-      "title": "アニメ「Re:ゼロから始める異世界生活」ABEMAでTVアニメ第1期から第4期まで全85話＆OVA2作品を無料一挙放送",
-      "url": "https://news.yahoo.co.jp/articles/47ea463cb52858363aa0e8af4441593e7aa15137",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-22T22:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01471041-the_tv-000-1-view.jpg?exp=10800",
-      "categories": [
-        "anime"
       ],
       "works": [
         "rezero"
@@ -3573,24 +4322,6 @@
       "image": "https://assets.ln-news.com/images/medias/3bedd95c90e64ad09bb0cfce28228283.jpg",
       "categories": [
         "comic"
-      ],
-      "works": [],
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "92d9d7b42fb7",
-      "title": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-      "url": "https://ln-news.com/articles/127536",
-      "host": "ln-news.com",
-      "source": "ラノベニュースオンライン",
-      "summary": "",
-      "publishedAt": "2026-12-22T07:00:00.000Z",
-      "image": "https://assets.ln-news.com/images/medias/91e348ca674d43d487e49d2df06ab77f.jpg",
-      "categories": [
-        "book"
       ],
       "works": [],
       "isPR": false,
